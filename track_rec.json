@@ -1,0 +1,589 @@
+{
+ "days": [
+  {
+   "date": "2026-12-02",
+   "stocks": [
+    {
+     "code": "sh600237",
+     "name": "铜峰电子",
+     "entry": 7.52,
+     "close": null,
+     "day1_close": null,
+     "chg": null,
+     "score": 11,
+     "src": "2026-12-02 08:30 开市前选股（门槛8·防守期）",
+     "gate_ok": 1
+    },
+    {
+     "code": "sz002212",
+     "name": "天融信",
+     "entry": 5.78,
+     "close": null,
+     "day1_close": null,
+     "chg": null,
+     "score": 10,
+     "src": "2026-12-02 08:30 开市前选股（门槛8·防守期）",
+     "gate_ok": 1
+    },
+    {
+     "code": "sh601975",
+     "name": "招商南油",
+     "entry": 3.7,
+     "close": null,
+     "day1_close": null,
+     "chg": null,
+     "score": 10,
+     "src": "2026-12-02 08:30 开市前选股（门槛8·防守期）",
+     "gate_ok": 1
+    }
+   ]
+  },
+  {
+   "date": "2026-11-16",
+   "stocks": [
+    {
+     "code": "sz000600",
+     "name": "建投能源",
+     "entry": 6.3,
+     "close": 6.38,
+     "day1_close": 6.39,
+     "chg": 0.8,
+     "score": 8,
+     "src": "2026-11-13 15:38 收盘选股"
+    },
+    {
+     "code": "sh603088",
+     "name": "宁波精达",
+     "entry": 9.52,
+     "close": 9.28,
+     "day1_close": 9.07,
+     "chg": 1.6,
+     "score": 10,
+     "src": "2026-11-13 15:38 收盘选股"
+    },
+    {
+     "code": "sz000417",
+     "name": "合百集团",
+     "entry": 6.21,
+     "close": 6.39,
+     "day1_close": 5.75,
+     "chg": 1.97,
+     "score": 10,
+     "src": "2026-11-13 15:38 收盘选股"
+    },
+    {
+     "code": "sz002090",
+     "name": "金智科技",
+     "entry": 8.59,
+     "close": 8.43,
+     "day1_close": 8.35,
+     "chg": 1.06,
+     "score": 9,
+     "src": "2026-11-13 15:38 收盘选股"
+    },
+    {
+     "code": "sz002093",
+     "name": "国脉科技",
+     "entry": 7.34,
+     "close": 7.27,
+     "day1_close": 6.8,
+     "chg": 2.8,
+     "score": 9,
+     "src": "2026-11-13 15:38 收盘选股"
+    }
+   ]
+  },
+  {
+   "date": "2026-11-17",
+   "stocks": [
+    {
+     "code": "sh600035",
+     "name": "楚天高速",
+     "entry": 3.85,
+     "close": 3.84,
+     "day1_close": null,
+     "chg": 1.58,
+     "score": 10,
+     "src": "2026-11-16 15:47 收盘选股"
+    },
+    {
+     "code": "sz002445",
+     "name": "中南文化",
+     "entry": 3.32,
+     "close": 3.23,
+     "day1_close": null,
+     "chg": 1.53,
+     "score": 10,
+     "src": "2026-11-16 15:47 收盘选股"
+    },
+    {
+     "code": "sz002238",
+     "name": "天威视讯",
+     "entry": 7.17,
+     "close": 6.51,
+     "day1_close": null,
+     "chg": 1.41,
+     "score": 10,
+     "src": "2026-11-16 15:47 收盘选股"
+    },
+    {
+     "code": "sz002588",
+     "name": "史丹利",
+     "entry": 7.41,
+     "close": 7.47,
+     "day1_close": null,
+     "chg": 1.79,
+     "score": 9,
+     "src": "2026-11-16 15:47 收盘选股"
+    },
+    {
+     "code": "sh603708",
+     "name": "家家悦",
+     "entry": 9.73,
+     "close": 9.77,
+     "day1_close": null,
+     "chg": 1.67,
+     "score": 9,
+     "src": "2026-11-16 15:47 收盘选股"
+    }
+   ]
+  },
+  {
+   "date": "2026-11-18",
+   "stocks": [
+    {
+     "code": "sh603558",
+     "name": "健盛集团",
+     "entry": 11.49,
+     "close": null,
+     "day1_close": null,
+     "chg": null,
+     "score": 13,
+     "src": "09:00开市前重排"
+    },
+    {
+     "code": "sz002922",
+     "name": "伊戈尔",
+     "entry": 20.2,
+     "close": null,
+     "day1_close": null,
+     "chg": null,
+     "score": 12,
+     "src": "09:00开市前重排"
+    },
+    {
+     "code": "sh600379",
+     "name": "宝光股份",
+     "entry": 11.11,
+     "close": null,
+     "day1_close": null,
+     "chg": null,
+     "score": 12,
+     "src": "09:00开市前重排"
+    },
+    {
+     "code": "sh603285",
+     "name": "键邦股份",
+     "entry": 25.34,
+     "close": 24.76,
+     "day1_close": null,
+     "chg": null,
+     "score": 12,
+     "src": "09:00开市前重排"
+    },
+    {
+     "code": "sz002533",
+     "name": "金杯电工",
+     "entry": 10.34,
+     "close": 10.43,
+     "day1_close": null,
+     "chg": null,
+     "score": 11,
+     "src": "09:00开市前重排"
+    },
+    {
+     "code": "sz002674",
+     "name": "兴业科技",
+     "entry": 15.99,
+     "close": 15.99,
+     "day1_close": 15.99,
+     "chg": 1.78,
+     "score": 12,
+     "src": "2026-11-18 13:07 午市换股补位"
+    },
+    {
+     "code": "sh600360",
+     "name": "华微电子",
+     "entry": 8.01,
+     "close": 8.01,
+     "day1_close": 8.01,
+     "chg": 1.65,
+     "score": 11,
+     "src": "2026-11-18 13:07 午市换股补位"
+    },
+    {
+     "code": "sh600651",
+     "name": "飞乐音响",
+     "entry": 4.83,
+     "close": 4.83,
+     "day1_close": 4.83,
+     "chg": 0.84,
+     "score": 11,
+     "src": "2026-11-18 13:07 午市换股补位"
+    }
+   ]
+  },
+  {
+   "date": "2026-11-19",
+   "stocks": [
+    {
+     "code": "sz001387",
+     "name": "雪祺电气",
+     "entry": 10.51,
+     "close": null,
+     "day1_close": null,
+     "chg": 0.0,
+     "score": 12,
+     "src": "2026-11-18 收盘选股"
+    },
+    {
+     "code": "sz001368",
+     "name": "通达创智",
+     "entry": 22.63,
+     "close": null,
+     "day1_close": null,
+     "chg": 0.0,
+     "score": 12,
+     "src": "2026-11-18 收盘选股"
+    },
+    {
+     "code": "sz000938",
+     "name": "紫光股份",
+     "entry": 25.11,
+     "close": null,
+     "day1_close": null,
+     "chg": 0.0,
+     "score": 11,
+     "src": "2026-11-18 收盘选股"
+    },
+    {
+     "code": "sz002406",
+     "name": "远东传动",
+     "entry": 6.32,
+     "close": null,
+     "day1_close": null,
+     "chg": 0.0,
+     "score": 11,
+     "src": "2026-11-18 收盘选股"
+    },
+    {
+     "code": "sh601083",
+     "name": "XD锦江航",
+     "entry": 13.86,
+     "close": null,
+     "day1_close": null,
+     "chg": 0.0,
+     "score": 8,
+     "src": "2026-11-18 收盘选股"
+    }
+   ]
+  },
+  {
+   "date": "2026-11-23",
+   "stocks": [
+    {
+     "code": "sz000725",
+     "name": "京东方Ａ",
+     "entry": 4.39,
+     "close": null,
+     "day1_close": null,
+     "chg": 1.39,
+     "score": 12,
+     "src": "2026-11-23 07:35 收盘选股（门槛8）"
+    },
+    {
+     "code": "sz000100",
+     "name": "TCL科技",
+     "entry": 4.9,
+     "close": null,
+     "day1_close": null,
+     "chg": 1.87,
+     "score": 9,
+     "src": "2026-11-23 07:35 收盘选股（门槛8）"
+    },
+    {
+     "code": "sh600540",
+     "name": "新赛股份",
+     "entry": 3.77,
+     "close": null,
+     "day1_close": null,
+     "chg": -2.08,
+     "score": 13,
+     "src": "2026-11-23 09:52 替换（唐山港位置0.979硬排除）"
+    },
+    {
+     "code": "sh600697",
+     "name": "欧亚集团",
+     "entry": 9.24,
+     "close": null,
+     "day1_close": null,
+     "chg": 0.65,
+     "score": 7,
+     "src": "09:45 盘中补位"
+    },
+    {
+     "code": "sh603042",
+     "name": "华脉科技",
+     "entry": 11.05,
+     "close": null,
+     "day1_close": null,
+     "chg": 1.66,
+     "score": 7,
+     "src": "09:45 盘中补位"
+    }
+   ]
+  },
+  {
+   "date": "2026-11-24",
+   "stocks": [
+    {
+     "code": "sz002817",
+     "name": "黄山胶囊",
+     "entry": 5.44,
+     "close": null,
+     "day1_close": null,
+     "chg": 1.49,
+     "score": 12,
+     "src": "2026-11-24 09:16 开市前精算复核(门槛8+位置硬排除)"
+    },
+    {
+     "code": "sh600360",
+     "name": "华微电子",
+     "entry": 9.08,
+     "close": null,
+     "day1_close": null,
+     "chg": 0.78,
+     "score": 10,
+     "src": "2026-11-24 09:16 开市前精算复核(门槛8+位置硬排除)"
+    },
+    {
+     "code": "sz002845",
+     "name": "同兴达",
+     "entry": 11.94,
+     "close": null,
+     "day1_close": null,
+     "chg": 0.93,
+     "score": 9,
+     "src": "2026-11-24 09:16 开市前精算复核(门槛8+位置硬排除)"
+    },
+    {
+     "code": "sz002348",
+     "name": "高乐股份",
+     "entry": 7.88,
+     "close": null,
+     "day1_close": null,
+     "chg": 1.55,
+     "score": 9,
+     "src": "2026-11-24 09:16 开市前精算复核(门槛8+位置硬排除)"
+    },
+    {
+     "code": "sz002961",
+     "name": "瑞达期货",
+     "entry": 10.24,
+     "close": null,
+     "day1_close": null,
+     "chg": 0.99,
+     "score": 13,
+     "src": "2026-11-24 09:16 开市前精算复核(门槛8+位置硬排除)"
+    }
+   ]
+  },
+  {
+   "date": "2026-11-25",
+   "stocks": [
+    {
+     "code": "sz002567",
+     "name": "唐人神",
+     "entry": 3.9,
+     "close": null,
+     "day1_close": null,
+     "chg": 1.3,
+     "score": 10,
+     "src": "2026-11-25 07:35 防守模式(门槛9，1只达标)"
+    }
+   ]
+  },
+  {
+   "date": "2026-11-26",
+   "stocks": [
+    {
+     "code": "sh601116",
+     "name": "三江购物",
+     "entry": 8.61,
+     "close": null,
+     "day1_close": null,
+     "chg": null,
+     "score": 9,
+     "src": "2026-11-26 07:33 收盘选股（门槛8）",
+     "gate_ok": 1
+    },
+    {
+     "code": "sz002103",
+     "name": "广博股份",
+     "entry": 5.88,
+     "close": null,
+     "day1_close": null,
+     "chg": null,
+     "score": 9,
+     "src": "2026-11-26 07:33 收盘选股（门槛8）",
+     "gate_ok": 1
+    },
+    {
+     "code": "sz000100",
+     "name": "TCL科技",
+     "entry": 4.92,
+     "close": null,
+     "day1_close": null,
+     "chg": null,
+     "score": 9,
+     "src": "2026-11-26 07:33 收盘选股（门槛8）",
+     "gate_ok": 0
+    },
+    {
+     "code": "sz000525",
+     "name": "红太阳",
+     "entry": 4.26,
+     "close": null,
+     "day1_close": null,
+     "chg": null,
+     "score": 9,
+     "src": "2026-11-26 07:33 收盘选股（门槛8）",
+     "gate_ok": 1
+    },
+    {
+     "code": "sz002321",
+     "name": "华英农业",
+     "entry": 1.78,
+     "close": null,
+     "day1_close": null,
+     "chg": null,
+     "score": 9,
+     "src": "2026-11-26 07:33 收盘选股（门槛8）",
+     "gate_ok": 1
+    }
+   ]
+  },
+  {
+   "date": "2026-12-01",
+   "stocks": [
+    {
+     "code": "sh603387",
+     "name": "基蛋生物",
+     "entry": 8.64,
+     "shares": 300,
+     "stop": 8.21,
+     "tp": 9.5,
+     "qty": "3手（300股）",
+     "close": 8.58,
+     "prev_close": null
+    },
+    {
+     "code": "sz002041",
+     "name": "登海种业",
+     "entry": 8.56,
+     "shares": 300,
+     "stop": 8.13,
+     "tp": 9.42,
+     "qty": "3手（300股）",
+     "close": 8.45,
+     "prev_close": null
+    },
+    {
+     "code": "sh603090",
+     "name": "宏盛股份",
+     "entry": 27.87,
+     "shares": 100,
+     "stop": 26.48,
+     "tp": 30.66,
+     "qty": "1手（100股）",
+     "close": 27.87,
+     "prev_close": null
+    }
+   ],
+   "eliminated": [
+    {
+     "code": "sz000157",
+     "name": "中联重科",
+     "why": "换手0.41%<折算线0.50%量能衰竭"
+    }
+   ]
+  }
+ ],
+ "rows": [
+  {
+   "date": "2026-11-16",
+   "codes": [
+    "sz000600",
+    "sh603088",
+    "sz000417",
+    "sz002090",
+    "sz002093"
+   ]
+  },
+  {
+   "date": "2026-11-17",
+   "codes": [
+    "sh600035",
+    "sz002445",
+    "sz002238",
+    "sz002588",
+    "sh603708"
+   ]
+  },
+  {
+   "date": "2026-11-18",
+   "codes": [
+    "sh603558",
+    "sz002922",
+    "sh600379",
+    "sh603285",
+    "sz002533"
+   ]
+  },
+  {
+   "date": "2026-11-19",
+   "codes": [
+    "sz001387",
+    "sz001368",
+    "sz000938"
+   ]
+  },
+  {
+   "date": "2026-11-23",
+   "codes": [
+    "sz000725",
+    "sh600697",
+    "sh603042",
+    "sz000017",
+    "sz000711"
+   ]
+  },
+  {
+   "date": "2026-11-24",
+   "codes": [
+    "sz002817",
+    "sh600360",
+    "sz002845",
+    "sz002348",
+    "sz002961"
+   ]
+  },
+  {
+   "date": "2026-11-25",
+   "codes": [
+    "sz002567"
+   ]
+  }
+ ],
+ "updated": "2026-12-02 08:26"
+}
