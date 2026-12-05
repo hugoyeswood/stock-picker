@@ -1,14 +1,16 @@
 # ============================================================
-# 【云端自动选股】GitHub Actions 工作流
-# 作用：每天收盘后自动运行 build_site.py，把最新的候选清单
-#      发布成网页，手机任何地方都能打开（GitHub Pages 免费托管）
+# 【主站镜像】hugoyeswood/stock-picker 只做 V3 的镜像站
+# 唯一基础站是 stock-picker-v3；本工作流把 V3 仓库整站克隆后原样发布，
+# 不再运行旧的 build_site.py（V2 模板，已停用）。
 # ============================================================
-name: 每日自动选股
+name: 主站镜像发布
 
 on:
   schedule:
-    - cron: "30 7 * * 1-5"
+    - cron: "40 7 * * 1-5"      # 每个交易日 15:40 CST，晚于 V3 的 15:30 收盘档
   workflow_dispatch: {}
+  push:
+    branches: [main]
 
 permissions:
   contents: read
@@ -23,20 +25,12 @@ jobs:
   build:
     runs-on: ubuntu-latest
     steps:
-      - name: 检出代码
-        uses: actions/checkout@v4
-      - name: 安装 Python
-        uses: actions/setup-python@v5
-        with:
-          python-version: "3.12"
-      - name: 安装依赖
-        run: pip install --quiet akshare pandas
-      - name: 拉数据并生成页面
+      - name: 克隆唯一基础站 V3
         run: |
-          python build_site.py
+          git clone --depth 1 https://github.com/hugoyeswood/stock-picker-v3.git v3
           mkdir -p _site
-          cp index.html data.json manifest.json service-worker.js _site/
-          cp -r icons _site/icons
+          rsync -a --exclude '.git' v3/ _site/
+          echo "mirror of $(cat _site/version.json)" > _site/MIRROR.txt
       - name: 配置 Pages
         uses: actions/configure-pages@v5
         with:
