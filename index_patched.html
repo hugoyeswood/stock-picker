@@ -196,6 +196,8 @@
   body{max-width:640px;padding:14px 14px 96px;}
   #verBadge{display:none;}
 }
+.fp-mrow .fp-lab{font-size:12px;color:#777;font-weight:400;flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;}
+.fp-mrow .fp-val{flex:none;margin-left:8px;}
 </style><style id="touch44">button{min-height:44px;} .st-buy,.st-op,.st-ops button{min-height:44px;}</style>
 </head><body>
 <div id="wxTip" style="display:none;background:#e8f5e9;color:#2e7d32;border:1px solid #a5d6a7;border-radius:8px;padding:8px 10px;font-size:12px;margin-bottom:10px;">📱 已在微信内打开，功能完整可用；如需全屏/横屏体验，点右上角「···」→「在浏览器打开」</div>
@@ -213,7 +215,7 @@
   <button class="tab-btn active" data-tab="tabRec">📈 今日推荐</button>
   <button class="tab-btn" data-tab="tabCand">⭐ 特别关注</button>
   <button class="tab-btn" data-tab="tabHold">📊 我的持仓</button>
-  <button class="tab-btn" data-tab="tabFund">💰 资金账户</button>
+  <button class="tab-btn" data-tab="tabFav">📌 自选股</button>
   <a class="tab-btn" href="plan-202612.html" style="text-decoration:none;">📅 12月计划</a>
 </div>
 <div class="search-box">
@@ -224,8 +226,8 @@
 <div class="budget-panel" id="fundPanel"></div>
 
 <div class="tab-page active" id="tabRec">
-<div id="moodBar" style="margin:8px 0;padding:8px 10px;border-radius:10px;background:#f5f7fa;border:1px solid #e3e8ef;font-size:12px;color:#39424e;"><div style="display:flex;align-items:center;gap:6px;"><b>🌡 情绪温度</b><b id="moodScore" style="color:#8a929b;">--</b><span id="moodTag" style="padding:1px 7px;border-radius:9px;background:#eceff1;color:#607d8b;">加载中</span><span id="moodUpd" style="margin-left:auto;color:#8a929b;">--</span></div><div id="moodRow" style="margin-top:4px;display:flex;flex-wrap:wrap;gap:5px 12px;"></div><div id="moodInd" style="margin-top:3px;color:#6b7682;">涨停梯队与板块热度加载中…</div></div><div id="stRecContainer"><div class="card short-term">  <div class="card-top"><div class="name">📈 今日短线推荐</div>    <div class="st-date">2026-12-04 · 15:10 盘中刷新 · 3 只 · 全凯利单只上限 3300</div></div>  <div class="st-summary"><b>市场综述：</b>12-03 收盘：上证 3664.02 -0.10%、深成 11035.20 -0.25%、创业板 2464.51 -0.80%（指数三连阴、缩量整理）；门槛8全市场15只达标，按 +0.5~+2% 最优区 + 位置≤0.30 取 3 只，均有 gate_ok=1。</div>  <div class="st-item" data-entry="5.39"><div class="st-top"><b style="color:#1a237e;">交投生态</b><span class="st-badge">✓ 可买</span><span class="st-code">sz002200</span><span class="st-price price" data-code="sz002200" style="color:#2e7d32;">¥5.11</span> <span class="st-chg chg" data-code="sz002200">-5.19%</span></div><div class="st-reason">✅ 可买理由：V3.3评分13分（温和上行(0.5~2%·回测最优区)、温和放量(量价齐升)、换手活跃、近10日走强、主力资金流入、估值适中；江恩低位区&lt;1/4(回测低位区胜率领先)、整手2156元·往返费率0.57%(费率经济)）；现价5.39元、当日+1.89%；全凯利上限3300元，本单6手约3234元</div><div class="st-qty">📌 建议买入股数：<b style="color:#c62828;">6手（600股）</b></div><div class="st-math" style="font-size:12px;color:#6d4c41;background:#fff8e1;border-radius:6px;padding:5px 8px;margin:5px 0;">⚖️ 江恩位置 <b>2/8 低位区</b> · 波浪 <b>末段</b> · 全凯利上限 <b>¥3300</b></div><div class="st-line">📈 涨值巅峰线：<b style="color:#2e7d32;">5.93元</b> · 🛡 跌停锋线：<b style="color:#c62828;">5.12元</b></div><div class="st-ref">买入区间 <b>5.23~5.39</b> · 止损 <b>5.12</b> · 止盈 <b>5.93</b></div><div class="st-warn" data-stwarn="sz002200" data-tp="5.93" data-sl="5.12" data-tp0="5.93" data-sl0="5.12"></div><div class="st-ops"><button class="st-buy" data-stbuy="1" data-code="sz002200" data-name="交投生态" data-price="5.11">📥 买入</button></div></div>  <div class="st-item" data-entry="9.98"><div class="st-top"><b style="color:#1a237e;">方正科技</b><span class="st-badge">✓ 可买</span><span class="st-code">sh600601</span><span class="st-price price" data-code="sh600601" style="color:#2e7d32;">¥9.34</span> <span class="st-chg chg" data-code="sh600601">-6.41%</span></div><div class="st-reason">✅ 可买理由：V3.3评分12分（温和上行(0.5~2%·回测最优区)、温和放量(量价齐升)、换手活跃、近10日走强、近20日温和向上、估值适中；江恩1/4~3/8、近20日有涨停(股性活跃·隔夜基因)、整手1996元·往返费率0.61%(费率经济)）；现价9.98元、当日+1.32%；全凯利上限3300元，本单3手约2994元</div><div class="st-qty">📌 建议买入股数：<b style="color:#c62828;">3手（300股）</b></div><div class="st-math" style="font-size:12px;color:#6d4c41;background:#fff8e1;border-radius:6px;padding:5px 8px;margin:5px 0;">⚖️ 江恩位置 <b>2/8 1/4~3/8</b> · 波浪 <b>末段</b> · 全凯利上限 <b>¥3300</b></div><div class="st-line">📈 涨值巅峰线：<b style="color:#2e7d32;">10.98元</b> · 🛡 跌停锋线：<b style="color:#c62828;">9.48元</b></div><div class="st-ref">买入区间 <b>9.68~9.98</b> · 止损 <b>9.48</b> · 止盈 <b>10.98</b></div><div class="st-warn" data-stwarn="sh600601" data-tp="10.98" data-sl="9.48" data-tp0="10.98" data-sl0="9.48"></div><div class="st-ops"><button class="st-buy" data-stbuy="1" data-code="sh600601" data-name="方正科技" data-price="9.34">📥 买入</button></div></div>  <div class="st-item" data-entry="13.1"><div class="st-top"><b style="color:#1a237e;">太极实业</b><span class="st-badge">✓ 可买</span><span class="st-code">sh600667</span><span class="st-price price" data-code="sh600667" style="color:#2e7d32;">¥12.35</span> <span class="st-chg chg" data-code="sh600667">-5.07%</span></div><div class="st-reason">✅ 可买理由：V3.3评分15分（温和上行、温和放量、换手活跃、近10日走强、主力资金流入、估值适中；江恩低位区0.237、近20日有涨停股性活跃、整手2620元费率经济）（盘中补位·换手5.56%·量比2.86）；全凯利上限3300元，本单2手约2620元</div><div class="st-qty">📌 建议买入股数：<b style="color:#c62828;">2手（200股）</b></div><div class="st-math" style="font-size:12px;color:#6d4c41;background:#fff8e1;border-radius:6px;padding:5px 8px;margin:5px 0;">⚖️ 江恩位置 <b>2/8 低位区</b> · 波浪 <b>末段</b> · 全凯利上限 <b>¥3300</b></div><div class="st-line">📈 涨值巅峰线：<b style="color:#2e7d32;">14.41元</b> · 🛡 跌停锋线：<b style="color:#c62828;">12.44元</b></div><div class="st-ref">买入区间 <b>12.71~13.10</b> · 止损 <b>12.44</b> · 止盈 <b>14.41</b></div><div class="st-warn" data-stwarn="sh600667" data-tp="14.41" data-sl="12.44" data-tp0="14.41" data-sl0="12.44"></div><div class="st-ops"><button class="st-buy" data-stbuy="1" data-code="sh600667" data-name="太极实业" data-price="12.35">📥 买入</button></div></div>    <div class="st-note">⚠️ 收盘版本：3只收盘价同步（盘中10:46 锡业股份-3%破位淘汰→太极实业补位，其余未淘汰） ｜2026-12-04 15:28 收盘复盘同步（收盘价快照）</div></div></div>
-<div class="card" id="autoCard" style="margin-top:10px;"><div class="card-top"><div class="name">🤖 自动交易</div><div class="st-date" id="autoState">已关闭</div><span id="mktTag" style="display:none;margin-left:6px;padding:1px 6px;border-radius:4px;background:#ef6c00;color:#fff;font-size:11px;vertical-align:middle;"></span></div><div class="st-summary" style="font-size:12px;color:#555;line-height:1.6;">规则：工作日 <b>09:35-14:50</b> 每 5 秒检查一次 &rarr; ① <b>自动买入</b>：现价进入买区（推荐价×0.97~×1.005，上沿+0.5%容差）时按预算买足手数（单只上限 <b>3300 元</b>；现金不足时按剩余待建只数均分，保底 1 手），当天每只只买一次；② <b>市场状态闸（2026-11-24）</b>：10:30 后上证高点较昨收 ≥+1% 且现价距高点回落 ≥1% → 判「冲高回落日」，当日新建仓预算减半、最多建 2 只（卖出不受影响）。<br><b>自动卖出</b>：触及止盈 ×1.10、止损 ×0.95、周五 14:30 后清仓、尾盘确认闸撤出，任一命中即全部卖出；<b>日内快进快出已停用</b>（2026-11-23：1.2% 窄止损实测 0 胜 6 负，与云端 guard_config 同口径关闭）。<b style="color:#c62828;">每次买卖都会弹提醒并记入下方日志。</b><br><b style="color:#7b1fa2;">手动长期仓（2026-11-26 起纳入）：京东方Ａ/敦煌种业等手动仓同样按「止盈 / 止损 / 守卫预判下行」自动卖出，按钮可单独关闭。</b> <br><b style="color:#6d4c41;">尾盘确认闸（2026-11-23 上线）</b>：当日新建仓若 14:45 仍停在日内下半区（位置&lt;0.40）且未盈利，或浮亏≥1.5%，当日直接撤出、不等次日（14 天 38 笔回放：下半区 13 笔 1 日 −4.35%、胜率 8%；上半区 25 笔 +1.86%、胜率 68%）。 <br><b style="color:#00695c;">自动加仓（2026-11-23 上线）</b>：持仓票出现「ADD 加仓」信号时自动加仓，硬闸为——上证须在 MA5 上方（读 regime.json，缺失即不加）、单只累计 ≤3300 元、每票每日 1 次且间隔 ≥30 分钟、单次加仓额 ≥1500 元，距止盈 <5% / 贴近止损 / 当日涨超 6% 一律不加；试探级信号只加一半额度。<br><b style="color:#1a237e;">📐 决策口径（2026-11-24 定稿·强制）：</b><b>买入</b>只在「✓可买徽章 + 现价落在推荐价×0.97~×1.005 + 当日涨幅≥−1.5% + 云端账本已同步 + 单只≤¥3300 + 当日未买过」同时成立时发生；<b>满仓时不干等：若名单票进入买区（评分≥7、当日涨幅 −1.5%~+2%），而持仓中有一只当日≤−1% 且跌破MA5，则卖出最弱那只腾位、下一轮自动买入（每日最多 3 次、间隔≥30 分钟，且换入票须过盈利空间闸：近20日振幅≥4%、5日内触及+10%概率≥12%；当日买入的票不换出；仅 09:45~14:00）</b>（2026-12-04 起）；<b>卖出</b>只在「止盈×1.10 / 止损×0.95 / 预判下行（云端守卫计算：①<b>自高点回落≥2.5% 且跌破MA5 → 直接清仓</b>（2026-12-04 起生效）；②<b>盈利回撤锁利（三闸合一）：①持仓最高价曾达成本×1.03 ②价格回落至成本×1.02 ③且数据判弱（跌破MA5或MA10）→ 三闸同时成立只卖三分之一（sell_ratio 0.34，整手向下、至少留 1 手），剩余三分之二止损上移到成本线保本、继续跑 ×1.10 止盈；若价格仍站上MA5/MA10（数据看有上行空间）→ 不处理，继续持有</b>（2026-12-04 起，替代原先只到 −5% 才砍的硬直止损；未盈利过的仓位仍以止损×0.95 兜底）；③同时跌破MA5与MA10、评分≥3、连续2轮确认、3分减半4分清仓；页面只消费守卫结论，不重复计算）/ 尾盘确认闸（位置<0.40且未盈利或浮亏≥1.5%）/ 周五14:30清仓」之一命中时发生。<b style="color:#c62828;">没有上述量化依据，一律不下单；不做凭感觉、听消息、追热点的交易。</b> 模拟盘，不连券商，不构成投资建议。</div><div class="st-ops" style="display:flex;gap:8px;flex-wrap:wrap;"><button id="autoToggle" class="st-buy" style="background:#2e7d32;">▶ 开启自动交易</button><button id="autoManualToggle" class="st-buy" style="background:#7b1fa2;min-height:44px;">🛡 手动仓自动卖出：开</button><button id="autoAddToggle" class="st-buy" style="background:#00695c;min-height:44px;">➕ 自动加仓：开</button><button id="autoNotif" class="st-buy" style="background:#1565c0;min-height:44px;">🔔 开启通知</button><button id="autoClearLog" class="st-buy" style="background:#6d4c41;min-height:44px;">🧹 清日志</button></div><div id="guardDecBox" style="margin-top:8px;padding:6px 8px;background:#f5f7fa;border:1px solid #e3e8ef;border-radius:6px;font-size:12px;color:#555;line-height:1.7;">守卫判定加载中…</div><div id="autoLogList" style="margin-top:8px;"><div style="color:#999;font-size:12px;">暂无自动操作记录</div></div></div>
+<div id="moodBar" style="margin:8px 0;padding:8px 10px;border-radius:10px;background:#f5f7fa;border:1px solid #e3e8ef;font-size:12px;color:#39424e;"><div style="display:flex;align-items:center;gap:6px;"><b>🌡 情绪温度</b><b id="moodScore" style="color:#8a929b;">--</b><span id="moodTag" style="padding:1px 7px;border-radius:9px;background:#eceff1;color:#607d8b;">加载中</span><span id="moodUpd" style="margin-left:auto;color:#8a929b;">--</span></div><div id="moodRow" style="margin-top:4px;display:flex;flex-wrap:wrap;gap:5px 12px;"></div><div id="moodInd" style="margin-top:3px;color:#6b7682;">涨停梯队与板块热度加载中…</div></div><div id="stRecContainer"><div class="card short-term">  <div class="card-top"><div class="name">📈 今日短线推荐</div>    <div class="st-date">2026-12-08 · 07:33 开盘前选股 · 3 只 · 全凯利单只上限 3300</div></div>  <div class="st-summary"><b>市场综述：</b>12-07 收盘：上证 3600.62（-0.50%）、深成 10599.24（-0.95%）、创业板 2301.07（-2.25%）；情绪偏冷（43.6，涨停51/跌停41，封板率69%）；今日按 ALERT 口径收紧（评分≥8、当日涨幅 +0.5~+3.5），连亏票熔断 3 日</div>  <div class="st-item" data-entry="9.73"><div class="st-top"><b style="color:#1a237e;">永茂泰</b><span class="st-badge">✓ 可买</span><span class="st-code">sh605208</span><span class="st-price price" data-code="sh605208" style="color:#2e7d32;">¥9.73</span> <span class="st-chg chg" data-code="sh605208">+1.04%</span></div><div class="st-reason">✅ 可买理由：V3.3评分13分（温和上行(0.5~2%·回测最优区)、温和放量(量价齐升)、换手活跃、近10日走强、估值适中；江恩低位区&lt;1/4(回测低位区胜率领先)、近20日有涨停(股性活跃·隔夜基因)、整手1946元·往返费率0.62%(费率经济)）；现价9.73元、当日+1.04%；全凯利上限3300元，本单2手约1946元</div><div class="st-qty">📌 建议买入股数：<b style="color:#c62828;">2手（200股）</b></div><div class="st-math" style="font-size:12px;color:#6d4c41;background:#fff8e1;border-radius:6px;padding:5px 8px;margin:5px 0;">⚖️ 江恩位置 <b>2/8 低位区</b> · 波浪 <b>未标注</b> · 全凯利上限 <b>¥3300</b></div><div class="st-line">📈 涨值巅峰线：<b style="color:#2e7d32;">10.70元</b> · 🛡 跌停锋线：<b style="color:#c62828;">9.24元</b></div><div class="st-ref">买入区间 <b>9.44~9.73</b> · 止损 <b>9.24</b> · 止盈 <b>10.70</b></div><div class="st-warn" data-stwarn="sh605208" data-tp="10.70" data-sl="9.24" data-tp0="10.70" data-sl0="9.24"></div><div class="st-ops"><button class="st-buy" data-stbuy="1" data-code="sh605208" data-name="永茂泰" data-price="9.73">📥 买入</button><button class="st-buy" style="background:#1565c0;" data-kl="1" data-code="sh605208" data-name="永茂泰">📈 K线</button><button class="st-buy" style="background:#2e7d32;" data-stsell="1" data-code="sh605208" data-name="永茂泰" data-price="9.73">📤 卖出</button></div></div>  <div class="st-item" data-entry="6.19"><div class="st-top"><b style="color:#1a237e;">德生科技</b><span class="st-badge">✓ 可买</span><span class="st-code">sz002908</span><span class="st-price price" data-code="sz002908" style="color:#2e7d32;">¥6.19</span> <span class="st-chg chg" data-code="sz002908">+0.98%</span></div><div class="st-reason">✅ 可买理由：V3.3评分13分（温和上行(0.5~2%·回测最优区)、温和放量(量价齐升)、换手活跃、近10日走强、主力资金流入；江恩低位区&lt;1/4(回测低位区胜率领先)、尾盘站上振幅上半区(承接强·隔夜基因)、整手1857元·往返费率0.64%(费率经济)）；现价6.19元、当日+0.98%；全凯利上限3300元，本单4手约2476元</div><div class="st-qty">📌 建议买入股数：<b style="color:#c62828;">4手（400股）</b></div><div class="st-math" style="font-size:12px;color:#6d4c41;background:#fff8e1;border-radius:6px;padding:5px 8px;margin:5px 0;">⚖️ 江恩位置 <b>2/8 低位区</b> · 波浪 <b>末段</b> · 全凯利上限 <b>¥3300</b></div><div class="st-line">📈 涨值巅峰线：<b style="color:#2e7d32;">6.81元</b> · 🛡 跌停锋线：<b style="color:#c62828;">5.88元</b></div><div class="st-ref">买入区间 <b>6.00~6.19</b> · 止损 <b>5.88</b> · 止盈 <b>6.81</b></div><div class="st-warn" data-stwarn="sz002908" data-tp="6.81" data-sl="5.88" data-tp0="6.81" data-sl0="5.88"></div><div class="st-ops"><button class="st-buy" data-stbuy="1" data-code="sz002908" data-name="德生科技" data-price="6.19">📥 买入</button><button class="st-buy" style="background:#1565c0;" data-kl="1" data-code="sz002908" data-name="德生科技">📈 K线</button><button class="st-buy" style="background:#2e7d32;" data-stsell="1" data-code="sz002908" data-name="德生科技" data-price="6.19">📤 卖出</button></div></div>  <div class="st-item" data-entry="7.0"><div class="st-top"><b style="color:#1a237e;">敦煌种业</b><span class="st-badge">✓ 可买</span><span class="st-code">sh600354</span><span class="st-price price" data-code="sh600354" style="color:#2e7d32;">¥7.00</span> <span class="st-chg chg" data-code="sh600354">+0.86%</span></div><div class="st-reason">✅ 可买理由：V3.3评分12分（温和上行(0.5~2%·回测最优区)、量比正常、换手活跃、近10日走强、主力资金流入、估值适中；江恩低位区&lt;1/4(回测低位区胜率领先)、整手2100元·往返费率0.58%(费率经济)）；现价7.0元、当日+0.86%；全凯利上限3300元，本单4手约2800元</div><div class="st-qty">📌 建议买入股数：<b style="color:#c62828;">4手（400股）</b></div><div class="st-math" style="font-size:12px;color:#6d4c41;background:#fff8e1;border-radius:6px;padding:5px 8px;margin:5px 0;">⚖️ 江恩位置 <b>1/8 低位区</b> · 波浪 <b>末段</b> · 全凯利上限 <b>¥3300</b></div><div class="st-line">📈 涨值巅峰线：<b style="color:#2e7d32;">7.70元</b> · 🛡 跌停锋线：<b style="color:#c62828;">6.65元</b></div><div class="st-ref">买入区间 <b>6.79~7.00</b> · 止损 <b>6.65</b> · 止盈 <b>7.70</b></div><div class="st-warn" data-stwarn="sh600354" data-tp="7.70" data-sl="6.65" data-tp0="7.70" data-sl0="6.65"></div><div class="st-ops"><button class="st-buy" data-stbuy="1" data-code="sh600354" data-name="敦煌种业" data-price="7.00">📥 买入</button><button class="st-buy" style="background:#1565c0;" data-kl="1" data-code="sh600354" data-name="敦煌种业">📈 K线</button><button class="st-buy" style="background:#2e7d32;" data-stsell="1" data-code="sh600354" data-name="敦煌种业" data-price="7.00">📤 卖出</button></div></div>    <div class="st-note">⚠️ 2026-12-08 07:33 07:30 选股（ALERT·门槛8·涨幅≤3.5） ｜2026-12-08 07:36 手数口径统一为实买手数</div></div></div>
+<div class="card" id="autoCard" style="margin-top:10px;"><div class="card-top"><div class="name">🤖 自动交易</div><div class="st-date" id="autoState">已关闭</div><span id="mktTag" style="display:none;margin-left:6px;padding:1px 6px;border-radius:4px;background:#ef6c00;color:#fff;font-size:11px;vertical-align:middle;"></span></div><div class="st-summary" style="font-size:12px;color:#555;line-height:1.6;">规则：工作日 <b>09:35-14:50</b> 每 5 秒检查一次 &rarr; ① <b>自动买入</b>：现价进入买区（推荐价×0.97~×1.005，上沿+0.5%容差）时按预算买足手数（单只上限 <b>3300 元</b>；现金不足时按剩余待建只数均分，保底 1 手），当天每只只买一次；② <b>市场状态闸（2026-11-24）</b>：10:30 后上证高点较昨收 ≥+1% 且现价距高点回落 ≥1% → 判「冲高回落日」，当日新建仓预算减半、最多建 2 只（卖出不受影响）。<br><b>自动卖出</b>：触及止盈 ×1.10、<b style="color:#c62828;">止损（未盈利 ×0.95；盈利后先判「后续3日有无上涨空间」：无空间→止损＝成本×1.02 锁 +2% 跌破清仓；有空间→按最大盈利点跟踪＝max(峰值×0.97, 成本×1.02)，让利润跑 ×1.10）</b>、周五 14:30 后清仓、尾盘确认闸撤出，任一命中即全部卖出；<b>日内快进快出已停用</b>（2026-11-23：1.2% 窄止损实测 0 胜 6 负，与云端 guard_config 同口径关闭）。<b style="color:#c62828;">每次买卖都会弹提醒并记入下方日志。</b><br><b style="color:#7b1fa2;">手动长期仓（2026-11-26 起纳入）：京东方Ａ/敦煌种业等手动仓同样按「止盈 / 止损 / 守卫预判下行」自动卖出，按钮可单独关闭。</b> <br><b style="color:#6d4c41;">尾盘确认闸（2026-11-23 上线）</b>：当日新建仓若 14:45 仍停在日内下半区（位置&lt;0.40）且未盈利，或浮亏≥1.5%，当日直接撤出、不等次日（14 天 38 笔回放：下半区 13 笔 1 日 −4.35%、胜率 8%；上半区 25 笔 +1.86%、胜率 68%）。 <br><b style="color:#00695c;">自动加仓（2026-11-23 上线）</b>：持仓票出现「ADD 加仓」信号时自动加仓，硬闸为——上证须在 MA5 上方（读 regime.json，缺失即不加）、单只累计 ≤3300 元、每票每日 1 次且间隔 ≥30 分钟、单次加仓额 ≥1500 元，距止盈 <5% / 贴近止损 / 当日涨超 6% 一律不加；试探级信号只加一半额度。<br><b style="color:#1a237e;">📐 决策口径（2026-11-24 定稿·强制）：</b><b>买入</b>只在「✓可买徽章 + 现价落在推荐价×0.97~×1.005 + 当日涨幅≥−1.5% + 云端账本已同步 + 单只≤¥3300 + 当日未买过」同时成立时发生；<b>满仓时不干等：若名单票进入买区（评分≥7、当日涨幅 −1.5%~+2%），而持仓中有一只当日≤−1% 且跌破MA5，则卖出最弱那只腾位、下一轮自动买入（每日最多 3 次、间隔≥30 分钟，且换入票须过盈利空间闸：近20日振幅≥4%、5日内触及+10%概率≥12%；当日买入的票不换出；仅 09:45~14:00）</b>（2026-12-04 起）；<b>卖出</b>只在「止盈×1.10 / <b>止损（盈利后按 3 日空间分流：无空间＝成本×1.02 锁 +2%；有空间＝峰值跟踪 max(峰值×0.97, 成本×1.02)；未盈利仍 ×0.95）</b> / 预判下行（云端守卫计算：①<b>自高点回落≥2.5% 且跌破MA5 → 直接清仓</b>（2026-12-04 起生效）；②<b>盈利回撤锁利（三闸合一）：①持仓最高价曾达成本×1.03 ②价格回落至成本×1.02 ③且数据判弱（跌破MA5或MA10）→ 三闸同时成立只卖三分之一（sell_ratio 0.34，整手向下、至少留 1 手），剩余三分之二止损上移到成本线保本、继续跑 ×1.10 止盈；若价格仍站上MA5/MA10（数据看有上行空间）→ 不处理，继续持有</b>（2026-12-04 起，替代原先只到 −5% 才砍的硬直止损；未盈利过的仓位仍以止损×0.95 兜底）；③同时跌破MA5与MA10、评分≥3、连续2轮确认、3分减半4分清仓；页面只消费守卫结论，不重复计算）/ 尾盘确认闸（位置<0.40且未盈利或浮亏≥1.5%）/ 周五14:30清仓」之一命中时发生。<b style="color:#c62828;">没有上述量化依据，一律不下单；不做凭感觉、听消息、追热点的交易。</b> 模拟盘，不连券商，不构成投资建议。</div><div class="st-ops" style="display:flex;gap:8px;flex-wrap:wrap;"><button id="autoToggle" class="st-buy" style="background:#2e7d32;">▶ 开启自动交易</button><button id="autoManualToggle" class="st-buy" style="background:#7b1fa2;min-height:44px;">🛡 手动仓自动卖出：开</button><button id="autoAddToggle" class="st-buy" style="background:#00695c;min-height:44px;">➕ 自动加仓：开</button><button id="autoNotif" class="st-buy" style="background:#1565c0;min-height:44px;">🔔 开启通知</button><button id="autoClearLog" class="st-buy" style="background:#6d4c41;min-height:44px;">🧹 清日志</button></div><div id="guardDecBox" style="margin-top:8px;padding:6px 8px;background:#f5f7fa;border:1px solid #e3e8ef;border-radius:6px;font-size:12px;color:#555;line-height:1.7;">守卫判定加载中…</div><div id="autoLogList" style="margin-top:8px;"><div style="color:#999;font-size:12px;">暂无自动操作记录</div></div></div>
 <div class="card" id="planCard" style="margin-top:10px;"><div class="card-top"><div class="name">📋 今日交易计划</div><div class="st-date" id="planUpd">等待行情</div></div><div class="st-summary" style="font-size:12px;color:#555;line-height:1.6;">按「推荐价 -3%~+0.5%」为买区，进买区就按凯利上限买入；<b>日内 +2.5% 止盈 / -1.2% 止损</b>（买入满 10 分钟生效，当日可卖），兜底止盈 ×1.10、止损 ×0.95、持有满 1 日清仓。下列每只的实时状态由现价与买区自动比对。</div><div id="planList" style="margin-top:8px;"><div style="color:#999;font-size:12px;">等待推荐名单加载…</div></div></div>
 <div class="card" id="tradeLogCard" style="margin-top:10px;"><div class="card-top"><div class="name">📜 交易记录</div><div class="st-date" id="tradeLogSum">—</div></div><div id="tradeLogList" style="margin-top:8px;padding-bottom:6px;"><div style="color:#999;font-size:12px;">等待账本加载…</div></div><div id="tradeLogDiag" style="margin-top:6px;font-size:11px;color:#888;line-height:1.6;"></div><button id="tradeLogFix" style="margin-top:6px;min-height:44px;width:100%;border:0;border-radius:6px;background:#37474f;color:#fff;font-size:13px;">🔄 记录不更新？点这里强制刷新</button></div>
 <div class="card" id="nightCard" style="margin-top:10px;">
@@ -276,23 +278,35 @@
   <div class="h-hint">点击标的名查看详情与买卖建议 · 模拟交易仅记录本地，不构成投资建议</div>
 </div>
 </div>
-<div class="tab-page" id="tabFund">
-
-<div class="card wallet">
-  <div class="card-top"><div class="name">资金账户</div>
-    <div class="w-total">当前可用 <b>¥1000.00</b></div></div>
-  <div class="w-rows"><div class="w-row"><span class="w-date">2026-10-31</span><span class="w-amt">+¥1000.00</span><span class="w-note">初始转入</span></div></div>
-  <div class="w-hint">要转入资金？本地运行 <b>python add_fund.py</b>，然后重新部署即可。</div>
-  <div style="margin-top:10px;padding-top:10px;border-top:1px dashed #e5e5e5;display:flex;gap:8px;align-items:center;flex-wrap:wrap;font-size:13px;">
-    <span style="color:#555;">模拟本金</span>
-    <input id="priInput" type="number" min="100" step="100" style="width:120px;padding:7px;border:1px solid #ddd;border-radius:8px;font-size:13px;">
-    <button id="priBtn" style="padding:7px 14px;border:0;border-radius:8px;background:#1a237e;color:#fff;font-size:13px;">保存本金</button>
-    <span style="color:#888;font-size:12px;">只改本机模拟本金，不动持仓成本</span>
+<style>#tabFav .sw-item button{min-height:34px;}#tabFav .sw-meta{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}</style>
+<div class="tab-page" id="tabFav">
+<div class="card">
+  <div class="card-top"><div class="name">📌 我的自选股</div><div class="st-date" id="swMeta">--</div></div>
+  <div style="display:flex;gap:8px;margin:8px 0 8px;">
+    <input id="swInput" type="text" inputmode="text" placeholder="代码或名称，如 600354 / 敦煌种业" style="flex:1;min-width:0;min-height:44px;padding:9px 11px;border:1px solid #dcdcdc;border-radius:9px;font-size:14px;">
+    <button id="swAddBtn" style="flex:0 0 auto;min-height:44px;padding:0 16px;border:0;border-radius:9px;background:#1a237e;color:#fff;font-size:14px;font-weight:700;">＋ 加自选</button>
   </div>
+  <div style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:4px;">
+    <button class="sw-q" data-swq="rec" style="min-height:38px;padding:0 10px;border:1px solid #c5cae9;border-radius:18px;background:#e8eaf6;color:#283593;font-size:12px;">⬇️ 今日推荐</button>
+    <button class="sw-q" data-swq="hold" style="min-height:38px;padding:0 10px;border:1px solid #c5e1a5;border-radius:18px;background:#f1f8e9;color:#33691e;font-size:12px;">⬇️ 持仓</button>
+    <button class="sw-q" data-swq="cand" style="min-height:38px;padding:0 10px;border:1px solid #ffe0b2;border-radius:18px;background:#fff8e1;color:#e65100;font-size:12px;">⬇️ 候选池</button>
+    <button class="sw-q" data-swq="clear" style="min-height:38px;padding:0 10px;border:1px solid #e0e0e0;border-radius:18px;background:#fafafa;color:#616161;font-size:12px;">🧹 清空</button>
+  </div>
+  <div id="swList"><div class="h-empty">还没有自选股：上面输入代码，或点「今日推荐 / 持仓」一键导入</div></div>
+  <div class="h-hint">自选股只存本机浏览器，不进推荐名单、不占仓位额度；点「买 / 卖」仍走云端实时价与全部风控闸门。</div>
+</div>
+<div class="card">
+  <div class="card-top"><div class="name">⚙️ 账户设置</div><div class="st-date">模拟本金 · 月度盈亏口径</div></div>
+  <div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap;font-size:13px;margin-top:8px;">
+    <span style="color:#555;">模拟本金</span>
+    <input id="priInput" type="number" min="100" step="100" style="width:120px;min-height:40px;padding:7px;border:1px solid #ddd;border-radius:8px;font-size:13px;">
+    <button id="priBtn" style="min-height:40px;padding:0 14px;border:0;border-radius:8px;background:#1a237e;color:#fff;font-size:13px;">保存本金</button>
+  </div>
+  <div class="h-hint">可用资金点页面顶部「可用资金」数字即可改；本金只作总资产基准，不动持仓成本与成交；盈亏已改为按月统计、每月初自动归零。</div>
 </div>
 </div>
 <div class="foot">状态依据：现价 vs 20日均线、离5日均线远近；买入区间=现价与MA5之间。<br>
-资金账户：本地 python add_fund.py 转入资金后重新部署 · 添加到主屏幕即可像App一样用 · 每天收盘后自动更新<br>
+自选股：本机浏览器保存 · 添加到主屏幕即可像App一样用 · 每天收盘后自动更新<br>
 <span id="selfCheck">自检中...</span></div>
 <script>
 
@@ -303,6 +317,13 @@ function _uiRemove(){ var m=document.getElementById('uiMask'); if(m&&m.parentNod
 var _uiCb=null;
 function uiPromptOk(){ var inp=document.getElementById('uiInp'); var v=inp?inp.value:''; _uiRemove(); if(_uiCb){ var c=_uiCb; _uiCb=null; c(v); } }
 function uiAlert(msg){ var old=document.getElementById('uiMask'); if(old&&old.parentNode) old.parentNode.removeChild(old);var mask=document.createElement('div'); mask.id='uiMask'; mask.className='ui-mask';mask.innerHTML='<div class="ui-box"><div class="ui-title">提示</div><div class="ui-msg">'+String(msg).replace(/</g,'&lt;').replace(/\n/g,'<br>')+'</div><div class="ui-btns"><button class="ui-btn ui-btn-ok" onclick="_uiRemove()">确定</button></div></div>';document.body.appendChild(mask); }
+var _uiConfirmCb=null;
+function uiConfirmOk(){ _uiRemove2(); var c=_uiConfirmCb; _uiConfirmCb=null; if(c) c(true); }
+function _uiRemove2(){ var m=document.getElementById('uiMask2'); if(m&&m.parentNode) m.parentNode.removeChild(m); }
+function uiConfirm(title,cb){ var old=document.getElementById('uiMask2'); if(old&&old.parentNode) old.parentNode.removeChild(old);
+  _uiConfirmCb=cb; var mask=document.createElement('div'); mask.id='uiMask2'; mask.className='ui-mask';
+  mask.innerHTML='<div class="ui-box"><div class="ui-title">确认</div><div class="ui-msg">'+String(title||'').replace(/</g,'&lt;').replace(/\n/g,'<br>')+'</div><div class="ui-btns"><button class="ui-btn ui-btn-cancel" onclick="_uiRemove2()">取消</button><button class="ui-btn ui-btn-ok" onclick="uiConfirmOk()">确定</button></div></div>';
+  document.body.appendChild(mask); }
 function uiPrompt(title,def,cb){ var old=document.getElementById('uiMask'); if(old&&old.parentNode) old.parentNode.removeChild(old);var mask=document.createElement('div'); mask.id='uiMask'; mask.className='ui-mask'; _uiCb=cb;mask.innerHTML='<div class="ui-box"><div class="ui-title">'+String(title||'').replace(/</g,'&lt;')+'</div><input class="ui-input" id="uiInp" type="text" value=""><div class="ui-btns"><button class="ui-btn ui-btn-cancel" onclick="_uiRemove()">取消</button><button class="ui-btn ui-btn-ok" onclick="uiPromptOk()">确定</button></div></div>';document.body.appendChild(mask);var inp=document.getElementById('uiInp'); inp.value=(def===undefined?'':def); inp.focus();inp.onkeydown=function(e){ if(e.key==='Enter'){ uiPromptOk(); } }; }
 function getBudget(){ try{ return parseFloat(localStorage.getItem('myBudget'))||1000; }catch(e){ return 1000; } }
 function setBudget(v){ localStorage.setItem('myBudget', v); refreshFundPanel(); }
@@ -356,6 +377,8 @@ function isSellT(t){ return !!(t && (t.type==='sell' || (t.type===undefined && t
 function replayLedger(){
   var tr=getTrades().slice().sort(function(a,b){ return _tKey(a)-_tKey(b); });
   var cash=LT_BASE_ASSET, pos={}, dup=0, i;
+  /* 2026-12-08 用户口径：盈亏改按月统计。replay 里顺手累计「本月已平仓净盈亏」与「当前持仓浮动」 */
+  var _n=new Date(), _my=_n.getFullYear(), _mm=_n.getMonth(), monthReal=0, monthSells=0;
   for(i=0;i<tr.length;i++){
     var t=tr[i]; if(!t) continue;
     /* 2026-11-19 账本结转（PATCH-06）：已完全平仓的代码被守卫压缩成一条 adjust 记录，
@@ -380,6 +403,10 @@ function replayLedger(){
       var ratio=(q>0?qq/q:0);
       var avgAmt=h.amt/h.qty, avgFee=h.fee/h.qty;
       cash+=amt*ratio-fee*ratio;
+      /* 本月平仓盈亏（净费）：卖出回款 − 对应成本（含买入费） */
+      var _dt=new Date(_tKey(t));
+      if(_dt.getFullYear()===_my && _dt.getMonth()===_mm){
+        monthReal+=(amt*ratio-fee*ratio)-(avgAmt+avgFee)*qq; monthSells++; }
       h.amt-=avgAmt*qq; h.fee-=avgFee*qq; h.qty-=qq;
       if(h.qty<=0){ h.qty=0; h.amt=0; h.fee=0; }
     }
@@ -388,7 +415,11 @@ function replayLedger(){
   for(var k in pos){ var o2=pos[k]; if(!o2||o2.qty<=0) continue;
     mv+=(_lastPrice[k]||0)*o2.qty;
     held.push({code:o2.code,name:o2.name,qty:o2.qty,cost:Math.round(o2.amt*100)/100,fee:Math.round(o2.fee*100)/100}); }
-  return { cash:Math.round(cash*100)/100, mv:Math.round(mv*100)/100, dup:dup, holdings:held };
+  var unreal=0;
+  for(var k2 in pos){ var o3=pos[k2]; if(!o3||o3.qty<=0) continue;
+    unreal+=(_lastPrice[k2]||0)*o3.qty-(o3.amt+o3.fee); }
+  return { cash:Math.round(cash*100)/100, mv:Math.round(mv*100)/100, dup:dup, holdings:held,
+    monthReal:Math.round(monthReal*100)/100, monthSells:monthSells, unreal:Math.round(unreal*100)/100 };
 }
 function calcFund(){ var principal=getPrincipal();
   if(!(principal>=LT_BASE_ASSET*0.5 && principal<=LT_BASE_ASSET*1.2)){
@@ -409,7 +440,18 @@ function calcFund(){ var principal=getPrincipal();
       total=cash+mv; }
   } }catch(e){}
   try{ if(Math.abs((parseFloat(localStorage.getItem('myBudget'))||0)-cash)>1){ localStorage.setItem('myBudget',String(cash)); } }catch(e){}
-  return { cash:cash, principal:principal, mv:mv, total:total, totalPnl:total-LT_BASE_ASSET, dupBad:lg.dup, todayPnl:calcTodayPnL() }; }
+  /* 云端持仓优先时，浮动按云端成本重算，避免本地账本分叉导致浮动失真 */
+  var _unreal=lg.unreal, _real=lg.monthReal;
+  try{ if(window.__HT && window.__HT.ok && window.__HT.use && (window.__HT.holdings||[]).length>0){
+    var _u=0, _okc=false;
+    window.__HT.holdings.forEach(function(h){ var q=+h.qty||0, c=+h.cost||0;
+      var p=(typeof _lastPrice!=='undefined' && _lastPrice && _lastPrice[h.code])||(+h.last_price||c);
+      if(c>0){ _u+=(p-c)*q; _okc=true; } });
+    if(_okc) _unreal=Math.round(_u*100)/100; } }catch(e){}
+  var _ml=(new Date().getMonth()+1);
+  return { cash:cash, principal:principal, mv:mv, total:total, totalPnl:total-LT_BASE_ASSET, dupBad:lg.dup,
+    todayPnl:calcTodayPnL(), monthPnl:Math.round((_real+_unreal)*100)/100, monthReal:_real, monthUnreal:_unreal,
+    monthSells:lg.monthSells, monthLabel:_ml }; }
 function pnlClass(v,kind){ if(v>0) return kind==='today'?'fp-gold':'fp-blackgold'; if(v<0) return 'fp-darkgreen'; return ''; }
 function pnlTxt(v){ return (v>0?'+':'')+v.toFixed(2)+'元'; }
 // ===== 顶部"更新于/可用资金"动态化（原先写死 2026-11-06 07:40 / ¥1000.00，与实际资金面板矛盾）=====
@@ -417,8 +459,9 @@ function refreshHeadMeta(){
   try{
     var up=document.getElementById('pageUpd');
     var _pu=document.querySelector('[data-page-upd]');
-    if(up&&_pu&&_pu.getAttribute('data-page-upd')) up.textContent=_pu.getAttribute('data-page-upd');
-    else if(up && window.__dataUpdated) up.textContent=String(window.__dataUpdated);
+    // 优先用真实数据时间（data.json/rec 的 updated），静态 build 戳仅作兜底
+    if(up && window.__dataUpdated) up.textContent=String(window.__dataUpdated);
+    else if(up&&_pu&&_pu.getAttribute('data-page-upd')) up.textContent=_pu.getAttribute('data-page-upd');
     var hc=document.getElementById('headCash');
     if(hc){ var _cv=null; try{ _cv=(typeof calcFund==='function')?calcFund().cash:null; }catch(e){} hc.textContent=(_cv===null?(+getBudget()).toFixed(2):(+_cv).toFixed(2)); }
     try{ var _vb=document.getElementById('verBadge'); if(_vb) _vb.textContent='v'+String(window.__BUILD); }catch(e){}
@@ -430,7 +473,9 @@ function refreshFundPanel(){ refreshHeadMeta(); var el=document.getElementById('
   h+='<div class="fp-row"><span class="fp-lab">可用资金</span><span class="fp-val" onclick="editBudget()" title="点击编辑可用资金">¥'+f.cash.toFixed(2)+'</span></div>';
   h+='<div class="fp-row"><span class="fp-lab">持仓市值</span><span class="fp-val">¥'+f.mv.toFixed(2)+'</span></div>';
   h+='<div class="fp-row"><span class="fp-lab">今日盈亏</span><span class="fp-val '+pnlClass(f.todayPnl,'today')+'">'+pnlTxt(f.todayPnl)+'</span></div>';
-  h+='<div class="fp-row"><span class="fp-lab" title="历史数据已清零，基准 = 2026-11-16 开市前总资产 ¥'+LT_BASE_ASSET.toFixed(2)+'">长期盈亏（自 2026-11-16 起）</span><span class="fp-val '+pnlClass(f.totalPnl,'total')+'">'+pnlTxt(f.totalPnl)+'</span></div>';
+  /* 2026-12-08 用户口径：长期盈亏改为「当月盈亏」，每月初自动归零重算，不再累计历史 */
+  h+='<div class="fp-row"><span class="fp-lab" title="口径：本月已平仓净盈亏（含手续费）+ 当前持仓浮动（实时价）。每月 1 日自动归零重算。">当月盈亏（'+f.monthLabel+'月）</span><span class="fp-val '+pnlClass(f.monthPnl,'total')+'">'+pnlTxt(f.monthPnl)+'</span></div>';
+  h+='<div class="fp-row fp-mrow"><span class="fp-lab">↳ 已平 '+f.monthSells+' 笔 '+pnlTxt(f.monthReal)+' · 持仓浮动 '+pnlTxt(f.monthUnreal)+'</span><span class="fp-val" style="font-size:11px;color:#9e9e9e;font-weight:400;">月初自动更新</span></div>';
   var _cn=(typeof window.__cloudCount==='number')?window.__cloudCount:null, _ca=window.__cloudAt?new Date(window.__cloudAt):null;
   var _ct=_ca?(_ca.getMonth()+1)+'-'+_ca.getDate()+' '+('0'+_ca.getHours()).slice(-2)+':'+('0'+_ca.getMinutes()).slice(-2):'';
   var _bad=!!window.__cloudStale;
@@ -445,6 +490,7 @@ function _holdReport(){
     var hs=getHoldings(); if(!hs||!hs.length) return;
     var f=calcFund();
     var p={ts:Date.now(),ver:3,principal:f.principal,cash:f.cash,mv:f.mv,total:f.total,totalPnl:f.totalPnl,todayPnl:f.todayPnl,
+      monthPnl:f.monthPnl,monthReal:f.monthReal,monthUnreal:f.monthUnreal,monthLabel:f.monthLabel,
       holdings:hs.map(function(h){ return {code:h.code,name:h.name,qty:h.qty,cost:Math.round((h.cost/h.qty)*1000)/1000,amount:h.cost,fee:h.fee||0}; })};
     fetch('https://ntfy.sh/'+HOLD_TOPIC,{method:'POST',headers:{'Content-Type':'text/plain'},body:JSON.stringify(p)}).catch(function(){});
   }catch(e){}
@@ -663,7 +709,7 @@ function showStockDetail(code,name){
       var adviceHtml=buildAdvice(price,chg,outer,inner,avg,volRatio,turnover,parseFloat(limitUp),parseFloat(limitDown)).html;
       var limitUp=(prevClose*1.1).toFixed(2),limitDown=(prevClose*0.9).toFixed(2);
       var chgColor=chg>=0?'#c62828':'#2e7d32';
-      var budget=getBudget();
+      var budget=_cashNow();
       var maxQty=Math.floor(Math.min(budget,3300)/price/100)*100;
       var canBuy=maxQty>=100;
       var html=
@@ -684,9 +730,8 @@ function showStockDetail(code,name){
         '可用资金：<b>¥'+budget.toFixed(2)+'</b> · 当前价可买：<b>'+(canBuy?maxQty+'股':'资金不足')+'</b></div>'+
         '<div style="margin-top:16px;display:flex;gap:8px;flex-wrap:wrap;">'+
         '<button onclick="buyWithBudget(\''+code+'\',\''+name+'\','+price+')" style="flex:1;padding:12px;background:#c62828;color:#fff;border:none;border-radius:8px;font-size:14px;cursor:pointer;'+(canBuy?'':'opacity:0.5;')+'">⚡一键模拟买入</button>'+
-        '<button onclick="recordTrade(\'buy\',\''+code+'\',\''+name+'\','+price+')" style="flex:1;padding:12px;background:#ff7043;color:#fff;border:none;border-radius:8px;font-size:14px;cursor:pointer;">记录买入</button></div>'+
-        '<div style="margin-top:8px;"><button onclick="recordTrade(\'sell\',\''+code+'\',\''+name+'\','+price+')" style="width:100%;padding:12px;background:#2e7d32;color:#fff;border:none;border-radius:8px;font-size:14px;cursor:pointer;">记录卖出</button></div>'+
-        '<div style="margin-top:12px;font-size:11px;color:#999;text-align:center;">⚠️ 模拟交易仅记录本地，不连接券商，不构成投资建议</div>'+
+        '<button onclick="qaSell(\''+code+'\',\''+name+'\','+price+')" style="flex:1;padding:12px;background:#2e7d32;color:#fff;border:none;border-radius:8px;font-size:14px;cursor:pointer;">📤 一键模拟卖出</button></div>'+
+        '<div style="margin-top:12px;font-size:11px;color:#999;text-align:center;">⚠️ 模拟交易·云端实时价成交（约30~60秒），不连接券商，不构成投资建议</div>'+
         '</div></div>';
       var m=document.getElementById('stockDetailModal');
       if(!m){ m=document.createElement('div'); m.id='stockDetailModal'; document.body.appendChild(m); }
@@ -702,18 +747,105 @@ function showStockDetail(code,name){
 function closeStockDetail(){ var m=document.getElementById('stockDetailModal'); if(m) m.style.display='none'; }
 
 // ===== 一键模拟买入 =====
+/* ===== 全站统一「买 / 卖」按钮（2026-12-07）=====
+   所有产品条目（推荐卡、候选池、特别关注、波动关注、买后跟踪、搜索结果、持仓卡）
+   统一走这一套：点击 → 确认 → 云端指令通道 → order_exec 按实时价成交。 */
+function qaBtns(code,name,price,small){
+  var px=parseFloat(price)||0;
+  var pad=small?'padding:5px 10px;font-size:12px;':'padding:7px 12px;font-size:13px;';
+  return '<span class="qa-btns" data-code="'+escHtml(code)+'" data-name="'+escHtml(name||'')+'" data-px="'+(px||0)+'" style="display:inline-flex;gap:6px;margin-left:6px;vertical-align:middle;">'
+    + '<button class="qa-b" style="'+pad+'background:#c62828;color:#fff;border:none;border-radius:8px;font-weight:600;cursor:pointer;">📥 买</button>'
+    + '<button class="qa-s" style="'+pad+'background:#2e7d32;color:#fff;border:none;border-radius:8px;font-weight:600;cursor:pointer;">📤 卖</button></span>';
+}
+function qaPrice(code,fallback){
+  try{ if(typeof _lastPrice!=='undefined' && _lastPrice && _lastPrice[code]) return +_lastPrice[code]; }catch(e){}
+  var el=document.querySelector('.price[data-code="'+code+'"]');
+  if(el){ var m=String(el.textContent||'').replace(/[^\d.]/g,''); if(m) return parseFloat(m)||0; }
+  return parseFloat(fallback)||0;
+}
+function qaSell(code,name,price){
+  var qty=0; try{ (getHoldings()||[]).forEach(function(h){ if(h.code===code) qty+=+h.qty||0; }); }catch(e){}
+  price=qaPrice(code,price);
+  if(qty<=0){ uiAlert('当前没有 '+(name||code)+' 的持仓，无需卖出。\n（要买请点同一行的「📥 买」）'); return; }
+  if(!price){ uiAlert('暂无现价，请稍后重试'); return; }
+  uiPrompt('卖出 '+(name||code)+' 数量（股），当前持仓 '+qty+'股：', qty, function(v){
+    if(!v||isNaN(v)||parseInt(v)<=0) return;
+    var q=parseInt(v); if(q>qty){ uiAlert('超过持仓：当前 '+qty+'股'); return; }
+    postOrder('sell',code,name,q,price);
+  });
+}
+document.addEventListener('click',function(e){
+  var btn=e.target;
+  if(!btn||!btn.closest) return;
+  var b=btn.closest('.qa-btns button'); if(!b) return;
+  var box=b.parentNode; var code=box.getAttribute('data-code'), name=box.getAttribute('data-name');
+  var px=qaPrice(code,box.getAttribute('data-px'));
+  e.preventDefault(); e.stopPropagation();
+  if(b.className.indexOf('qa-b')>=0) buyWithBudget(code,name,px); else qaSell(code,name,px);
+},true);
+
+/* ===== 手动买卖 → 云端指令通道（2026-12-07）
+   背景：原来按钮只写浏览器 localStorage，而持仓/资金以云端 holdings.json + ledger.json 为准，
+        2 秒后就被云端真值覆盖，等于「点了没成交」。
+   现在：POST 到 ntfy 指令通道 → VM 上的 order_exec.py 按实时价成交 → 写云端账本 + 刷新 holdings.json → 回 ack。 */
+var ORDER_TOPIC='https://ntfy.sh/spv3ord-u81058-x7k2m9q-5c8e1f3a';
+function _orderId(){ return 'o'+Date.now().toString(36)+Math.random().toString(36).slice(2,5); }
+function _cashNow(){ try{ var f=calcFund(); return f.cash||0; }catch(e){ return getBudget()||0; } }
+function postOrder(act,code,name,qty,px){
+  var id=_orderId();
+  var body=JSON.stringify({id:id,act:act,code:code,name:name,qty:qty,px:px,at:Date.now()});
+  var tip=act==='buy'?('已提交买入 '+name+' '+qty+'股'):('已提交卖出 '+name+' '+qty+'股');
+  var el=document.getElementById('orderToast');
+  if(!el){ el=document.createElement('div'); el.id='orderToast'; el.style.cssText='position:fixed;left:50%;bottom:18px;transform:translateX(-50%);z-index:10001;background:#1a237e;color:#fff;font-size:13px;padding:10px 14px;border-radius:10px;box-shadow:0 4px 16px rgba(0,0,0,.3);max-width:90%;line-height:1.5;'; document.body.appendChild(el); }
+  el.style.display='block';
+  el.innerHTML='⏳ '+tip+'，云端受理中（约30~60秒成交）<div style="font-size:11px;opacity:.85;margin-top:2px;">成交后这里会变绿并更新持仓/资金</div>';
+  fetch(ORDER_TOPIC,{method:'POST',headers:{'Content-Type':'text/plain'},body:body})
+    .then(function(r){ if(!r.ok) throw new Error('HTTP '+r.status); _waitAck(id,name,act,qty,el); })
+    .catch(function(e){
+      el.style.background='#c62828';
+      el.innerHTML='❌ 提交失败（'+e.message+'）。请检查网络后重试';
+      setTimeout(function(){ el.style.display='none'; },5000);
+    });
+  return id;
+}
+function _waitAck(id,name,act,qty,el){
+  var t0=Date.now(), hit=false;
+  var timer=setInterval(function(){
+    if(hit) return;
+    if(Date.now()-t0>100000){
+      clearInterval(timer); el.style.background='#ef6c00';
+      el.innerHTML='⏱ 云端还没回执（可能收盘或队列拥堵），下拉刷新再看账本';
+      setTimeout(function(){ el.style.display='none'; },6000); return;
+    }
+    fetch(ORDER_TOPIC+'/json?poll=1&since=3m&nc='+Date.now(),{cache:'no-store'})
+      .then(function(r){ return r.text(); })
+      .then(function(txt){
+        String(txt||'').split('\n').forEach(function(line){
+          if(hit||!line.trim()) return;
+          try{
+            var o=JSON.parse(line); if(o.event!=='message'||!o.message) return;
+            var p=JSON.parse(o.message);
+            if(!p||p.ack!==id) return;
+            hit=true; clearInterval(timer);
+            el.style.background=p.ok?'#2e7d32':'#c62828';
+            el.innerHTML=(p.ok?'✅ ':'❌ ')+p.msg+(p.ok?('<div style="font-size:11px;opacity:.9;margin-top:2px;">可用资金 ¥'+(p.cash||0).toFixed(2)+' · 正在刷新持仓…</div>'):'');
+            setTimeout(function(){ el.style.display='none'; },6000);
+            if(p.ok){ try{ pullHoldTruth(function(){ refreshHoldings(); refreshFundPanel(); }); }catch(e){} }
+          }catch(e){}
+        });
+      }).catch(function(){});
+  },3000);
+}
 function buyWithBudget(code,name,price){
-  var budget=getBudget();
-  var maxQty=Math.floor(Math.min(budget,3300)/price/100)*100;
-  if(maxQty<100){ uiAlert('可用资金不足！\n可用资金：¥'+budget.toFixed(2)+'\n当前价：¥'+price.toFixed(2)+'\n买1手(100股)需要：¥'+(price*100).toFixed(2)); return; }
-  var amount=price*maxQty, fee=calcFee(amount,'buy'), total=amount+fee;
-  if(total>budget){ var q2=maxQty-100; if(q2<100){ uiAlert('交易费用后资金不足，请调整'); return; } maxQty=q2; amount=price*maxQty; fee=calcFee(amount,'buy'); total=amount+fee; }
-  var trades=getTrades();
-  trades.push({type:'buy',code:code,name:name,price:price,qty:maxQty,amount:amount,fee:fee,time:new Date().toLocaleString('zh-CN'),auto:true});
-  saveTrades(trades);
-  setBudget(budget-total);
-  uiAlert('⚡ 模拟买入成功！\n'+name+' '+maxQty+'股 @ ¥'+price.toFixed(2)+'\n成交金额：¥'+amount.toFixed(2)+'\n交易费用：¥'+fee.toFixed(2)+'\n实际支出：¥'+total.toFixed(2)+'\n剩余资金：¥'+(budget-total).toFixed(2));
-  closeStockDetail();
+  price=parseFloat(price)||0;
+  if(!price){ uiAlert('暂无现价，请稍后重试'); return; }
+  var cash=_cashNow();
+  var qty=Math.floor(Math.min(cash,3300)/price/100)*100;
+  if(qty<100){ uiAlert('可用资金不足！\n可用资金：¥'+cash.toFixed(2)+'\n当前价：¥'+price.toFixed(2)+'\n买1手(100股)需要：¥'+(price*100).toFixed(2)); return; }
+  uiConfirm('确认买入 '+name+' ？\n\n现价 ¥'+price.toFixed(2)+' · 买 '+qty+'股（约¥'+(price*qty).toFixed(0)+'）\n单只上限 ¥3300 · 云端实时价成交', function(ok){
+    if(!ok) return;
+    postOrder('buy',code,name,qty,price);
+  });
 }
 
 // ===== 手动记录交易 =====
@@ -793,6 +925,7 @@ function renderWatch(j){
       + '<div>📊 MA5 <b>'+Number(x.ma5).toFixed(2)+'</b> · MA10 <b>'+Number(x.ma10).toFixed(2)+'</b> · 量比 '+Number(x.lb).toFixed(2)+' · 换手 '+Number(x.turn).toFixed(2)+'%</div>'
       + '</div>'
       + '<div style="font-size:12px;color:#6d4c41;background:#fff8e1;border-radius:6px;padding:5px 8px;margin:6px 0;line-height:1.6;">⭐ 观察分 <b>'+x.score+'</b>/8 · 💡 '+_wEsc(x.advice)+'</div>'
+      + '<div class="st-ops" style="margin-top:6px;">'+qaBtns(x.code,x.name,x.price,true)+'</div>'
       + '</div>';
   }
   list.innerHTML=html;
@@ -1165,13 +1298,94 @@ function getHoldings(){
     var out=[]; for(var k in h){ if(h[k]&&h[k].qty>0) out.push(h[k]); } return out;
   }
 }
+/* ===== 2026-12-08 用户新口径：盈利后的止损线分两种走法 =====
+   ① 系统数据判断「后续 3 天还有上涨空间」→ 不设 +2% 硬线，改按最大盈利点跟踪：
+      止损 = max(峰值 × (1−3%), 成本 × 1.005)，止盈仍跑 ×1.10，让利润奔跑。
+   ② 判断「后续 3 天没有上涨空间」→ 止损 = 成本 × 1.02，跌破立即清仓锁 +2%。
+   「有空间」= 目标价仍有 ≥2% 空间（tp = 自定义止盈/推荐止盈/成本×1.10）且 现价站上 MA5（MA 取不到视为满足）。 */
+var SL_UP3_MIN=2.0, SL_PEAK_DROP=0.03, SL_BREAKEVEN=1.02;
+function _peakOf(code,p){
+  try{
+    var m=JSON.parse(localStorage.getItem('spv3_peak')||'{}'), v=+m[code]||0;
+    var cp=0; try{ cp=+((window.__CLOUD_PEAK||{})[code])||0; }catch(e){}
+    if(cp>v) v=cp;                       /* 云端峰值优先，换设备/清缓存不丢 */
+    if(p>v){ m[code]=Math.round(p*1000)/1000; localStorage.setItem('spv3_peak',JSON.stringify(m)); v=p; }
+    return v>0?v:p;
+  }catch(e){ return p; }
+}
+function _slRoom(code,cost,p){   /* 返回 {room, space, tp, ma5} */
+  var s={}, tp=0, ma5=0, space=0;
+  try{ s=loadHS()[code]||{}; }catch(e){}
+  if(s.tp) tp=parseFloat(s.tp)||0;
+  if(!tp){ try{ tp=+(window.__TPMAP&&window.__TPMAP[code])||0; }catch(e){} }
+  if(!tp) tp=cost*1.10;
+  if(tp>0&&p>0) space=(tp-p)/p*100;
+  /* 2026-12-08：优先读站点根 ma.json（本地同源，不依赖手机跨域 XHR），XHR 均线只作兜底 */
+  try{ var lm=window.__LOCAL_MA&&window.__LOCAL_MA[code]; if(lm&&+lm.ma5>0) ma5=+lm.ma5; }catch(e){}
+  if(!ma5){ try{ var m=window.__fbMA&&window.__fbMA[code]; if(m&&+m.ma5>0) ma5=+m.ma5; }catch(e){} }
+  var room=(space>=SL_UP3_MIN) && (!ma5 || p>=ma5);
+  return {room:room, space:Math.round(space*10)/10, tp:tp, ma5:ma5};
+}
+function _slOf(cost,price,custom,code){
+  var base=cost*0.95, lock=cost*1.02, v=custom?parseFloat(custom):0;
+  if(v>0 && Math.abs(v/base-1)<=0.03) v=0;   /* 旧默认 -5% 不视作自定义 */
+  if(!(cost>0&&price>0)) return v>0?v:base;
+  if(price<lock) return v>0?v:base;
+  /* 盈利成立之后：先看 3 日还有没有空间 */
+  var r=(code&&typeof _slRoom==='function')?_slRoom(code,cost,price):{room:false};
+  if(r.room){
+    var trail=Math.max(_peakOf(code||'',price)*(1-SL_PEAK_DROP), cost*SL_BREAKEVEN);
+    if(v>0 && v>trail) return v;      /* 用户自定义更高时优先 */
+    return trail;
+  }
+  return Math.max(lock, v||0);
+}
+/* MA5/MA10 本地表：站点根 ma.json（由 tools/gen_ma.py 生成），供「站上MA5」判定使用 */
+(function(){
+  /* 先用上次缓存，避免首帧还没拉到 ma.json 时「站上MA5」判空 */
+  try{ window.__LOCAL_MA=JSON.parse(localStorage.getItem('spv3_ma')||'{}')||{}; }catch(e){ window.__LOCAL_MA={}; }
+  try{
+    var x=new XMLHttpRequest();
+    x.open('GET','./ma.json?_='+Date.now(),true);
+    x.onload=function(){
+      try{ var j=JSON.parse(x.responseText), it=(j&&j.items)||{};
+        if(it&&Object.keys(it).length){ window.__LOCAL_MA=it; localStorage.setItem('spv3_ma',JSON.stringify(it)); }
+      }catch(e){}
+    };
+    x.send();
+  }catch(e){}
+})();
+/* 云端峰值表 peaks.json（守卫每轮写入）：清缓存/换设备后峰值不丢 */
+(function(){
+  try{ window.__CLOUD_PEAK=JSON.parse(localStorage.getItem('spv3_peak_cloud')||'{}')||{}; }catch(e){ window.__CLOUD_PEAK={}; }
+  try{
+    var x=new XMLHttpRequest();
+    x.open('GET','./peaks.json?_='+Date.now(),true);
+    x.onload=function(){
+      try{ var j=JSON.parse(x.responseText), it=(j&&j.items)||{};
+        if(it&&Object.keys(it).length){ window.__CLOUD_PEAK=it; localStorage.setItem('spv3_peak_cloud',JSON.stringify(it)); }
+      }catch(e){}
+    };
+    x.send();
+  }catch(e){}
+})();
+/* 自动卖出判定用：与 _slOf 同一套口径，带实时峰值更新 */
+function _slLive(h,p){
+  var ca=(h&&h.qty>0)?(h.cost/h.qty):0;
+  if(!(ca>0)||!(p>0)) return (h&&h.sl)||0;
+  var lock=ca*1.02, hard=(h.sl>0?h.sl:ca*0.95);
+  if(p<lock) return hard;
+  var r=_slRoom(h.code,ca,p);
+  if(r.room) return Math.max(_peakOf(h.code,p)*(1-SL_PEAK_DROP), ca*SL_BREAKEVEN);
+  return Math.max(lock, h.sl>0&&h.sl>lock?h.sl:0);
+}
 function editLine(code,kind){
   var hs=getHoldings(), one=null;
   hs.forEach(function(x){ if(x.code===code) one=x; });
   if(!one) return;
   var cost=one.cost/one.qty;
   var s=loadHS()[code]||{};
-  var cur=kind==='tp'?(s.tp||(cost*1.10).toFixed(2)):(s.sl||(cost*0.95).toFixed(2));
+  var cur=kind==='tp'?(s.tp||(cost*1.10).toFixed(2)):(s.sl||_slOf(cost,_lastPrice[code]||0).toFixed(2));
   var v0=kind==='tp'?'输入止盈线（止盈目标价）：':'输入止损线（止损价）：';
   uiPrompt(v0, cur, function(v){
     if(!v||isNaN(v)||parseFloat(v)<=0) return;
@@ -1221,19 +1435,31 @@ function showMonthReport(){
   m.innerHTML=html; m.style.display='block';
 }
 function closeMonthReport(){ var m=document.getElementById('monthReportModal'); if(m) m.style.display='none'; }
+function holdAdviceHtml(_a,_c,_q,_lp){
+  if(!_a){ if(_lp&&_c&&(_lp-_c)*_q<0){ return '<div class="h-advice" style="color:#546e7a;">📌 持有观望：未触发买卖信号，守住止损线¥'+_slOf(_c,_lp||0).toFixed(2)+'</div>'; } return ''; }
+  var isWarn=_a.advice==='WARN', isSell=_a.advice==='SELL';
+  var col=isWarn?'#e65100':(isSell?(_a.act==='清仓'?'#c62828':'#e65100'):(_a.act==='加仓'?'#2e7d32':'#558b2f'));
+  var bg=isWarn?'#fff3e0':(isSell?(_a.act==='清仓'?'#ffebee':'#fff3e0'):(_a.act==='加仓'?'#e8f5e9':'#f1f8e9'));
+  var tag=isWarn?'⚠️ 逼近止损·未破位':(isSell?(_a.act==='清仓'?'🚨 建议清仓':'⚠️ 建议减半'):(_a.act==='加仓'?'➕ 建议加仓':'🔍 试探性加仓'));
+  return '<div class="h-advice" style="color:'+col+';background:'+bg+';padding:6px 8px;border-radius:6px;font-weight:700;">'+tag+' <span style="font-weight:400;">['+_a.rule+'] '+_a.why+'</span> <button data-holdop="open" data-code="'+_a.code+'" style="margin-left:6px;padding:4px 10px;border:none;border-radius:12px;background:'+col+';color:#fff;font-size:12px;">去操作</button></div>';
+}
 function refreshHoldings(){
   /* n27：后台不再早退——数据变了不重绘，回到前台会看到旧持仓 */
   var hs=getHoldings(), el=document.getElementById('holdingsList');
   if(!el) return;
   if(!hs.length){ _priceMap=null; el.innerHTML='<div class="h-empty">暂无持仓：搜索买入后自动实时跟进</div>'; return; }
   var s=loadHS();
-  var html='';
+  /* 2026-12-07 f：按代码增量渲染，同一只票的节点一直留着 —— K线画布不再被销毁重画（原来每2秒整块 innerHTML，图会闪会跳） */
+  var want={}, order=[];
   hs.forEach(function(h){
     var cost=h.cost/h.qty;
     var lp=_lastPrice[h.code], lc=_lastChg[h.code];
     var lcTxt=lp?((lc>=0?'+':'')+lc.toFixed(2)+'%'):'', lcCol=lp?(lc>=0?'color:#d32f2f;':'color:#2e7d32;'):'';
     var tp=s[h.code]&&s[h.code].tp?parseFloat(s[h.code].tp):cost*1.10;
-    var sl=s[h.code]&&s[h.code].sl?parseFloat(s[h.code].sl):cost*0.95;
+    var sl=s[h.code]&&s[h.code].sl?parseFloat(s[h.code].sl):_slOf(cost,lp||0,0,h.code);
+    /* 2026-12-08：止损线标注口径——有3日空间=峰值跟踪，无空间=成本+2%锁利 */
+    var _rmTag='';
+    if(lp&&cost>0&&lp>=cost*1.02){ var _rm=_slRoom(h.code,cost,lp); _rmTag=_rm.room?' ·峰值跟踪':' ·成本+2%锁利'; }
     var tpPct=((tp-cost)/cost*100).toFixed(1), slPct=((sl-cost)/cost*100).toFixed(1);
     var pc0=_lastPrev[h.code];
     var tdyTxt='--', tdyCol='color:#999;font-weight:700;';
@@ -1242,24 +1468,63 @@ function refreshHoldings(){
       tdyTxt=(tv>=0?'+':'')+tv.toFixed(2)+'元（'+(tpc>=0?'+':'')+tpc.toFixed(2)+'%）';
       tdyCol=tv>=0?'color:#d32f2f;font-weight:800;':'color:#2e7d32;font-weight:800;';
     }
-    html+='<div class="h-item">'+
-      '<div class="h-top"><b>'+dispName(h.name,h.code)+'</b><span class="st-code">'+h.code+'</span><span class="h-qty">持仓 '+h.qty+'股</span><button class="h-ops" data-holdop="open" data-code="'+h.code+'">⚙️ 操作</button></div>'+
+    var _a=holdAdviceFor(h);
+    var sig=[h.name||'',h.qty,h.cost.toFixed(2),tp.toFixed(2),sl.toFixed(2)].join(',');
+    want[h.code]=1; order.push(h.code);
+    var old=el.querySelector('.h-item[data-hcode="'+h.code+'"]');
+    if(old && old.getAttribute('data-hsig')===sig) return;   /* 结构没变：数字交给 updateHoldLive */
+    var html='<div class="h-item" data-hcode="'+h.code+'" data-hsig="'+escAttr(sig)+'">'+
+      '<div class="h-top"><b>'+dispName(h.name,h.code)+'</b><span class="st-code">'+h.code+'</span><span class="h-qty">持仓 '+h.qty+'股</span>'+qaBtns(h.code,dispName(h.name,h.code),0,true)+'<button class="h-ops" data-holdop="open" data-code="'+h.code+'">⚙️ 操作</button></div>'+
       '<div class="h-row">成本 <b>¥'+cost.toFixed(2)+'</b> · 现价 <b class="price" data-code="'+h.code+'">'+(lp?'¥'+lp.toFixed(2):'--')+'</b> <span class="chg" data-code="'+h.code+'" style="'+lcCol+'">'+lcTxt+'</span></div>'+
       '<div class="h-row">📅 今日盈亏：<b id="tdy_'+h.code+'" style="'+tdyCol+'">'+tdyTxt+'</b>'+(pc0?' <span style="color:#999;font-size:12px;">（昨收 ¥'+pc0.toFixed(2)+'）</span>':'')+'</div>'+
       '<div class="h-row">📈 止盈线：<b style="color:#2e7d32;" data-edit="'+h.code+':tp" title="点击修改">¥'+tp.toFixed(2)+'（+'+tpPct+'%）</b></div>'+
-      '<div class="h-row">🛡 止损线：<b style="color:#c62828;" data-edit="'+h.code+':sl" title="点击修改">¥'+sl.toFixed(2)+'（'+slPct+'%）</b></div>'+
+      '<div class="h-row">🛡 止损线：<b style="color:#c62828;" data-edit="'+h.code+':sl" title="点击修改">¥'+sl.toFixed(2)+'（'+slPct+'%）</b><span style="font-size:12px;color:#777;">'+_rmTag+'</span></div>'+
       '<div class="h-pnl" id="pnl_'+h.code+'">--</div>'+
       '<div class="h-vol" data-volcode="'+h.code+'"></div>'+
-      (function(_a,_c,_q,_lp){
-        if(!_a){ if(_lp&&_c&&(_lp-_c)*_q<0){ return '<div class="h-advice" style="color:#546e7a;">📌 持有观望：未触发买卖信号，守住止损线¥'+(_c*0.95).toFixed(2)+'</div>'; } return ''; }
-        var isWarn=_a.advice==='WARN', isSell=_a.advice==='SELL';
-        var col=isWarn?'#e65100':(isSell?(_a.act==='清仓'?'#c62828':'#e65100'):(_a.act==='加仓'?'#2e7d32':'#558b2f'));
-        var bg=isWarn?'#fff3e0':(isSell?(_a.act==='清仓'?'#ffebee':'#fff3e0'):(_a.act==='加仓'?'#e8f5e9':'#f1f8e9'));
-        var tag=isWarn?'⚠️ 逼近止损·未破位':(isSell?(_a.act==='清仓'?'🚨 建议清仓':'⚠️ 建议减半'):(_a.act==='加仓'?'➕ 建议加仓':'🔍 试探性加仓'));
-        return '<div class="h-advice" style="color:'+col+';background:'+bg+';padding:6px 8px;border-radius:6px;font-weight:700;">'+tag+' <span style="font-weight:400;">['+_a.rule+'] '+_a.why+'</span> <button data-holdop="open" data-code="'+_a.code+'" style="margin-left:6px;padding:4px 10px;border:none;border-radius:12px;background:'+col+';color:#fff;font-size:12px;">去操作</button></div>';
-      })(holdAdviceFor(h), cost, h.qty, lp)+'</div>';
+      '<div class="h-adv" id="adv_'+h.code+'">'+holdAdviceHtml(_a, cost, h.qty, lp)+'</div></div>';
+    var tmp=document.createElement('div'); tmp.innerHTML=html;
+    var node=tmp.firstElementChild; if(!node) return;
+    old=el.querySelector('.h-item[data-hcode="'+h.code+'"]');
+    if(old) el.replaceChild(node, old); else el.appendChild(node);
   });
-  el.innerHTML=html;
+  /* 顺序对齐（appendChild/insertBefore 只搬节点不销毁，画布内容跟着走）+ 清掉已清仓的卡 */
+  order.forEach(function(code,i){
+    var node=el.querySelector('.h-item[data-hcode="'+code+'"]'); if(!node) return;
+    var ref=el.children[i]||null;
+    if(ref!==node) el.insertBefore(node, ref);
+  });
+  Array.prototype.slice.call(el.children).forEach(function(k){
+    var cc=k&&k.className?String(k.className):'';
+    if(cc.indexOf('h-item')>-1 && !want[k.getAttribute('data-hcode')]) el.removeChild(k);
+  });
+  updateHoldLive();
+  _priceMap=null;
+}
+function escAttr(v){ return String(v==null?'':v).replace(/&/g,'&amp;').replace(/"/g,'&quot;').replace(/</g,'&lt;'); }
+/* 2026-12-07 f：就地更新持仓数字（价格/涨跌/今日盈亏），不动 DOM 结构与K线画布 */
+function updateHoldLive(){
+  var hs=getHoldings();
+  hs.forEach(function(h){
+    var lp=_lastPrice[h.code], lc=_lastChg[h.code], pc0=_lastPrev[h.code];
+    var pe=document.querySelector('#holdingsList .price[data-code="'+h.code+'"]');
+    if(pe && lp) pe.textContent='¥'+lp.toFixed(2);
+    var ce=document.querySelector('#holdingsList .chg[data-code="'+h.code+'"]');
+    if(ce && lp && lc!==undefined && !isNaN(lc)){ ce.textContent=(lc>=0?'+':'')+lc.toFixed(2)+'%'; ce.style.color=lc>=0?'#d32f2f':'#2e7d32'; }
+    var te=document.getElementById('tdy_'+h.code);
+    if(te && lp && pc0>0){
+      var tv=(lp-pc0)*h.qty, tpc=(lp-pc0)/pc0*100;
+      te.textContent=(tv>=0?'+':'')+tv.toFixed(2)+'元（'+(tpc>=0?'+':'')+tpc.toFixed(2)+'%）';
+      te.style.color=tv>=0?'#d32f2f':'#2e7d32';
+    }
+    /* 建议块单独就地换内容：只是一小块 div，不碰K线画布 */
+    try{
+      var ae=document.getElementById('adv_'+h.code);
+      if(ae){
+        var _ah=holdAdviceHtml(holdAdviceFor(h), h.cost/h.qty, h.qty, lp);
+        if(ae.innerHTML!==_ah) ae.innerHTML=_ah;
+      }
+    }catch(e){}
+  });
   _priceMap=null;
 }
 function updatePnL(){
@@ -1282,7 +1547,7 @@ function monitorAlerts(){
     var p=_lastPrice[h.code]||0;
     if(!p||isNaN(p)) return;
     var cost=h.cost/h.qty;
-    var sl=s[h.code]&&s[h.code].sl?parseFloat(s[h.code].sl):cost*0.95;
+    var sl=s[h.code]&&s[h.code].sl?parseFloat(s[h.code].sl):_slOf(cost,p,0,h.code);
     var tp=s[h.code]&&s[h.code].tp?parseFloat(s[h.code].tp):cost*1.10;
     var line=sl*1.02;
     var a=alerts[h.code]||{};
@@ -1330,7 +1595,7 @@ document.addEventListener('click', function(e){
     var wc=t.getAttribute('data-watch');
     if(wc){ showStockDetail(wc, t.getAttribute('data-name')); return; }
     if(t.getAttribute('data-stbuy')){ var bc=t.getAttribute('data-code'), bn=t.getAttribute('data-name'); var rp=_lastPrice[bc]||parseFloat(t.getAttribute('data-price')||'0'); buyWithBudget(bc,bn,rp); return; }
-    if(t.getAttribute('data-stsell')){ openHoldOps(t.getAttribute('data-code')); return; }
+    if(t.getAttribute('data-stsell')){ qaSell(t.getAttribute('data-code'),t.getAttribute('data-name')||'',parseFloat(t.getAttribute('data-price')||'0')); return; }
   }
 });
 // ===== 未持股波动推荐：历史买卖/今日推荐标的，涨跌幅≥4%异动推荐 =====
@@ -1351,11 +1616,11 @@ function refreshWatch(){
   var el=document.getElementById('watchList'); if(!el) return;
   var list=collectWatchCodes();
   if(!list.length){ el.innerHTML='<div class="h-empty">暂无关注标的</div>'; return; }
-  var html=''; var any=false;
+  var html=''; var any=false; var codes=[];
   list.forEach(function(x){
     var price=_lastPrice[x.code]; if(!price||isNaN(price)) return;
     var chg=_lastChg[x.code]||0; if(isNaN(chg)||Math.abs(chg)<4) return;
-    any=true;
+    any=true; codes.push(x.code);
     var up=chg>=0;
     var vol=_lastVol[x.code]||0;
     var tip=up?'放量上攻，短线可关注':(vol>=1.5?'放量回调，暂观望':'回调波动，暂观望');
@@ -1363,8 +1628,20 @@ function refreshWatch(){
     html+='<div class="w-item" data-watch="'+x.code+'" data-name="'+x.name+'">'+
       '<b>'+x.name+'</b><span class="st-code">'+x.code+'</span>'+
       '<span class="w-chg" style="color:'+col+';">'+(up?'📈 大涨':'📉 大跌')+' '+price.toFixed(2)+'（'+(up?'+':'')+chg.toFixed(2)+'%）</span>'+
-      '<span class="w-tip">'+tip+'</span></div>';
+      '<span class="w-tip">'+tip+'</span>'+qaBtns(x.code,x.name,price,true)+'</div>';
   });
+  /* 2026-12-07 f：名单没变就不重建，只改涨跌文字 —— 特别关注的K线同样不再跳 */
+  var _wsig=codes.join(',');
+  if(_wsig===window.__watchSig && el.querySelectorAll('.w-item').length===codes.length){
+    codes.forEach(function(c){
+      var n=el.querySelector('.w-item[data-watch="'+c+'"] .w-chg'); if(!n) return;
+      var p=_lastPrice[c]||0, g=_lastChg[c]||0, u=g>=0;
+      n.textContent=(u?'📈 大涨':'📉 大跌')+' '+p.toFixed(2)+'（'+(u?'+':'')+g.toFixed(2)+'%）';
+      n.style.color=u?'#c62828':'#2e7d32';
+    });
+    return;
+  }
+  window.__watchSig=_wsig;
   el.innerHTML=any?html:'<div class="h-empty">暂无波动异动：关注标的涨跌幅≥4%时自动推荐</div>';
 }
 // ===== 交易时段检测：闭市时整页灰色（持仓卡保持彩色） =====
@@ -1600,6 +1877,12 @@ function decorateCandidates(){
       box.setAttribute('data-score', cc.score||0);
       card.appendChild(box);
     }
+    if(!card.querySelector('.qa-btns')){
+      var qb=document.createElement('div');
+      qb.className='st-ops'; qb.style.marginTop='6px';
+      qb.innerHTML=qaBtns(code, cc.name||'', cc.price||cc.entry||0, true);
+      card.appendChild(qb);
+    }
   }
   updateStockAdvice();
 }
@@ -1609,7 +1892,7 @@ function volPanelHtml(code, t){
   var hs=getHoldings(), h=null;
   for(var i=0;i<hs.length;i++){ if(String(hs[i].code)===String(code)){ h=hs[i]; break; } }
   var p=_lastPrice[code]||0, cost=h?(h.cost/h.qty):0;
-  var s=loadHS()[code]||{}, sl=s.sl?parseFloat(s.sl):cost*0.95;
+  var s=loadHS()[code]||{}, sl=s.sl?parseFloat(s.sl):_slOf(cost,p,0,code);
   var pnlPct=cost>0?((p-cost)/cost*100):0;
   var col=t.trend==='放大'?'#2e7d32':(t.trend==='萎缩'?'#e65100':'#546e7a');
   var diff=(t.ratio-1)*100;
@@ -1660,8 +1943,18 @@ function waveTxt(w){
   return m[w]||'未标注';
 }
 function renderShortTerm(j){
-  var dateTxt=escHtml(j.date||''), tsTxt=escHtml(j.ts||'');
-  var html='<div class="card short-term"><div class="card-top"><div class="name">📈 今日短线推荐</div><div class="st-date">'+dateTxt+' 目录更新 '+(tsTxt?tsTxt:'最新')+' · 每3分钟刷新</div></div>';
+  var dateTxt=escHtml(j.date||'');
+  /* ts 可能是毫秒时间戳（1796...）或 HHMM，统一格式化成 HH:MM，避免把 13 位数字直接显示给用户 */
+  var tsTxt='';
+  (function(){
+    var raw=j.ts;
+    if(raw===null||raw===undefined||raw==='') return;
+    var n=parseFloat(raw);
+    if(!isNaN(n)&&n>1e11){ var d=new Date(n); tsTxt=('0'+d.getHours()).slice(-2)+':'+('0'+d.getMinutes()).slice(-2); }
+    else if(!isNaN(n)&&n>100){ tsTxt=('0'+Math.floor(n/100)).slice(-2)+':'+('0'+Math.floor(n%100)).slice(-2); }
+    else { tsTxt=escHtml(String(raw)); }
+  })();
+  var html='<div class="card short-term"><div class="card-top"><div class="name">📈 今日短线推荐</div><div class="st-date">'+dateTxt+' · '+(tsTxt?tsTxt+' 更新':'最新')+' · 每3分钟刷新</div></div>';
   html+='<div class="st-summary"><b>市场综述：</b>'+escHtml(j.market_summary||'')+'</div>';
   var budget=getBudget();
   // 短期优选置顶：按“预判1-2天盈利空间”降序（涨值巅峰线相对现价空间），空间相同按当日涨幅
@@ -1698,7 +1991,7 @@ function renderShortTerm(j){
       '<div class="st-warn" data-stwarn="'+escHtml(s.code)+'" data-gate="'+(_gateBlocked?'0':'1')+'" data-tp="'+escHtml(s.take_profit||'0')+'" data-sl="'+escHtml(s.stop_loss||'0')+'" data-tp0="'+escHtml(s.take_profit||'0')+'" data-sl0="'+escHtml(s.stop_loss||'0')+'"></div>'+
       '<div class="st-ops">'+
       '<button class="st-buy" data-stbuy="1" data-code="'+escHtml(s.code)+'" data-name="'+escHtml(s.name)+'" data-price="'+(isNaN(p)?'0':p)+'" '+(held?'style="opacity:0.5;" title="'+(window.__isBL&&window.__isBL(s.code)?'已在黑名单，只许减不许加':'已持有，可加仓')+'"':(_gateBlocked?'disabled style="background:#9e9e9e;opacity:0.6;" title="闸门未过，禁止建仓"':''))+'>'+((held&&window.__isBL&&window.__isBL(s.code))?'⛔ 已拉黑·只减不加':(held?'➕ 已持有·加仓':(_gateBlocked?'⛔ 闸门未过':'📥 买入')))+'</button><button class="st-buy" style="background:#1565c0;" data-kl="1" data-code="'+escHtml(s.code)+'" data-name="'+escHtml(s.name)+'">📈 K线</button>'+
-      (held?'<button class="st-sell" data-stsell="1" data-code="'+escHtml(s.code)+'">💰 卖出</button>':'')+
+      '<button class="st-sell" data-stsell="1" data-code="'+escHtml(s.code)+'" data-name="'+escHtml(s.name)+'">📤 卖出</button>'+
       '</div></div>';
   });
   html+='<div class="st-note">⚠️ '+escHtml(j.note||'模拟交易仅记录本地，不构成投资建议；短线风险高，控制仓位')+'</div></div>';
@@ -1991,7 +2284,7 @@ function openHoldOps(code){
     '<button data-holdop="buyMore" data-code="'+code+'" data-name="'+one.name+'" data-price="'+price+'" style="flex:1;padding:12px;background:#c62828;color:#fff;border:none;border-radius:8px;font-size:14px;cursor:pointer;">➕ 加仓</button>'+
     '<button data-holdop="sellPart" data-code="'+code+'" data-name="'+one.name+'" data-price="'+price+'" style="flex:1;padding:12px;background:#ff7043;color:#fff;border:none;border-radius:8px;font-size:14px;cursor:pointer;">➖ 减仓</button></div>'+
     '<div style="margin-top:8px;"><button data-holdop="sellAll" data-code="'+code+'" data-name="'+one.name+'" data-price="'+price+'" style="width:100%;padding:12px;background:#2e7d32;color:#fff;border:none;border-radius:8px;font-size:14px;cursor:pointer;">🗑 清仓（全部卖出）</button></div>'+
-    '<div style="margin-top:12px;font-size:11px;color:#999;text-align:center;">⚠️ 模拟交易仅记录本地，不构成投资建议</div>'+
+    '<div style="margin-top:12px;font-size:11px;color:#999;text-align:center;">⚠️ 模拟交易·云端执行（约30~60秒成交），不构成投资建议</div>'+
     '</div></div>';
   var m=document.getElementById('holdOpsModal');
   if(!m){ m=document.createElement('div'); m.id='holdOpsModal'; document.body.appendChild(m); }
@@ -2000,20 +2293,14 @@ function openHoldOps(code){
 function closeHoldOps(){ var m=document.getElementById('holdOpsModal'); if(m) m.style.display='none'; }
 function buyMore(code,name,price){
   if(!price){ uiAlert('暂无现价，请稍后重试'); return; }
-  var budget=getBudget();
-  var maxQty=Math.floor(Math.min(budget,3300)/price/100)*100;
-  if(maxQty<100){ uiAlert('可用资金不足！可用 ¥'+budget.toFixed(2)+'，现价¥'+price.toFixed(2)+'，1手需¥'+(price*100).toFixed(2)); return; }
+  var cash=_cashNow();
+  var maxQty=Math.floor(Math.min(cash,3300)/price/100)*100;
+  if(maxQty<100){ uiAlert('可用资金不足！可用 ¥'+cash.toFixed(2)+'，现价¥'+price.toFixed(2)+'，1手需¥'+(price*100).toFixed(2)); return; }
   uiPrompt('加仓数量（股），可用资金最多可买 '+maxQty+'股：', maxQty, function(qi){
     if(!qi||isNaN(qi)||parseInt(qi)<=0) return;
     var q=Math.floor(parseInt(qi)/100)*100; if(q<100){ uiAlert('A股最少1手=100股'); return; }
-    var amount=price*q, fee=calcFee(amount,'buy'), total=amount+fee;
-    if(total>budget){ uiAlert('资金不足：需¥'+total.toFixed(2)+'，可用¥'+budget.toFixed(2)); return; }
-    var trades=getTrades();
-    trades.push({type:'buy',code:code,name:name,price:price,qty:q,amount:amount,fee:fee,time:new Date().toLocaleString('zh-CN'),auto:true});
-    saveTrades(trades);
-    setBudget(budget-total);
-    uiAlert('✅ 加仓成功：'+name+' '+q+'股 @ ¥'+price.toFixed(2)+'\n支出：¥'+total.toFixed(2)+'（含费用¥'+fee.toFixed(2)+'）\n剩余资金：¥'+(budget-total).toFixed(2));
-    closeHoldOps(); refreshHoldings();
+    if(q>maxQty){ uiAlert('超过额度：最多 '+maxQty+'股（可用¥'+cash.toFixed(2)+'，单只上限¥3300）'); return; }
+    closeHoldOps(); postOrder('buy',code,name,q,price);
   });
 }
 function sellPart(code,name,price){
@@ -2024,13 +2311,7 @@ function sellPart(code,name,price){
   uiPrompt('减仓数量（股），当前持仓 '+one.qty+'股：', one.qty, function(qi){
     if(!qi||isNaN(qi)||parseInt(qi)<=0) return;
     var q=parseInt(qi); if(q>one.qty){ uiAlert('超过持仓数量！当前持仓 '+one.qty+'股'); return; }
-    var amount=price*q, fee=calcFee(amount,'sell');
-    var trades=getTrades();
-    trades.push({type:'sell',code:code,name:name,price:price,qty:q,amount:amount,fee:fee,time:new Date().toLocaleString('zh-CN')});
-    saveTrades(trades);
-    setBudget(getBudget()+amount-fee);
-    uiAlert('✅ 减仓成功：'+name+' '+q+'股 @ ¥'+price.toFixed(2)+'\n回款：¥'+(amount-fee).toFixed(2)+'（扣费¥'+fee.toFixed(2)+'）');
-    closeHoldOps(); refreshHoldings();
+    closeHoldOps(); postOrder('sell',code,name,q,price);
   });
 }
 function sellAll(code,name,price){
@@ -2038,15 +2319,9 @@ function sellAll(code,name,price){
   hs.forEach(function(x){ if(x.code===code) one=x; });
   if(!one) return;
   if(!price){ uiAlert('暂无现价，请稍后重试'); return; }
-  uiPrompt('确认清仓全部卖出 '+name+' '+one.qty+'股？', '', function(v){
-    if(!v || v.trim()==='') return;
-    var q=one.qty, amount=price*q, fee=calcFee(amount,'sell');
-    var trades=getTrades();
-    trades.push({type:'sell',code:code,name:name,price:price,qty:q,amount:amount,fee:fee,time:new Date().toLocaleString('zh-CN')});
-    saveTrades(trades);
-    setBudget(getBudget()+amount-fee);
-    uiAlert('✅ 已清仓：'+name+' '+q+'股 @ ¥'+price.toFixed(2)+'\n回款：¥'+(amount-fee).toFixed(2)+'（扣费¥'+fee.toFixed(2)+'）');
-    closeHoldOps(); refreshHoldings();
+  uiConfirm('确认清仓全部卖出 '+name+' '+one.qty+'股？\n现价 ¥'+price.toFixed(2)+' · 云端实时价成交', function(ok){
+    if(!ok) return;
+    closeHoldOps(); postOrder('sell',code,name,one.qty,price);
   });
 }
 
@@ -2062,7 +2337,7 @@ function sellAll(code,name,price){
 /* ===== 自动升级：发现新版立即切换，手机端无需手动重开 ===== */
 (function(){
   if(!('serviceWorker' in navigator)) return;
-  var BUILD='20261204g';
+  var BUILD='20261209a';
   try{ window.__BUILD=BUILD; }catch(e){}
   var hadCtrl=!!navigator.serviceWorker.controller;
   var switching=false;
@@ -2086,7 +2361,7 @@ function sellAll(code,name,price){
     doSwitch();
   });
 
-  navigator.serviceWorker.register('./service-worker.js?v=20261204g'+BUILD, {updateViaCache:'none'}).then(function(reg){
+  navigator.serviceWorker.register('./service-worker.js?v='+BUILD, {updateViaCache:'none'}).then(function(reg){
     // n62：reg.update() 返回 Promise，必须 catch，否则拒绝会冒成未处理错误
     try{ if(reg.update){ var _u=reg.update(); if(_u&&_u.catch) _u.catch(function(){}); } }catch(e){}
     setInterval(function(){ if(document.hidden) return; try{ if(reg.update){ var _u2=reg.update(); if(_u2&&_u2.catch) _u2.catch(function(){}); } }catch(e){} }, 30000);
@@ -2123,7 +2398,166 @@ function sellAll(code,name,price){
   setInterval(checkVer, 60000);
 })();
 </script>
-<script src="./update-check.js" data-page-upd="2026-12-04 15:30"></script>
+<script>
+/* ===== 📌 自选股（2026-12-08：原「💰 资金账户」标签页改造；资金数据仍看页面顶部面板） ===== */
+var SW_KEY = 'spv3_selfWatch';
+function swLoad(){ try{ var a=JSON.parse(localStorage.getItem(SW_KEY)||'[]'); return Array.isArray(a)?a:[]; }catch(e){ return []; } }
+function swSave(a){ try{ localStorage.setItem(SW_KEY, JSON.stringify((a||[]).slice(0,50))); }catch(e){} }
+function swHas(c){ return swLoad().some(function(x){ return x && x.code===c; }); }
+function swAdd(code,name,px){
+  try{ code = normCode(code); }catch(e){}
+  if(!code || swHas(code)) return false;
+  var a=swLoad(); a.push({code:code,name:name||code,px:(+px)||0,at:Date.now()}); swSave(a); return true;
+}
+function swDel(code){ swSave(swLoad().filter(function(x){ return x && x.code!==code; })); }
+function swShort(ts){ var d=new Date(ts||Date.now()); function z(n){ return (n<10?'0':'')+n; } return z(d.getMonth()+1)+'-'+z(d.getDate()); }
+function swFmt(ts){ var d=new Date(ts||Date.now()); function z(n){ return (n<10?'0':'')+n; } return (d.getMonth()+1)+'-'+z(d.getDate())+' '+z(d.getHours())+':'+z(d.getMinutes()); }
+function swRow(x){
+  var lp=0; try{ lp=(_lastPrice && _lastPrice[x.code])||0; }catch(e){}
+  var pxTxt = lp ? ('¥'+lp.toFixed(2)) : (x.px ? ('¥'+(+x.px).toFixed(2)) : '¥--');
+  var sub='';
+  if(lp && x.px){
+    var r=(lp/x.px-1)*100;
+    sub = '自选后 <b style="color:'+(r>=0?'#d32f2f':'#2e7d32')+';">'+(r>=0?'+':'')+r.toFixed(2)+'%</b>';
+  } else {
+    sub = '加入 '+swShort(x.at);
+  }
+  return '<div class="sw-item" data-swrow="'+escHtml(x.code)+'" style="padding:10px 0;border-bottom:1px dashed #ececec;">'
+    + '<div style="display:flex;align-items:baseline;gap:7px;">'
+    +   '<b style="color:#1a237e;font-size:15px;">'+escHtml(x.name||x.code)+'</b>'
+    +   '<span style="font-size:11px;color:#8a929b;">'+escHtml(x.code)+'</span>'
+    +   '<span class="price" data-code="'+escHtml(x.code)+'" style="margin-left:auto;font-size:16px;font-weight:700;color:#333;">'+pxTxt+'</span>'
+    +   '<span class="chg" data-code="'+escHtml(x.code)+'" style="font-size:12px;min-width:54px;text-align:right;color:#8a929b;">--</span>'
+    + '</div>'
+    + '<div style="display:flex;align-items:center;gap:6px;margin-top:6px;">'
+    +   '<span class="sw-meta" title="加入 '+swFmt(x.at)+(x.px?(' @'+(+x.px).toFixed(2)):'')+'" style="flex:1;min-width:0;font-size:11px;color:#9aa3ad;line-height:1.4;">'+sub+'</span>'
+    +   '<span style="flex:0 0 auto;display:inline-flex;gap:6px;align-items:center;">'
+    +     qaBtns(x.code, x.name||x.code, 0, true)
+    +     '<button data-swdel="'+escHtml(x.code)+'" style="padding:5px 9px;font-size:12px;border:0;border-radius:8px;background:#eceff1;color:#546e7a;">删</button>'
+    +   '</span>'
+    + '</div></div>';
+}
+function swRender(){
+  var box=document.getElementById('swList'); if(!box) return;
+  var a=swLoad(); var meta=document.getElementById('swMeta');
+  if(meta) meta.textContent = a.length ? (a.length+' 只 · 本机保存') : '空';
+  if(!a.length){ box.innerHTML='<div class="h-empty">还没有自选股：上面输入代码/名称，或点「今日推荐 / 持仓 / 候选池」一键导入</div>'; return; }
+  var h=''; for(var i=0;i<a.length;i++) h+=swRow(a[i]);
+  box.innerHTML=h;
+  try{ _priceMap=null; }catch(e){}
+  try{ if(typeof refreshRealtime==='function') refreshRealtime(); }catch(e){}
+}
+function swImport(kind){
+  if(kind==='clear'){
+    if(!swLoad().length){ uiAlert('自选股已经是空的'); return; }
+    uiConfirm('清空全部自选股？（不动持仓、不动推荐名单）', function(){ swSave([]); swRender(); });
+    return;
+  }
+  if(kind==='hold'){
+    var n=0; try{ (getHoldings()||[]).forEach(function(h){ if(h&&swAdd(h.code,h.name||h.code,0)) n++; }); }catch(e){}
+    swRender(); uiAlert(n?('已加入 '+n+' 只持仓'):'持仓都已经在自选里了'); return;
+  }
+  var f = (kind==='rec') ? './short_term_rec.json' : './candidates.json';
+  fetch(f+'?ts='+Date.now(),{cache:'no-store'}).then(function(r){ return r.json(); }).then(function(d){
+    var arr=(d && (d.stocks||d.candidates||d.list))||[]; var n=0;
+    var cap = (kind==='rec')?10:20;
+    for(var i=0;i<arr.length && i<cap;i++){
+      var s=arr[i]; if(!s||!s.code) continue;
+      if(swAdd(s.code, s.name, s.price||s.entry||0)) n++;
+    }
+    swRender(); uiAlert(n?('已加入 '+n+' 只'):'这些都已经在自选里了');
+  }).catch(function(){ uiAlert('读取数据失败，请稍后重试'); });
+}
+function swResolve(q, cb){
+  var s=String(q||'').replace(/\s+/g,''); if(!s) return;
+  if(/^(sh|sz|bj)?\d{6}$/i.test(s)){
+    var code=normCode(s);
+    if(swHas(code)){ uiAlert('「'+code+'」已经在自选里'); return; }
+    var cb2='swq'+Date.now();
+    window[cb2]=function(){
+      var d=window['v_'+code], nm=code, px=0;
+      try{ if(d&&typeof d==='string'){ var p=d.split('~'); nm=p[1]||code; px=parseFloat(p[3])||0; } }catch(e){}
+      cb(code,nm,px); try{ delete window[cb2]; }catch(e){}
+    };
+    var sc=document.createElement('script'); sc.src='https://qt.gtimg.cn/q='+code;
+    sc.onload=function(){ try{ window[cb2](); }catch(e){} if(sc.parentNode) sc.parentNode.removeChild(sc); };
+    sc.onerror=function(){ cb(code,code,0); if(sc.parentNode) sc.parentNode.removeChild(sc); };
+    document.body.appendChild(sc); return;
+  }
+  var cb3='sws'+Date.now();
+  window[cb3]=function(){
+    var raw=window.v_hint||''; var hit=null;
+    String(raw).split('^').forEach(function(it){ var p=it.split('~'); if(!hit && p.length>=5 && p[4] && p[4].indexOf('GP')===0){ hit={code:p[0]+p[1],name:p[2]}; } });
+    try{ delete window[cb3]; }catch(e){}
+    if(!hit){ uiAlert('没搜到「'+s+'」，可直接输入 6 位代码'); return; }
+    if(swHas(hit.code)){ uiAlert('「'+hit.name+'」已经在自选里'); return; }
+    var cb4='swp'+Date.now();
+    window[cb4]=function(){
+      var d=window['v_'+hit.code], px=0;
+      try{ if(d&&typeof d==='string') px=parseFloat(d.split('~')[3])||0; }catch(e){}
+      cb(hit.code,hit.name,px); try{ delete window[cb4]; }catch(e){}
+    };
+    var sc2=document.createElement('script'); sc2.src='https://qt.gtimg.cn/q='+hit.code;
+    sc2.onload=function(){ try{ window[cb4](); }catch(e){} if(sc2.parentNode) sc2.parentNode.removeChild(sc2); };
+    sc2.onerror=function(){ cb(hit.code,hit.name,0); if(sc2.parentNode) sc2.parentNode.removeChild(sc2); };
+    document.body.appendChild(sc2);
+  };
+  var s1=document.createElement('script'); s1.src='https://smartbox.gtimg.cn/s3/?v=2&q='+encodeURIComponent(s)+'&t=all';
+  s1.onload=function(){ try{ window[cb3](); }catch(e){} if(s1.parentNode) s1.parentNode.removeChild(s1); };
+  s1.onerror=function(){ uiAlert('搜索失败，请直接输入 6 位代码'); if(s1.parentNode) s1.parentNode.removeChild(s1); };
+  document.body.appendChild(s1);
+}
+function swDoAdd(){
+  var inp=document.getElementById('swInput'); if(!inp) return;
+  var v=inp.value; if(!v || !String(v).trim()){ uiAlert('请输入代码或名称'); return; }
+  swResolve(v, function(code,name,px){
+    if(swAdd(code,name,px)){ inp.value=''; inp.blur(); swRender(); }
+    else { uiAlert('「'+(name||code)+'」已经在自选里'); }
+  });
+}
+document.addEventListener('click', function(e){
+  var t=e.target; if(!t||!t.closest) return;
+  var d=t.closest('[data-swdel]');
+  if(d){ swDel(d.getAttribute('data-swdel')); swRender(); e.preventDefault(); return; }
+  var q=t.closest('[data-swq]');
+  if(q){ swImport(q.getAttribute('data-swq')); e.preventDefault(); }
+}, false);
+document.addEventListener('keydown', function(e){
+  if(e.key==='Enter' && e.target && e.target.id==='swInput'){ e.preventDefault(); swDoAdd(); }
+});
+function swBoot(){
+  var btn=document.getElementById('swAddBtn'); if(btn) btn.onclick=swDoAdd;
+  swRender();
+  try{
+    if(!localStorage.getItem('spv3_swSeeded')){
+      fetch('./short_term_rec.json?ts='+Date.now(),{cache:'no-store'}).then(function(r){ return r.json(); }).then(function(d){
+        var a=swLoad(); (d.stocks||[]).forEach(function(s){ if(s&&s.code && !a.some(function(x){ return x.code===s.code; })) a.push({code:s.code,name:s.name,px:(+s.price)||0,at:Date.now()}); });
+        swSave(a); localStorage.setItem('spv3_swSeeded','1'); swRender();
+      }).catch(function(){ try{ localStorage.setItem('spv3_swSeeded','1'); }catch(e){} });
+    }
+  }catch(e){}
+}
+function swTickSub(){
+  var box=document.getElementById('swList'); if(!box) return;
+  var a=swLoad();
+  for(var i=0;i<a.length;i++){
+    var x=a[i], lp=0; try{ lp=_lastPrice[x.code]||0; }catch(e){}
+    var el=box.querySelector('.sw-item[data-swrow="'+x.code+'"] .sw-meta'); if(!el) continue;
+    if(lp && x.px){
+      var r=(lp/x.px-1)*100;
+      el.innerHTML='自选后 <b style="color:'+(r>=0?'#d32f2f':'#2e7d32')+';">'+(r>=0?'+':'')+r.toFixed(2)+'%</b>';
+    }
+  }
+}
+setInterval(function(){ if(document.hidden) return; try{ swTickSub(); }catch(e){} }, 3000);
+document.addEventListener('click', function(e){
+  var b=(e.target && e.target.closest) ? e.target.closest('.tab-btn[data-tab]') : null;
+  if(!b) return;
+  setTimeout(function(){ try{ b.scrollIntoView({inline:'center',block:'nearest'}); }catch(err){} }, 30);
+}, false);
+if(document.readyState==='loading') document.addEventListener('DOMContentLoaded', swBoot); else setTimeout(swBoot, 500);
+</script>
+<script src="./update-check.js" data-page-upd="2026-12-09 07:34"></script>
 <script>
 /* ===== 买后跟踪 · 卖出提醒（V3） ===== */
 (function(){
@@ -2235,6 +2669,7 @@ function sellAll(code,name,price){
         + '<div class="st-reason" style="color:'+a.color+';">'+(a.lvl>=3?'🔴 ':(a.lvl===2?'🟠 ':(a.lvl===1?'🟡 ':'🟢 ')))+a.txt+'</div>'
         + '<div class="st-ref">买入价 <b>'+f2(st.entry)+'</b> · 股数 <b>'+st.shares+'</b> · 成本 <b>'+f2(cost)+'</b> · 现值 <b>'+f2(now)+'</b> · 浮动 <b style="color:'+(pnl>=0?'#c62828':'#2e7d32')+'">'+sign(pnl)+f2(pnl)+'（'+sign(pnlPct)+f2(pnlPct)+'%）</b></div>'
         + '<div class="st-line">🛡 止损锋线：<b style="color:#c62828;">'+f2(st.stop)+'</b> · 📈 止盈线：<b style="color:#2e7d32;">'+f2(st.tp)+'</b> · 跟踪 T+'+idx+'/7</div>'
+        + '<div class="st-ops" style="margin-top:6px;">'+qaBtns(st.code,st.name,price,true)+'</div>'
         + '</div>';
     });
     // 7日轨迹
@@ -2319,7 +2754,7 @@ function sellAll(code,name,price){
   <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:6px;">
     <b style="font-size:15px;">💼 我的持仓盈亏</b><span id="wkUpd" style="font-size:11px;color:#888;">—</span>
   </div>
-  <div style="font-size:12px;color:#555;margin-bottom:8px;">盈利金额只统计「我的持仓」里的产品 · 本周目标 <b style="color:#c62828;">+¥1000</b>（本金 10000 → 11000） · 模拟账户，不连券商</div>
+  <div style="font-size:12px;color:#555;margin-bottom:8px;">盈利金额只统计「我的持仓」里的产品 · 本周目标 <b style="color:#c62828;">+¥1000</b>（参考值，不作硬指标 · 本金 10000） · 模拟账户，不连券商</div>
   <div id="weeklyBody" style="font-size:12px;color:#666;">加载中…</div>
 </div>
 <script>
@@ -2945,12 +3380,26 @@ setInterval(_stCheck, 1000);
       ind.textContent = t || '今日无连板高标，情绪偏冷';
     }
   }
-  function loadMood(){
-    fetch('market_mood.json?v='+Date.now(),{cache:'no-store'}).then(function(r){return r.json();})
-      .then(paintMood).catch(function(){});
+  function loadMood(tries){
+    tries = tries||0;
+    fetch('market_mood.json?v='+Date.now(),{cache:'no-store'}).then(function(r){
+      if(!r.ok) throw new Error('http '+r.status);
+      return r.json();
+    }).then(function(j){
+      if(!j || typeof j.score!=='number') throw new Error('bad payload');
+      paintMood(j);
+      try{ localStorage.setItem('moodCache',JSON.stringify(j)); }catch(e){}
+      window.__moodOk = true;
+    }).catch(function(){
+      var gaps=[1500,4000,9000,20000];
+      if(tries<gaps.length){ setTimeout(function(){loadMood(tries+1);}, gaps[tries]); return; }
+      var u2=document.getElementById('moodUpd'); if(u2) u2.textContent='稍后自动重试';
+      try{ var c=localStorage.getItem('moodCache'); if(c){ var o=JSON.parse(c); paintMood(o); var u=document.getElementById('moodUpd'); if(u&&o.updated) u.textContent=o.updated.slice(5)+' 缓存'; } }catch(e){}
+    });
   }
+  try{ var _mc=localStorage.getItem('moodCache'); if(_mc){ paintMood(JSON.parse(_mc)); } }catch(e){}
   loadMood();
-  setInterval(loadMood, 5*60*1000);
+  setInterval(function(){ loadMood(0); }, 3*60*1000);
 })();
 </script>
 <script>
@@ -3528,7 +3977,7 @@ setInterval(_stCheck, 1000);
       }
       if(!reason){
       if(h.tp>0 && p>=h.tp) reason='止盈';
-      else if(h.sl>0 && p<=h.sl) reason='止损';
+      else if(_slLive(h,p)>0 && p<=_slLive(h,p)) reason=(p>=ca*1.02?('止损·成本+2%锁利线'+_slLive(h,p).toFixed(2)):('止损'+_slLive(h,p).toFixed(2)));
       /* 2026-11-16 与云端守卫统一：三条尾盘锁利默认关闭（TAIL_LOCK=false），避免误砍微赚票 */
       /* 2026-11-26 用户指令：以后周五正常买卖，周五清仓闸门关闭 */
       else if(false && isFriday() && hm>=1430) reason='周五清仓（不过周末）';
@@ -4884,7 +5333,10 @@ setInterval(_stCheck, 1000);
     }
     if(FZ) h+='<div class="it" style="color:#b71c1c">🔴 熔断原因：'+esc(FZR)+'</div>';
     h+='<button id="scFix">强制更新缓存并重载</button><button id="scClose" class="close">关闭</button>';
-    det.innerHTML=h; det.style.display='block';
+    det.innerHTML=h;
+    /* 2026-12-07 用户指令：自检详情只在出问题时自动弹出，全部通过时保持隐藏（点顶部自检条可手动查看） */
+    det.style.display = (FZ || FAIL) ? 'block' : 'none';
+    bar.onclick=function(){ det.style.display=(det.style.display==='block')?'none':'block'; };
     document.getElementById('scClose').onclick=function(){ det.style.display='none'; };
     document.getElementById('scFix').onclick=function(){
       try{
@@ -4936,8 +5388,8 @@ setInterval(_stCheck, 1000);
 
       j('./freeze.json').then(function(f){
         FZ=!!(f&&f.frozen); FZR=((f&&f.reasons)||[]).join('；');
-        rec('熔断',!FZ, FZ?('已冻结：'+FZR):'未触发');
-      }).catch(function(){ FZ=false; rec('熔断',true,'无熔断文件（视为正常）'); }),
+        rec('数据校验',!FZ, FZ?('账本未同步，自动买入已暂停：'+FZR):'正常');
+      }).catch(function(){ FZ=false; rec('数据校验',true,'无校验文件（视为正常）'); }),
 
       new Promise(function(res){
         try{
@@ -5051,7 +5503,8 @@ setInterval(_stCheck, 1000);
     var bars = (mem[code] && mem[code].bars) || [];
     var W = Math.max(150, Math.floor((wrap.clientWidth || 200) - 12));
     var dpr = window.devicePixelRatio || 1;
-    cv.width = Math.floor(W*dpr); cv.height = Math.floor(H*dpr);
+    var _cw = Math.floor(W*dpr), _ch = Math.floor(H*dpr);
+    if(cv.width !== _cw || cv.height !== _ch){ cv.width = _cw; cv.height = _ch; }
     cv.style.width = W + 'px'; cv.style.height = H + 'px';
     var ctx = cv.getContext('2d'); if(!ctx) return;
     ctx.setTransform(dpr,0,0,dpr,0,0); ctx.clearRect(0,0,W,H);
@@ -5063,10 +5516,32 @@ setInterval(_stCheck, 1000);
     }
     wrap.__retry = 0;
     bars = bars.slice(-N);
+    /* 2026-12-07 f：末根吃实时价，图上跟着走（只改这一根，不整图重排） */
+    var live = 0;
+    try{ live = _lastPrice[code] || 0; }catch(e){ live = 0; }
+    if(live > 0){
+      var _tk = TODAY_KEY(), _li = bars.length - 1;
+      if(_li >= 0 && String(bars[_li][0]).replace(/-/g,'') === _tk){
+        bars[_li][2] = live;
+        bars[_li][3] = Math.max(+bars[_li][3], live);
+        bars[_li][4] = Math.min(+bars[_li][4], live);
+      } else {
+        var _o=0,_hh=0,_ll=0;
+        try{ _o=_lastO[code]||0; _hh=_lastHigh[code]||0; _ll=_lastLow[code]||0; }catch(e){}
+        bars.push([_tk.slice(0,4)+'-'+_tk.slice(4,6)+'-'+_tk.slice(6,8), (_o||live), live, (_hh||live), (_ll||live), 0]);
+      }
+    }
     var lo = Infinity, hi = -Infinity, entry = parseFloat(card.getAttribute('data-entry')) || 0;
     for(var i=0;i<bars.length;i++){ if(+bars[i][3] < lo) lo = +bars[i][3]; if(+bars[i][4] > hi) hi = +bars[i][4]; }
     if(entry > 0){ if(entry < lo) lo = entry; if(entry > hi) hi = entry; }
-    var span = (hi - lo) || 0.01, pad = span * 0.03; lo -= pad; hi += pad; span = hi - lo;
+    /* 稳定刻度：同一张卡 5 分钟内不因几分钱来回重排，价格没出界就沿用上一把尺 */
+    var _now = Date.now(), _sc = wrap.__sc;
+    if(!_sc || _now - _sc.t > 300000 || (live > 0 && (live < _sc.lo || live > _sc.hi))){
+      var _sp = (hi - lo) || 0.01, _pd = _sp * 0.04;
+      _sc = wrap.__sc = { lo: lo - _pd, hi: hi + _pd, t: _now };
+    }
+    lo = _sc.lo; hi = _sc.hi;
+    var span = (hi - lo) || 0.01;
     var top = 6, bottom = 6, plotH = H - top - bottom, plotW = W - 4;
     function y(v){ return top + plotH - (v - lo) / span * plotH; }
     var gap = plotW / bars.length, bw = Math.max(1.1, gap * 0.62);
@@ -5093,11 +5568,33 @@ setInterval(_stCheck, 1000);
     }
     var last = bars[bars.length-1];
     if(lab){
-      var chgv = (+last[2]) - (+last[1]);
+      /* 2026-12-07 g：涨幅改按前一根收盘算（原来用当根开盘，数字和卡片上的日涨幅对不上） */
+      var _prevC = (bars.length > 1) ? (+bars[bars.length-2][2]) : (+last[1]);
+      if(!_prevC) _prevC = +last[1] || 1;
+      var chgv = (+last[2]) - _prevC;
       lab.style.color = chgv >= 0 ? '#d32f2f' : '#2e7d32';
-      lab.textContent = '收 ' + (+last[2]).toFixed(2) + ' (' + (chgv>=0?'+':'') + (chgv/((+last[1])||1)*100).toFixed(2) + '%)';
+      lab.textContent = (live>0?'现 ':'收 ') + (+last[2]).toFixed(2) + ' (' + (chgv>=0?'+':'') + (chgv/_prevC*100).toFixed(2) + '%)';
     }
   }
+
+  function TODAY_KEY(){ var d=new Date(); function p(n){ return ('0'+n).slice(-2); } return ''+d.getFullYear()+p(d.getMonth()+1)+p(d.getDate()); }
+
+  /* 2026-12-07 f：3 秒原地重绘末根K（同一画布、同尺寸），价格不动就不画 */
+  function tickLive(){
+    if(document.hidden) return;
+    var c = document.getElementById('tabHold');
+    if(!c || String(c.className).indexOf('active') < 0) return;
+    var items = document.querySelectorAll('#holdingsList .h-item');
+    for(var i=0;i<items.length;i++){
+      var code = items[i].getAttribute('data-klcode'); if(!code) continue;
+      var wrap = items[i].querySelector('.mk-wrap'); if(!wrap || !wrap.querySelector('canvas')) continue;
+      var lp = 0; try{ lp = _lastPrice[code] || 0; }catch(e){ lp = 0; }
+      if(lp === wrap.__lp) continue;
+      wrap.__lp = lp;
+      try{ draw(items[i]); }catch(e){}
+    }
+  }
+  setInterval(tickLive, 3000);
 
   function findCode(card){
     var el = card.querySelector('.price[data-code], .st-price[data-code]');
@@ -5215,6 +5712,7 @@ setInterval(_stCheck, 1000);
   /* 版本哨兵：页面被浏览器/微信 WebView 缓存住时，自己发现新版本并硬跳一次 */
   var _vk=0;
   function verCheck(){
+    if(document.hidden) return; /* 后台不做版本探测 */
     if(Date.now()-_vk < 120000) return; _vk=Date.now();
     try{
       fetch('./version.json?nc='+Date.now(),{cache:'no-store'}).then(function(r){ return r.json(); }).then(function(j){
@@ -5227,6 +5725,7 @@ setInterval(_stCheck, 1000);
     }catch(e){}
   }
   setInterval(verCheck, 30000); setTimeout(verCheck, 8000);
+  document.addEventListener('visibilitychange', function(){ if(!document.hidden) verCheck(); });
 
   /* 强制刷新：清缓存 + 注销 SW + 丢弃本机云端缓存指纹，再带新参数重进 */
   document.addEventListener('click', function(ev){
