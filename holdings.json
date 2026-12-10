@@ -1,31 +1,23 @@
 {
- "ts": 1796785440851,
+ "ts": 1796888104121,
  "ver": 3,
  "principal": 10000.0,
- "cash": 3551.45,
- "mv": 5197.0,
- "replay_cash": 3551.45,
- "total": 8748.45,
- "totalPnl": -1251.55,
+ "cash": 5305.77,
+ "mv": 3252.0,
+ "replay_cash": 5305.77,
+ "total": 8557.77,
+ "totalPnl": -1442.23,
  "holdings": [
   {
    "code": "sh605208",
-   "name": "sh605208",
-   "qty": 200,
-   "cost": 9.775,
-   "last_price": 10.34,
-   "mv": 2068.0
-  },
-  {
-   "code": "sz002457",
-   "name": "青龙管业",
+   "name": "永茂泰",
    "qty": 300,
-   "cost": 10.437,
-   "last_price": 10.43,
-   "mv": 3129.0
+   "cost": 10.797,
+   "last_price": 10.84,
+   "mv": 3252.0
   }
  ],
- "trades_n": 19,
- "updated": "2026-12-09 11:04",
+ "trades_n": 34,
+ "updated": "2026-12-10 15:35",
  "_source": "guard_state.replay"
 }
