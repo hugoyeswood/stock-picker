@@ -199,6 +199,325 @@
 .fp-mrow .fp-lab{font-size:12px;color:#777;font-weight:400;flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;}
 .fp-mrow .fp-val{flex:none;margin-left:8px;}
 </style><style id="touch44">button{min-height:44px;} .st-buy,.st-op,.st-ops button{min-height:44px;}</style>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<style id="sp3Theme">
+/* ========== SP3 UI 3.0 · 午夜鎏金 ========== */
+:root{--ink:#0b1440;--ink2:#16266a;--blue:#2a3fa6;--gold:#f2c66d;--gold2:#d9a441;--canvas:#eceff8;--line:rgba(16,26,72,.07);}
+html,body{background:#eceff8!important;}
+body{font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","HarmonyOS Sans SC","Microsoft YaHei",system-ui,sans-serif;
+     max-width:680px;padding:14px 14px 108px;color:#141a33;-webkit-font-smoothing:antialiased;
+     background-image:radial-gradient(900px 380px at 100% -120px,rgba(242,198,109,.16) 0%,rgba(236,239,248,0) 60%),
+                      radial-gradient(800px 420px at -10% 160px,rgba(58,86,200,.14) 0%,rgba(236,239,248,0) 65%)!important;background-repeat:no-repeat!important;background-attachment:fixed!important;}
+
+/* ---- Hero 头部（h1 + .sub 拼成一张深蓝鎏金名片） ---- */
+body>h1{position:relative;margin:0;padding:20px 22px 6px;color:#fff;font-size:23px;font-weight:800;letter-spacing:.6px;
+        display:flex;align-items:center;gap:10px;border-radius:24px 24px 0 0;
+        background-color:var(--ink);
+        background-image:radial-gradient(420px 160px at 92% -30%,rgba(242,198,109,.42) 0%,rgba(242,198,109,0) 70%),
+                         linear-gradient(135deg,#091032 0%,#132258 55%,#20338f 100%);}
+body>h1::after{content:"";position:absolute;left:22px;right:22px;bottom:0;height:1px;background:linear-gradient(90deg,rgba(242,198,109,.55),rgba(242,198,109,0));}
+body>h1 .ver-badge.brand{background:linear-gradient(135deg,#f6d68e,#d9a441);color:#2a1a00;font-weight:800;border-radius:999px;
+        padding:3px 10px;font-size:11px;letter-spacing:.5px;box-shadow:0 4px 14px rgba(217,164,65,.35);margin-left:0;}
+body>.sub{position:relative;margin:0;padding:8px 22px 16px;border-radius:0 0 24px 24px;color:#9fb0e6;font-size:11.5px;line-height:1.75;
+        background-color:var(--ink);background-image:linear-gradient(135deg,#091032 0%,#132258 55%,#20338f 100%);
+        box-shadow:0 18px 38px rgba(9,16,50,.30);margin-bottom:12px;}
+body>.sub #pageUpd{color:#e8ecfb;font-weight:700;}
+body>.sub #headCash{color:var(--gold);font-weight:800;}
+body>.sub .ver-badge{background:rgba(255,255,255,.08);color:#cfd9ff;border:1px solid rgba(255,255,255,.14);border-radius:999px;padding:1px 8px;font-size:10.5px;}
+
+.err-banner{border-radius:14px;}
+.market-badge{border-radius:999px;}
+.tip{background:rgba(255,255,255,.72);border:1px solid var(--line);border-left:3px solid var(--gold2);border-radius:14px;
+     color:#4d5673;font-size:11.5px;line-height:1.7;padding:10px 12px;box-shadow:0 4px 14px rgba(16,26,72,.04);}
+.tip b{color:#1c2a6b;}
+
+/* ---- 标签栏 ---- */
+.tabs{background:rgba(236,239,248,.9);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);padding:10px 0 10px;gap:6px;margin-bottom:12px;
+      border-bottom:1px solid rgba(16,26,72,.05);}
+.tab-btn{border-radius:14px;font-size:13px;font-weight:700;color:#33407a;background:rgba(255,255,255,.9);
+         border:1px solid var(--line);box-shadow:0 2px 8px rgba(16,26,72,.06);transition:transform .12s,box-shadow .12s;}
+.tab-btn:active{transform:scale(.96);}
+.tab-btn.active{background:linear-gradient(135deg,#0d1748 0%,#1e318f 60%,#2c44b4 100%);color:var(--gold);border-color:rgba(242,198,109,.45);
+                box-shadow:0 8px 20px rgba(16,26,72,.32);}
+
+/* ---- 搜索 & 资金面板 ---- */
+.search-box input{border-radius:14px;border:1px solid var(--line);background:#fff;box-shadow:inset 0 1px 3px rgba(16,26,72,.04);}
+.search-box button{border-radius:14px;background:linear-gradient(135deg,#0d1748,#243aa0);color:var(--gold);font-weight:700;border:none;
+                   box-shadow:0 6px 16px rgba(16,26,72,.25);}
+.budget-panel,#fundPanel{background:linear-gradient(140deg,#0a1238 0%,#14235f 55%,#1f338f 100%)!important;border-radius:22px!important;
+        border:1px solid rgba(242,198,109,.22);box-shadow:0 16px 36px rgba(9,16,50,.28),inset 0 1px 0 rgba(255,255,255,.06)!important;color:#e8ecfb!important;}
+#fundPanel .fp-lab{color:#93a3d6!important;}
+#fundPanel .fp-val{color:#fff!important;}
+#fundPanel .fp-row b,#fundPanel b{color:var(--gold);}
+#fundPanel .fp-total,#fundPanel .fp-tot{border-top:1px solid rgba(255,255,255,.12)!important;}
+#fundPanel .fp-gold{color:var(--gold)!important;}
+#fundPanel .fp-blackgold{color:#ffe19a!important;}
+#fundPanel .fp-darkgreen{color:#7fe0a6!important;}
+
+/* ---- 浅色卡片统一高级质感 ---- */
+.card{border-radius:20px;border:1px solid var(--line);background:linear-gradient(180deg,#ffffff 0%,#fbfcff 100%);
+      box-shadow:0 10px 28px rgba(16,26,72,.07);}
+.card-top .name{letter-spacing:.2px;font-weight:800;}
+.short-term{border:1px solid rgba(217,164,65,.45)!important;box-shadow:0 14px 36px rgba(180,120,20,.14)!important;}
+.st-summary{border-radius:14px;}
+.st-buy{border-radius:14px;background-image:linear-gradient(135deg,#e0392f,#b71c1c);box-shadow:0 6px 16px rgba(183,28,28,.28);font-weight:700;}
+.st-sell{border-radius:12px;}
+.st-item{border-top:1px dashed rgba(16,26,72,.10);}
+#autoCard{border-radius:20px;}
+
+/* ========== 今日总览（深色鎏金面板） ========== */
+.sp3-dash{position:relative;border-radius:24px;padding:16px 14px 8px;margin:0 0 14px;color:#dfe6ff;overflow:hidden;
+          background:radial-gradient(480px 220px at 100% -40%,rgba(242,198,109,.20) 0%,rgba(242,198,109,0) 70%),
+                     linear-gradient(158deg,#0a1238 0%,#121f58 48%,#1b2d80 100%);
+          border:1px solid rgba(242,198,109,.26);box-shadow:0 20px 46px rgba(9,16,50,.26),inset 0 1px 0 rgba(255,255,255,.07);}
+.sp3-dash-head{display:flex;justify-content:space-between;align-items:flex-end;margin-bottom:12px;padding:0 4px;}
+.sp3-dash-kicker{font-size:9.5px;letter-spacing:2.2px;color:rgba(242,198,109,.75);font-weight:700;margin-bottom:2px;white-space:nowrap;}
+.sp3-dash-title{font-size:19px;font-weight:800;letter-spacing:1px;
+        background:linear-gradient(90deg,#fff6dd 0%,#f2c66d 55%,#d9a441 100%);-webkit-background-clip:text;background-clip:text;color:transparent;}
+.sp3-dash-upd{font-size:10.5px;color:#8fa0d8;text-align:right;white-space:nowrap;}
+.sp3-tiles{display:grid;grid-template-columns:repeat(2,1fr);gap:9px;margin-bottom:10px;}
+.sp3-tile{background:rgba(255,255,255,.065);border:1px solid rgba(255,255,255,.09);border-radius:16px;padding:11px 13px;
+          box-shadow:inset 0 1px 0 rgba(255,255,255,.06);}
+.sp3-tile .k{font-size:11px;color:#94a4d8;margin-bottom:3px;letter-spacing:.3px;}
+.sp3-tile .v{font-size:21px;font-weight:800;color:#fff;line-height:1.25;letter-spacing:.2px;font-variant-numeric:tabular-nums;}
+.sp3-tile .v small{font-size:12px;font-weight:700;margin-left:4px;color:#c7d2f5;}
+.sp3-tile .s{font-size:11px;color:#93a3d6;margin-top:3px;}
+.sp3-panel{background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.075);border-radius:18px;padding:12px 13px;margin-bottom:9px;}
+.sp3-panel-h{display:flex;justify-content:space-between;align-items:center;font-size:12.5px;font-weight:800;color:#f4d48a;margin-bottom:8px;letter-spacing:.2px;}
+.sp3-panel-h small{font-weight:400;color:#8b9cd3;font-size:10.5px;}
+.sp3-kv{display:flex;flex-wrap:wrap;gap:7px 16px;font-size:12px;color:#c2cdf3;}
+.sp3-kv b{color:#fff;font-weight:800;font-variant-numeric:tabular-nums;}
+.sp3-note{font-size:10.5px;color:#8b9cd3;margin-top:7px;line-height:1.6;}
+.sp3-bar{height:7px;border-radius:999px;background:rgba(255,255,255,.10);overflow:hidden;margin:4px 0 8px;}
+.sp3-bar>i{display:block;height:100%;border-radius:999px;}
+.sp3-chips{display:flex;flex-wrap:wrap;gap:5px;margin-top:8px;}
+.sp3-chip{font-size:10.5px;padding:2px 8px;border-radius:8px;background:rgba(255,255,255,.08);color:#c7d2f5;white-space:nowrap;}
+.sp3-chip.win{background:rgba(255,120,110,.16);color:#ffa39b;}
+.sp3-chip.lose{background:rgba(80,215,150,.14);color:#7fe3ae;}
+.sp3-foot{font-size:10px;color:#6f7fb8;text-align:center;padding:4px 0 10px;letter-spacing:.5px;}
+.sp3-tr{display:inline-block;font-size:11px;padding:1px 8px;border-radius:999px;margin:2px 0 2px 4px;font-weight:700;border:1px solid transparent;}
+.sp3-tr.ok{background:#eaf7ee;color:#1b6b3a;border-color:#bfe5cc;}
+.sp3-tr.no{background:#ffeceb;color:#a3261c;border-color:#f4c2bd;}
+
+/* ---- 资金曲线 ---- */
+.sp3-chart{width:100%;display:block;margin:2px 0 4px;}
+.sp3-legend{display:flex;gap:14px;font-size:10.5px;color:#9fb0e6;margin-top:2px;flex-wrap:wrap;}
+.sp3-legend i{display:inline-block;width:14px;height:3px;border-radius:2px;vertical-align:middle;margin-right:5px;}
+
+/* ---- 本周战报 ---- */
+.sp3-week-big{display:flex;align-items:baseline;gap:8px;margin:4px 0 8px;}
+.sp3-week-big b{font-size:24px;font-variant-numeric:tabular-nums;letter-spacing:.3px;}
+.sp3-week-big span{font-size:11px;color:#93a3d6;}
+
+/* ========== 信号铃铛 / 面板 / Toast ========== */
+#manualRefreshBtn{left:auto!important;right:14px!important;bottom:22px!important;background:linear-gradient(135deg,#0d1748,#243aa0)!important;color:#f2c66d!important;border:1px solid rgba(242,198,109,.5)!important;box-shadow:0 10px 26px rgba(9,16,50,.42)!important;}
+#sp3Bell{position:fixed;left:14px;bottom:20px;width:50px;height:50px;border-radius:50%;z-index:10040;cursor:pointer;
+  display:flex;align-items:center;justify-content:center;font-size:20px;
+  background:radial-gradient(circle at 30% 25%,#2b43b0 0%,#0c1648 70%);border:1.5px solid rgba(242,198,109,.7);
+  box-shadow:0 10px 26px rgba(9,16,50,.42),inset 0 1px 0 rgba(255,255,255,.18);user-select:none;-webkit-tap-highlight-color:transparent;}
+#sp3Bell:active{transform:scale(.94);}
+.sp3-dot{position:absolute;top:-2px;right:-2px;min-width:19px;height:19px;padding:0 5px;border-radius:999px;background:#e0392f;color:#fff;
+  font-style:normal;font-size:10.5px;font-weight:800;display:flex;align-items:center;justify-content:center;box-shadow:0 2px 6px rgba(0,0,0,.35);border:2px solid #fff;}
+.sp3-mask{position:fixed;inset:0;background:rgba(5,9,28,.58);-webkit-backdrop-filter:blur(5px);backdrop-filter:blur(5px);z-index:10050;display:none;align-items:flex-end;justify-content:center;}
+.sp3-mask.on{display:flex;}
+.sp3-sheet{width:100%;max-width:680px;max-height:74vh;overflow:auto;border-radius:24px 24px 0 0;padding:16px 16px 26px;
+  background:linear-gradient(170deg,#0b1440 0%,#13225f 60%,#1a2d85 100%);color:#dfe6ff;border-top:1px solid rgba(242,198,109,.45);
+  box-shadow:0 -20px 50px rgba(3,7,24,.5);}
+.sp3-sheet-head{display:flex;justify-content:space-between;align-items:center;font-size:15px;color:#f4d48a;font-weight:800;}
+.sp3-sheet-x{font-size:12px;color:#cfd9ff;background:rgba(255,255,255,.1);border-radius:999px;padding:4px 12px;cursor:pointer;}
+.sp3-sheet-sub{font-size:10.5px;color:#8b9cd3;line-height:1.7;margin:6px 0 10px;}
+.sp3-mini-btn{font-size:10.5px;color:#2a1a00;background:linear-gradient(135deg,#f6d68e,#d9a441);border:none;border-radius:999px;padding:3px 10px;font-weight:700;margin-left:6px;cursor:pointer;}
+.sp3-siglist{display:flex;flex-direction:column;gap:8px;}
+.sp3-sig{background:rgba(255,255,255,.055);border:1px solid rgba(255,255,255,.08);border-radius:14px;padding:10px 12px;}
+.sp3-sig .t{font-size:12.5px;font-weight:800;color:#fff;margin-bottom:2px;}
+.sp3-sig .m{font-size:11.5px;color:#c2cdf3;line-height:1.6;white-space:pre-wrap;word-break:break-word;}
+.sp3-sig .ts{font-size:10px;color:#7e8fc8;margin-top:4px;}
+.sp3-toast{position:fixed;top:12px;left:50%;transform:translate(-50%,-140%);z-index:10060;max-width:92vw;width:max-content;
+  background:linear-gradient(135deg,#0b1440,#1e3190);color:#fff;border:1px solid rgba(242,198,109,.55);border-radius:16px;
+  padding:10px 15px;box-shadow:0 14px 34px rgba(4,8,28,.45);transition:transform .32s cubic-bezier(.2,.9,.3,1.2);cursor:pointer;}
+.sp3-toast.on{transform:translate(-50%,0);}
+.sp3-toast b{display:block;font-size:12.5px;color:#f4d48a;margin-bottom:2px;}
+.sp3-toast span{font-size:11.5px;color:#dfe6ff;display:block;max-width:74vw;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;}
+
+
+/* =====================================================================
+   SP3 UI 5.0 · 暗黑指挥舱（方案A）—— 覆盖全站为深空霓虹终端风
+   ===================================================================== */
+html,body{background:#050a1c!important;color:#e6ecff!important;}
+body{background-image:linear-gradient(rgba(56,189,248,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(56,189,248,.05) 1px,transparent 1px),
+  radial-gradient(720px 300px at 100% -60px,rgba(139,92,246,.28) 0%,rgba(5,10,28,0) 65%),
+  radial-gradient(600px 300px at -10% 120px,rgba(34,211,238,.14) 0%,rgba(5,10,28,0) 65%)!important;
+  background-size:22px 22px,22px 22px,auto,auto!important;background-repeat:repeat,repeat,no-repeat,no-repeat!important;background-attachment:fixed!important;}
+/* 顶栏名片 → 终端标题条 */
+body>h1{border-radius:18px 18px 0 0;background-image:linear-gradient(90deg,#071233 0%,#0c1e52 60%,#1a1f6e 100%)!important;border:1px solid rgba(56,189,248,.28);border-bottom:none;letter-spacing:1.2px;font-size:20px;}
+body>h1::after{background:linear-gradient(90deg,#22d3ee,rgba(139,92,246,.6),rgba(0,0,0,0))!important;height:1.5px!important;}
+body>h1 .ver-badge.brand{background:linear-gradient(135deg,#22d3ee,#8b5cf6)!important;color:#04102a!important;box-shadow:0 0 16px rgba(34,211,238,.45)!important;}
+body>.sub{border-radius:0 0 18px 18px;background-image:linear-gradient(90deg,#071233 0%,#0c1e52 60%,#1a1f6e 100%)!important;border:1px solid rgba(56,189,248,.28);border-top:none;color:#8fa6dd!important;box-shadow:0 14px 34px rgba(0,0,0,.45)!important;}
+body>.sub #pageUpd{color:#22d3ee!important;}
+body>.sub #headCash{color:#fbbf24!important;}
+body>.sub .ver-badge{background:rgba(34,211,238,.1)!important;color:#7dd3fc!important;border-color:rgba(34,211,238,.3)!important;}
+/* 标签栏 */
+.tabs{background:rgba(6,12,32,.92)!important;border-bottom:1px solid rgba(56,189,248,.18)!important;-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);}
+.tab-btn{background:rgba(13,28,68,.8)!important;color:#8fa6dd!important;border:1px solid rgba(56,189,248,.2)!important;box-shadow:none!important;}
+.tab-btn.active{background:linear-gradient(135deg,rgba(34,211,238,.22),rgba(139,92,246,.3))!important;color:#22d3ee!important;border-color:rgba(34,211,238,.65)!important;box-shadow:0 0 18px rgba(34,211,238,.25)!important;}
+.tab-btn.sp3-lv-btn{background:rgba(139,92,246,.14)!important;color:#c4b5fd!important;border-color:rgba(139,92,246,.45)!important;}
+.tab-btn.sp3-lv-btn.active{background:linear-gradient(135deg,rgba(139,92,246,.5),rgba(34,211,238,.3))!important;color:#fff!important;border-color:rgba(167,139,250,.85)!important;box-shadow:0 0 18px rgba(139,92,246,.4)!important;}
+/* 搜索 / 提示 / 资金面板 */
+.search-box input{background:rgba(13,28,68,.72)!important;color:#e6ecff!important;border:1px solid rgba(56,189,248,.25)!important;box-shadow:none!important;}
+.search-box input::placeholder{color:#6f84c9!important;}
+.search-box button{background:linear-gradient(135deg,#0891b2,#6d28d9)!important;color:#fff!important;box-shadow:0 0 16px rgba(34,211,238,.3)!important;}
+.tip{background:rgba(13,28,68,.55)!important;color:#9fb0e6!important;border:1px solid rgba(56,189,248,.16)!important;border-left:3px solid #22d3ee!important;box-shadow:none!important;}
+.tip b{color:#7dd3fc!important;}
+.budget-panel,#fundPanel{background:linear-gradient(140deg,#081334 0%,#0c1e52 55%,#151a5e 100%)!important;border:1px solid rgba(56,189,248,.28)!important;box-shadow:0 0 26px rgba(34,211,238,.10),inset 0 1px 0 rgba(255,255,255,.05)!important;}
+#fundPanel .fp-lab{color:#7f93cf!important;}
+#fundPanel .fp-row b,#fundPanel b{color:#22d3ee!important;}
+#fundPanel .fp-gold{color:#22d3ee!important;}
+#fundPanel .fp-blackgold{color:#fbbf24!important;}
+.err-banner{background:rgba(255,107,122,.12)!important;color:#ffb3bb!important;border:1px solid rgba(255,107,122,.35)!important;}
+.market-badge{background:rgba(34,211,238,.12)!important;color:#7dd3fc!important;border:1px solid rgba(34,211,238,.3)!important;}
+/* 卡片统一 → 深空玻璃 */
+.card{border-radius:16px!important;background:linear-gradient(160deg,rgba(16,32,80,.92),rgba(9,18,48,.92))!important;border:1px solid rgba(56,189,248,.2)!important;box-shadow:0 0 26px rgba(34,211,238,.08)!important;color:#e6ecff!important;}
+.short-term{border:1px solid rgba(251,191,36,.4)!important;box-shadow:0 0 26px rgba(251,191,36,.12)!important;}
+#stRecContainer .st-item{background:rgba(11,24,62,.75)!important;border:1px solid rgba(56,189,248,.2)!important;border-radius:14px!important;color:#e6ecff!important;}
+.st-summary{background:rgba(251,191,36,.1)!important;color:#fde68a!important;border-radius:12px!important;}
+.foot{color:#5d72b5!important;}
+/* 两条线：中长线价值 → 暗色化 */
+#tabVal .sp3-v-hero{background-image:radial-gradient(120% 140% at 100% 0%,rgba(139,92,246,.4),rgba(8,19,52,.95) 55%)!important;border:1px solid rgba(139,92,246,.4)!important;box-shadow:0 0 40px rgba(34,211,238,.12)!important;border-radius:20px!important;}
+.sp3-v-hero .t{color:#e6ecff!important;}
+.sp3-v-hero .k,.sp3-v-hero .u{color:#22d3ee!important;}
+.sp3-v-hero .s{color:#8fa6dd!important;}
+.sp3-v-acct .it{background:rgba(13,28,68,.78)!important;border:1px solid rgba(56,189,248,.2)!important;box-shadow:none!important;border-radius:14px!important;}
+.sp3-v-acct .it .k{color:#7f93cf!important;}
+.sp3-v-acct .it .v{color:#22d3ee!important;}
+.sp3-v-acct .it .s{color:#6f84c9!important;}
+.sp3-v-sec{color:#7dd3fc!important;}
+.sp3-v-sec small{color:#6f84c9!important;}
+.sp3-v-card{background:linear-gradient(160deg,rgba(16,32,80,.92),rgba(9,18,48,.92))!important;border:1px solid rgba(56,189,248,.2)!important;box-shadow:0 0 22px rgba(34,211,238,.07)!important;border-radius:16px!important;color:#e6ecff!important;}
+.sp3-v-top .nm{color:#e6ecff!important;}
+.sp3-v-top .cd{color:#7f93cf!important;}
+.sp3-v-top .px{color:#ff6b7a!important;}
+.sp3-v-tag{background:rgba(34,211,238,.1)!important;color:#7dd3fc!important;border-color:rgba(34,211,238,.3)!important;}
+.sp3-v-tag.gold{background:rgba(251,191,36,.12)!important;color:#fbbf24!important;border-color:rgba(251,191,36,.35)!important;}
+.sp3-v-tag.grn{background:rgba(61,220,151,.12)!important;color:#3ddc97!important;border-color:rgba(61,220,151,.3)!important;}
+.sp3-v-kv{color:#8fa6dd!important;}
+.sp3-v-kv b{color:#e6ecff!important;}
+.sp3-v-why{background:rgba(255,255,255,.05)!important;color:#a9b6dc!important;}
+.sp3-v-lv{background:rgba(251,191,36,.08)!important;color:#fbbf24!important;}
+.sp3-v-empty{background:rgba(13,28,68,.55)!important;color:#7f93cf!important;border-color:rgba(56,189,248,.25)!important;}
+.sp3-v-note{color:#5d72b5!important;}
+.sp3-ctag{background:rgba(251,191,36,.12)!important;color:#fbbf24!important;border-color:rgba(251,191,36,.4)!important;}
+.sp3-ctag.bad{background:rgba(255,107,122,.12)!important;color:#ff8f99!important;border-color:rgba(255,107,122,.35)!important;}
+/* 总览面板（#sp3Dash）暗色霓虹微调 */
+.sp3-dash{background:linear-gradient(165deg,rgba(10,20,54,.95),rgba(6,12,32,.95))!important;border:1px solid rgba(56,189,248,.22)!important;border-radius:22px!important;box-shadow:0 0 34px rgba(34,211,238,.08)!important;}
+.sp3-tile{background:rgba(13,28,68,.82)!important;border:1px solid rgba(56,189,248,.2)!important;border-radius:14px!important;}
+.sp3-tile .k{color:#7f93cf!important;}
+.sp3-panel{background:rgba(11,24,62,.72)!important;border:1px solid rgba(56,189,248,.16)!important;border-radius:16px!important;}
+.sp3-panel-h span{color:#7dd3fc!important;}
+.sp3-dash-kicker{color:#22d3ee!important;}
+.sp3-dash-title{color:#e6ecff!important;}
+.sp3-chip{background:rgba(34,211,238,.08)!important;border-color:rgba(34,211,238,.22)!important;color:#a9b6dc!important;}
+/* 铃铛 / 浮钮 → 霓虹 */
+#sp3Bell{background:radial-gradient(circle at 30% 25%,#0891b2 0%,#0a1240 72%)!important;border:1.5px solid rgba(34,211,238,.8)!important;box-shadow:0 0 22px rgba(34,211,238,.45),inset 0 1px 0 rgba(255,255,255,.18)!important;}
+#manualRefreshBtn{background:linear-gradient(135deg,#0891b2,#6d28d9)!important;color:#fff!important;border:1px solid rgba(34,211,238,.7)!important;box-shadow:0 0 20px rgba(34,211,238,.35)!important;}
+.sp3-sheet{background:linear-gradient(170deg,#071233 0%,#0c1e52 60%,#16206a 100%)!important;border-top:1px solid rgba(34,211,238,.5)!important;}
+.sp3-sheet-head{color:#22d3ee!important;}
+.sp3-mini-btn{background:linear-gradient(135deg,#22d3ee,#8b5cf6)!important;color:#04102a!important;}
+.sp3-toast{background:linear-gradient(135deg,#071233,#16206a)!important;border-color:rgba(34,211,238,.6)!important;}
+.sp3-toast b{color:#22d3ee!important;}
+
+
+body>h1::before{content:"◈ ";color:#22d3ee;font-weight:900;}
+#hdrHealth{background:rgba(34,211,238,.08)!important;color:#7dd3fc!important;border-bottom:1px solid rgba(56,189,248,.18)!important;}
+/* 自检浮层 / 顶部告警条 / 页内按钮 → 暗色 */
+#scDetail{background:linear-gradient(170deg,#0a1638,#0c1e52)!important;color:#dfe6ff!important;border:1px solid rgba(56,189,248,.35)!important;border-radius:16px!important;box-shadow:0 14px 40px rgba(0,0,0,.6)!important;}
+#scDetail h4{color:#22d3ee!important;}
+#scDetail .it{border-bottom:1px dashed rgba(56,189,248,.18)!important;color:#c9d4f5!important;}
+#scDetail .it b{color:#e6ecff!important;}
+#scDetail button{background:linear-gradient(135deg,#0891b2,#6d28d9)!important;color:#fff!important;border:none!important;border-radius:12px!important;padding:8px 14px!important;margin:6px 8px 0 0!important;font-weight:700!important;}
+#scDetail button.close{background:rgba(255,255,255,.1)!important;color:#cfd9ff!important;}
+#stAlertBar{background:linear-gradient(90deg,#7f1d1d,#b91c1c)!important;border-bottom:1px solid rgba(255,107,122,.6)!important;}
+button{color:inherit;}
+.tab-page button:not(.tab-btn){background:linear-gradient(135deg,rgba(34,211,238,.25),rgba(139,92,246,.32))!important;color:#e6ecff!important;border:1px solid rgba(56,189,248,.4)!important;box-shadow:0 0 14px rgba(34,211,238,.18)!important;}
+
+/* ===== AI 市场脉搏（首页顶部圆环）===== */
+.sp3-pulse{position:relative;margin:0 0 12px;padding:16px 16px 14px;border-radius:20px;overflow:hidden;
+  background:radial-gradient(120% 140% at 100% 0%,rgba(139,92,246,.38),rgba(10,20,56,.92) 55%);
+  border:1px solid rgba(139,92,246,.38);box-shadow:0 0 40px rgba(34,211,238,.12);}
+.sp3-pulse .lab{font-size:10px;letter-spacing:2.4px;color:#22d3ee;font-weight:800;}
+.sp3-pulse .rw{display:flex;align-items:center;gap:15px;margin-top:10px;}
+.sp3-pulse .rg{width:88px;height:88px;border-radius:50%;flex:0 0 auto;display:flex;align-items:center;justify-content:center;
+  background:conic-gradient(#fbbf24 0 var(--p,50%),rgba(255,255,255,.09) 0);box-shadow:0 0 22px rgba(251,191,36,.25);}
+.sp3-pulse .rg i{width:69px;height:69px;border-radius:50%;background:#0a1230;display:flex;flex-direction:column;align-items:center;justify-content:center;font-style:normal;}
+.sp3-pulse .rg b{font-size:22px;color:#fbbf24;line-height:1;font-variant-numeric:tabular-nums;}
+.sp3-pulse .rg span{font-size:9.5px;color:#8b9cf0;margin-top:3px;}
+.sp3-pulse h2{font-size:16px;font-weight:800;color:#e6ecff;margin:0;}
+.sp3-pulse p{font-size:11px;color:#9fb0e6;line-height:1.7;margin-top:4px;}
+.sp3-pulse .tk{display:flex;gap:14px;margin-top:10px;font-size:10.5px;color:#7f93cf;overflow:hidden;white-space:nowrap;border-top:1px solid rgba(56,189,248,.15);padding-top:8px;}
+.sp3-pulse .tk b{color:#22d3ee;}
+
+/* ========== 两条线：中长线价值 ========== */
+.tab-btn.sp3-lv-btn{color:#7a4b00;background:linear-gradient(135deg,#fff3d6,#ffe2a6);border:1px solid rgba(217,164,65,.55);}
+.tab-btn.sp3-lv-btn.active{background:linear-gradient(135deg,#5b3a00,#b97f14 60%,#e0a93a)!important;color:#fff8e6!important;border-color:rgba(255,225,154,.8)!important;box-shadow:0 8px 20px rgba(120,80,10,.32);}
+#tabVal{padding-bottom:8px;}
+.sp3-v-hero{background-color:#0b1440;background-image:radial-gradient(420px 160px at 92% -30%,rgba(242,198,109,.42) 0%,rgba(242,198,109,0) 70%),linear-gradient(135deg,#091032 0%,#132258 55%,#20338f 100%);color:#fff;border-radius:22px;padding:16px 18px;margin-bottom:12px;box-shadow:0 14px 32px rgba(9,16,50,.28);}
+.sp3-v-hero .k{font-size:10px;letter-spacing:2.2px;color:#f2c66d;font-weight:800;opacity:.9;}
+.sp3-v-hero .t{font-size:22px;font-weight:800;margin:4px 0;letter-spacing:.5px;}
+.sp3-v-hero .s{font-size:11.5px;color:#9fb0e6;line-height:1.7;}
+.sp3-v-hero .u{font-size:10.5px;color:#f2c66d;margin-top:6px;}
+.sp3-v-acct{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-bottom:12px;}
+.sp3-v-acct .it{background:#fff;border:1px solid var(--line);border-radius:16px;padding:10px 6px;text-align:center;box-shadow:0 6px 18px rgba(16,26,72,.06);}
+.sp3-v-acct .it .k{font-size:10px;color:#7a86ad;margin-bottom:2px;}
+.sp3-v-acct .it .v{font-size:16px;font-weight:800;font-variant-numeric:tabular-nums;}
+.sp3-v-acct .it .s{font-size:9.5px;color:#8a94b5;margin-top:1px;}
+.sp3-v-sec{display:flex;align-items:center;justify-content:space-between;font-size:13px;font-weight:800;color:#1c2a6b;margin:14px 2px 8px;}
+.sp3-v-sec small{font-size:10.5px;color:#7a86ad;font-weight:600;}
+.sp3-v-card{background:linear-gradient(180deg,#ffffff 0%,#fbfcff 100%);border:1px solid var(--line);border-radius:20px;padding:14px 15px;margin-bottom:10px;box-shadow:0 10px 26px rgba(16,26,72,.07);}
+.sp3-v-top{display:flex;justify-content:space-between;align-items:flex-start;gap:8px;}
+.sp3-v-top .nm{font-size:17px;font-weight:800;color:#141a33;}
+.sp3-v-top .cd{font-size:11px;color:#95a0c2;margin-top:1px;}
+.sp3-v-top .px{text-align:right;font-size:18px;font-weight:800;color:#c62828;font-variant-numeric:tabular-nums;}
+.sp3-v-top .ch{font-size:12px;font-weight:700;text-align:right;}
+.sp3-v-tags{display:flex;flex-wrap:wrap;gap:5px;margin:8px 0 4px;}
+.sp3-v-tag{font-size:10.5px;padding:2px 8px;border-radius:999px;background:#eef2ff;color:#2a3fa6;border:1px solid rgba(42,63,166,.15);font-weight:700;}
+.sp3-v-tag.gold{background:#fff5df;color:#8a5a00;border-color:rgba(217,164,65,.35);}
+.sp3-v-tag.grn{background:#e9f8ef;color:#1b7a3d;border-color:rgba(27,122,61,.18);}
+.sp3-v-kv{display:grid;grid-template-columns:1fr 1fr;gap:2px 12px;font-size:11.5px;color:#4d5673;margin-top:6px;line-height:1.75;}
+.sp3-v-kv b{color:#141a33;}
+.sp3-v-why{font-size:11.5px;color:#5a6585;background:#f6f8ff;border-radius:12px;padding:7px 10px;margin-top:8px;line-height:1.75;}
+.sp3-v-lv{display:flex;justify-content:space-between;font-size:11.5px;margin-top:8px;background:#fff8e8;border-radius:12px;padding:7px 10px;color:#6b4a00;}
+.sp3-v-lv b{font-size:12.5px;}
+.sp3-v-empty{font-size:12px;color:#8a94b5;background:#fff;border:1px dashed rgba(16,26,72,.15);border-radius:16px;padding:14px;text-align:center;}
+.sp3-v-note{font-size:10.5px;color:#8a94b5;line-height:1.75;margin:12px 2px 4px;}
+.sp3-tagline{display:flex;flex-wrap:wrap;gap:4px;margin-top:6px;}
+.sp3-ctag{font-size:10px;font-weight:700;padding:1px 7px;border-radius:999px;background:#fff1d6;color:#8a5a00;border:1px solid rgba(217,164,65,.4);}
+.sp3-ctag.bad{background:#ffe8e6;color:#c62828;border-color:rgba(198,40,40,.22);}
+@media (max-width:480px){ .sp3-v-acct{grid-template-columns:repeat(2,1fr);} }
+
+@media (max-width:480px){ .tabs{gap:4px;padding:8px 0;} .tab-btn{font-size:11px;padding:9px 0;letter-spacing:-.4px;border-radius:11px;} }
+</style>
+
 </head><body>
 <div id="wxTip" style="display:none;background:#e8f5e9;color:#2e7d32;border:1px solid #a5d6a7;border-radius:8px;padding:8px 10px;font-size:12px;margin-bottom:10px;">📱 已在微信内打开，功能完整可用；如需全屏/横屏体验，点右上角「···」→「在浏览器打开」</div>
 <script>
@@ -208,7 +527,7 @@
 <div class="sub">更新于 <span id="pageUpd">2026-12-11 13:45</span> · 数据源：腾讯 · 当前可用资金 ¥<span id="headCash">--</span> <span class="ver-badge" id="verBadge">v20261211i</span></div>
 <div id="errBanner" class="err-banner"></div>
 <div id="marketStatus" class="market-badge" style="display:none"></div>
-<div class="tip"><b>怎么用：</b>看卡片【状态】——"可买"按【建议买入区间】挂限价单，单只不超过3300元买足手数；"等回踩"别追高；"观望"先别碰。<br>
+<div class="tip"><b>怎么用：</b>看卡片【状态】——"可买"按【建议买入区间】挂限价单，单只不超过2054元买足手数；"等回踩"别追高；"观望"先别碰。<br>
 <b>🏆最优/⭐优选/关注</b>=大师量化打分分级（利弗莫尔趋势启动+欧奈尔量价齐升+站上5日线+换手+估值）。<br>
 买入后设好<b>止损</b>(跌到就走)和<b>止盈</b>(涨到落袋)。<b>提醒：</b>数据筛选，非投资建议；涨跌有风险，控制仓位。</div>
 <div class="tabs" id="mainTabs">
@@ -216,6 +535,12 @@
   <button class="tab-btn" data-tab="tabCand">⭐ 特别关注</button>
   <button class="tab-btn" data-tab="tabHold">📊 我的持仓</button>
   <button class="tab-btn" data-tab="tabFav">📌 自选股</button>
+  
+  
+  
+  
+  
+  <a class="tab-btn sp3-lv-btn" href="value.html?v=20261220a">🏦 中长线</a>
   <a class="tab-btn" href="plan-202612.html" style="text-decoration:none;">📅 12月计划</a>
 </div>
 <div class="search-box">
@@ -226,8 +551,25 @@
 <div class="budget-panel" id="fundPanel"></div>
 
 <div class="tab-page active" id="tabRec">
-<div id="moodBar" style="margin:8px 0;padding:8px 10px;border-radius:10px;background:#f5f7fa;border:1px solid #e3e8ef;font-size:12px;color:#39424e;"><div style="display:flex;align-items:center;gap:6px;"><b>🌡 情绪温度</b><b id="moodScore" style="color:#8a929b;">--</b><span id="moodTag" style="padding:1px 7px;border-radius:9px;background:#eceff1;color:#607d8b;">加载中</span><span id="moodUpd" style="margin-left:auto;color:#8a929b;">--</span></div><div id="moodRow" style="margin-top:4px;display:flex;flex-wrap:wrap;gap:5px 12px;"></div><div id="moodInd" style="margin-top:3px;color:#6b7682;">涨停梯队与板块热度加载中…</div></div><div id="stRecContainer"><div class="card short-term">  <div class="card-top"><div class="name">📈 今日短线推荐</div>    <div class="st-date">2026-12-18 · 14:31 盘中刷新 · 1 只 · 全凯利单只上限 2054</div></div>  <div class="st-summary"><b>市场综述：</b>12-17 收盘：上证 3616.04（−0.17%）、深成 10813.23（+0.07%）、创业板 2366.47（+0.31%）。12-18 07:36 盘前选股（防守档门槛 9 分）：全市场 5582 只中仅 1 只达标——天安新材（10 分，昨收 10.00、当日 +2.88%、量比 1.93、换手 4.94%、站上5日线）；如实报 1 只、不凑数。｜13:32 午后复核：天安新材跌破 -3% 破位淘汰（9.64 元 -3.60%），补位池补入侨银股份（14 分，8.37 元 +1.45%，量比2.01、换手1.54%）；名单 1 只、不凑数。</div>  <div class="st-item" data-entry="8.37"><div class="st-top"><b style="color:#1a237e;">侨银股份</b><span class="st-badge">✓ 可买</span><span class="st-code">sz002973</span><span class="st-price price" data-code="sz002973" style="color:#2e7d32;">¥8.51</span> <span class="st-chg chg" data-code="sz002973">+3.15%</span></div><div class="st-reason">✅ 可买理由：V3.3评分14分（温和上行(0.5~2%·回测最优区)、温和放量(量价齐升)、换手适中、近10日走强、近20日温和向上、主力资金流入、估值适中；江恩低位区&lt;1/4(回测低位区胜率领先)）；现价8.37元、当日+1.45%、量比2.01、换手1.54%；单只凯利上限2054元，本单2手约1674元；60日位置0.128、次日上冲频率21.2%、午后复核补位（天安新材跌破-3%淘汰）</div><div class="st-qty">📌 建议买入股数：<b style="color:#c62828;">2手（200股）</b></div><div class="st-math" style="font-size:12px;color:#6d4c41;background:#fff8e1;border-radius:6px;padding:5px 8px;margin:5px 0;">⚖️ 江恩位置 <b>1/8 低位区</b> · 波浪 <b>调整段</b> · 全凯利上限 <b>¥2054</b></div><div class="st-line">📈 涨值巅峰线：<b style="color:#2e7d32;">9.21元</b> · 🛡 跌停锋线：<b style="color:#c62828;">7.95元</b></div><div class="st-ref">买入区间 <b>8.12~8.37</b> · 止损 <b>7.95</b> · 止盈 <b>9.21</b></div><div class="st-warn" data-stwarn="sz002973" data-tp="9.21" data-sl="7.95" data-tp0="9.21" data-sl0="7.95"></div><div class="st-ops"><button class="st-buy" data-stbuy="1" data-code="sz002973" data-name="侨银股份" data-price="8.51">📥 买入</button><button class="st-buy" style="background:#1565c0;" data-kl="1" data-code="sz002973" data-name="侨银股份">📈 K线</button><button class="st-buy" style="background:#2e7d32;" data-stsell="1" data-code="sz002973" data-name="侨银股份" data-price="8.51">📤 卖出</button></div></div>    <div class="st-note">⚠️ ｜13:35 午后复核：天安新材 9.64 元（-3.60%）跌破 -3% 淘汰线，按规则淘汰；补位池补入侨银股份 8.37 元（+1.45%，14 分，江恩位置0.128，换手1.54%，量比2.01），止盈 9.21、止损 7.95、买区 8.12~8.37；防守档门槛 9 分只补足 1 只，不凑数</div></div></div>
-<div class="card" id="autoCard" style="margin-top:10px;"><div class="card-top"><div class="name">🤖 自动交易</div><div class="st-date" id="autoState">已关闭</div><span id="mktTag" style="display:none;margin-left:6px;padding:1px 6px;border-radius:4px;background:#ef6c00;color:#fff;font-size:11px;vertical-align:middle;"></span></div><div class="st-summary" style="font-size:12px;color:#555;line-height:1.6;">规则：工作日 <b>09:35-14:50</b> 每 5 秒检查一次 &rarr; ① <b>自动买入</b>：现价进入买区（推荐价×0.97~×1.00，不高于推荐价，PATCH-38 起不再留 +0.5% 容差）时按预算买足手数（单只上限 <b>3300 元</b>；现金不足时按剩余待建只数均分，保底 1 手），当天每只只买一次；② <b>市场状态闸（2026-11-24）</b>：10:30 后上证高点较昨收 ≥+1% 且现价距高点回落 ≥1% → 判「冲高回落日」，当日新建仓预算减半、最多建 2 只（卖出不受影响）。<br><b>自动卖出</b>：触及止盈 ×1.10、<b style="color:#c62828;">止损（未盈利 -1.5%＝×0.985，触线即快速卖出；三日强力反弹则放宽 -5%＝×0.95；盈利后先判「后续3日有无上涨空间」：无空间→止损＝成本×1.02 锁 +2% 跌破清仓；有空间→按最大盈利点跟踪＝max(峰值×0.97, 成本×1.02)，让利润跑 ×1.10）</b>、周五 14:30 后清仓、尾盘确认闸撤出，任一命中即全部卖出；<b>日内快进快出已停用</b>（2026-11-23：1.2% 窄止损实测 0 胜 6 负，与云端 guard_config 同口径关闭）。<b style="color:#c62828;">每次买卖都会弹提醒并记入下方日志。</b><br><b style="color:#7b1fa2;">手动长期仓（2026-11-26 起纳入）：京东方Ａ/敦煌种业等手动仓同样按「止盈 / 止损 / 守卫预判下行」自动卖出，按钮可单独关闭。</b> <br><b style="color:#6d4c41;">尾盘确认闸（2026-11-23 上线）</b>：当日新建仓若 14:45 仍停在日内下半区（位置&lt;0.40）且未盈利，或浮亏≥1.5%，当日直接撤出、不等次日（14 天 38 笔回放：下半区 13 笔 1 日 −4.35%、胜率 8%；上半区 25 笔 +1.86%、胜率 68%）。 <br><b style="color:#00695c;">自动加仓（2026-11-23 上线）</b>：持仓票出现「ADD 加仓」信号时自动加仓，硬闸为——上证须在 MA5 上方（读 regime.json，缺失即不加）、单只累计 ≤3300 元、每票每日 1 次且间隔 ≥30 分钟、单次加仓额 ≥1500 元，距止盈 <5% / 贴近止损 / 当日涨超 6% 一律不加；试探级信号只加一半额度。<br><b style="color:#1a237e;">📐 决策口径（2026-11-24 定稿·强制）：</b><b>买入</b>只在「✓可买徽章 + 现价落在推荐价×0.97~×1.005 + 当日涨幅≥−1.5% + 云端账本已同步 + 单只≤¥3300 + 当日未买过」同时成立时发生；<b>满仓时不干等：若名单票进入买区（评分≥7、当日涨幅 −1.5%~+2%），而持仓中有一只当日≤−1% 且跌破MA5，则卖出最弱那只腾位、下一轮自动买入（每日最多 3 次、间隔≥30 分钟，且换入票须过盈利空间闸：近20日振幅≥4%、5日内触及+10%概率≥12%；当日买入的票不换出；仅 09:45~14:00）</b>（2026-12-04 起）；<b>卖出</b>只在「止盈×1.10 / <b>止损（盈利后按 3 日空间分流：无空间＝成本×1.02 锁 +2%；有空间＝峰值跟踪 max(峰值×0.97, 成本×1.02)；未盈利仍按 -1.5%（×0.985，三日强力反弹放宽 ×0.95））</b> / 预判下行（云端守卫计算：①<b>自高点回落≥2.5% 且跌破MA5 → 直接清仓</b>（2026-12-04 起生效）；②<b>盈利回撤锁利（三闸合一）：①持仓最高价曾达成本×1.03 ②价格回落至成本×1.02 ③且数据判弱（跌破MA5或MA10）→ 三闸同时成立只卖三分之一（sell_ratio 0.34，整手向下、至少留 1 手），剩余三分之二止损上移到成本线保本、继续跑 ×1.10 止盈；若价格仍站上MA5/MA10（数据看有上行空间）→ 不处理，继续持有</b>（2026-12-04 起，替代原先只到 −5% 才砍的硬直止损；未盈利过的仓位仍以止损×0.95 兜底）；③同时跌破MA5与MA10、评分≥3、连续2轮确认、3分减半4分清仓；页面只消费守卫结论，不重复计算）/ 尾盘确认闸（位置<0.40且未盈利或浮亏≥1.5%）/ 周五14:30清仓」之一命中时发生。<b style="color:#c62828;">没有上述量化依据，一律不下单；不做凭感觉、听消息、追热点的交易。</b> 模拟盘，不连券商，不构成投资建议。</div><div class="st-ops" style="display:flex;gap:8px;flex-wrap:wrap;"><button id="autoToggle" class="st-buy" style="background:#2e7d32;">▶ 开启自动交易</button><button id="autoManualToggle" class="st-buy" style="background:#7b1fa2;min-height:44px;">🛡 手动仓自动卖出：开</button><button id="autoAddToggle" class="st-buy" style="background:#00695c;min-height:44px;">➕ 自动加仓：开</button><button id="autoNotif" class="st-buy" style="background:#1565c0;min-height:44px;">🔔 开启通知</button><button id="autoClearLog" class="st-buy" style="background:#6d4c41;min-height:44px;">🧹 清日志</button></div><div id="guardDecBox" style="margin-top:8px;padding:6px 8px;background:#f5f7fa;border:1px solid #e3e8ef;border-radius:6px;font-size:12px;color:#555;line-height:1.7;">守卫判定加载中…</div><div id="autoLogList" style="margin-top:8px;"><div style="color:#999;font-size:12px;">暂无自动操作记录</div></div></div>
+<!-- SP3-DASH-START -->
+<div id="sp3Pulse" class="sp3-pulse"></div>
+<div id="sp3Dash" class="sp3-dash">
+  <div class="sp3-dash-head">
+    <div><div class="sp3-dash-kicker">PRIVATE DASHBOARD</div><div class="sp3-dash-title">今日总览</div></div>
+    <span class="sp3-dash-upd" id="sp3DashUpd">加载中…</span>
+  </div>
+  <div class="sp3-tiles" id="sp3Tiles"></div>
+  <div class="sp3-panel" id="sp3Curve"></div>
+  <div class="sp3-panel" id="sp3Sent"></div>
+  <div class="sp3-panel" id="sp3Bench"></div>
+  <div class="sp3-panel" id="sp3Score"></div>
+  <div class="sp3-panel" id="sp3Reco"></div>
+  <div class="sp3-panel" id="sp3Week"></div>
+  <div class="sp3-foot">数据筛选 · 非投资建议 · 涨跌有风险，控制仓位</div>
+</div>
+<!-- SP3-DASH-END -->
+<div id="moodBar" style="margin:8px 0;padding:8px 10px;border-radius:10px;background:#f5f7fa;border:1px solid #e3e8ef;font-size:12px;color:#39424e;"><div style="display:flex;align-items:center;gap:6px;"><b>🌡 情绪温度</b><b id="moodScore" style="color:#8a929b;">--</b><span id="moodTag" style="padding:1px 7px;border-radius:9px;background:#eceff1;color:#607d8b;">加载中</span><span id="moodUpd" style="margin-left:auto;color:#8a929b;">--</span></div><div id="moodRow" style="margin-top:4px;display:flex;flex-wrap:wrap;gap:5px 12px;"></div><div id="moodInd" style="margin-top:3px;color:#6b7682;">涨停梯队与板块热度加载中…</div></div><div id="stRecContainer"><div class="card short-term">  <div class="card-top"><div class="name">📈 今日短线推荐</div>    <div class="st-date">2026-12-21 · 07:34 开盘前选股 · 5 只 · 全凯利单只上限 2054</div></div>  <div class="st-summary"><b>市场综述：</b>上一交易日（12-18）收盘：上证指数 3619.74 +0.10%、深证成指 10722.55 −0.84%、创业板指 2338.39 −1.19%。今日自检 ALERT（连续两日→防守档门槛 9），全市场 5583 只筛选后 6 只达到 9 分，静态闸门剔除国机汽车（60日位置 0.769 越界、次日上冲频率 48%&lt;50%），最终 5 只，均为当日 +0.6%~+1.7% 的温和上行标的；止盈=推荐价×1.10、未盈利止损=推荐价×0.985。</div>  <div class="st-item" data-entry="4.54"><div class="st-top"><b style="color:#1a237e;">大西洋</b><span class="st-badge">✓ 可买</span><span class="st-code">sh600558</span><span class="st-price price" data-code="sh600558" style="color:#2e7d32;">¥4.54</span> <span class="st-chg chg" data-code="sh600558">+1.57%</span></div><div class="st-reason">✅ 可买理由：V3.3评分11分（温和上行(0.5~2%·回测最优区)、温和放量(量价齐升)、换手活跃、近10日走强、近20日温和向上、主力资金流入、估值适中、站上5日线(欧奈尔·上升趋势确认)；江恩位置0.167）；现价4.54元、当日+1.57%、量比2.76、换手4.23%；单只凯利上限2054元，本单3手约1362元；60日位置0.167、次日上冲频率65%</div><div class="st-qty">📌 建议买入股数：<b style="color:#c62828;">3手（300股）</b></div><div class="st-math" style="font-size:12px;color:#6d4c41;background:#fff8e1;border-radius:6px;padding:5px 8px;margin:5px 0;">⚖️ 江恩位置 <b>1/8 低位区</b> · 波浪 <b>调整段</b> · 全凯利上限 <b>¥2054</b></div><div class="st-line">📈 涨值巅峰线：<b style="color:#2e7d32;">4.99元</b> · 🛡 跌停锋线：<b style="color:#c62828;">4.47元</b></div><div class="st-ref">买入区间 <b>4.40~4.54</b> · 止损 <b>4.47</b> · 止盈 <b>4.99</b></div><div class="st-warn" data-stwarn="sh600558" data-tp="4.99" data-sl="4.47" data-tp0="4.99" data-sl0="4.47"></div><div class="st-ops"><button class="st-buy" data-stbuy="1" data-code="sh600558" data-name="大西洋" data-price="4.54">📥 买入</button><button class="st-buy" style="background:#1565c0;" data-kl="1" data-code="sh600558" data-name="大西洋">📈 K线</button><button class="st-buy" style="background:#2e7d32;" data-stsell="1" data-code="sh600558" data-name="大西洋" data-price="4.54">📤 卖出</button></div></div>  <div class="st-item" data-entry="4.28"><div class="st-top"><b style="color:#1a237e;">海南华铁</b><span class="st-badge">✓ 可买</span><span class="st-code">sh603300</span><span class="st-price price" data-code="sh603300" style="color:#2e7d32;">¥4.28</span> <span class="st-chg chg" data-code="sh603300">+1.66%</span></div><div class="st-reason">✅ 可买理由：V3.3评分11分（温和上行(0.5~2%·回测最优区)、温和放量(量价齐升)、换手活跃、近10日走强、近20日温和向上、主力资金流入、估值适中、站上5日线(欧奈尔·上升趋势确认)；江恩位置0.489）；现价4.28元、当日+1.66%、量比2.01、换手3.43%；单只凯利上限2054元，本单4手约1712元；60日位置0.489、次日上冲频率55%</div><div class="st-qty">📌 建议买入股数：<b style="color:#c62828;">4手（400股）</b></div><div class="st-math" style="font-size:12px;color:#6d4c41;background:#fff8e1;border-radius:6px;padding:5px 8px;margin:5px 0;">⚖️ 江恩位置 <b>4/8 中位</b> · 波浪 <b>末段</b> · 全凯利上限 <b>¥2054</b></div><div class="st-line">📈 涨值巅峰线：<b style="color:#2e7d32;">4.71元</b> · 🛡 跌停锋线：<b style="color:#c62828;">4.22元</b></div><div class="st-ref">买入区间 <b>4.15~4.28</b> · 止损 <b>4.22</b> · 止盈 <b>4.71</b></div><div class="st-warn" data-stwarn="sh603300" data-tp="4.71" data-sl="4.22" data-tp0="4.71" data-sl0="4.22"></div><div class="st-ops"><button class="st-buy" data-stbuy="1" data-code="sh603300" data-name="海南华铁" data-price="4.28">📥 买入</button><button class="st-buy" style="background:#1565c0;" data-kl="1" data-code="sh603300" data-name="海南华铁">📈 K线</button><button class="st-buy" style="background:#2e7d32;" data-stsell="1" data-code="sh603300" data-name="海南华铁" data-price="4.28">📤 卖出</button></div></div>  <div class="st-item" data-entry="9.52"><div class="st-top"><b style="color:#1a237e;">三力制药</b><span class="st-badge">✓ 可买</span><span class="st-code">sh603439</span><span class="st-price price" data-code="sh603439" style="color:#2e7d32;">¥9.52</span> <span class="st-chg chg" data-code="sh603439">+1.60%</span></div><div class="st-reason">✅ 可买理由：V3.3评分10分（温和上行(0.5~2%·回测最优区)、温和放量(量价齐升)、换手适中、近10日走强、近20日温和向上、主力资金流入、估值适中、站上5日线(欧奈尔·上升趋势确认)；江恩位置0.177）；现价9.52元、当日+1.60%、量比1.65、换手2.86%；单只凯利上限2054元，本单1手约952元；60日位置0.177、次日上冲频率68%</div><div class="st-qty">📌 建议买入股数：<b style="color:#c62828;">1手（100股）</b></div><div class="st-math" style="font-size:12px;color:#6d4c41;background:#fff8e1;border-radius:6px;padding:5px 8px;margin:5px 0;">⚖️ 江恩位置 <b>1/8 低位区</b> · 波浪 <b>末段</b> · 全凯利上限 <b>¥2054</b></div><div class="st-line">📈 涨值巅峰线：<b style="color:#2e7d32;">10.47元</b> · 🛡 跌停锋线：<b style="color:#c62828;">9.38元</b></div><div class="st-ref">买入区间 <b>9.23~9.52</b> · 止损 <b>9.38</b> · 止盈 <b>10.47</b></div><div class="st-warn" data-stwarn="sh603439" data-tp="10.47" data-sl="9.38" data-tp0="10.47" data-sl0="9.38"></div><div class="st-ops"><button class="st-buy" data-stbuy="1" data-code="sh603439" data-name="三力制药" data-price="9.52">📥 买入</button><button class="st-buy" style="background:#1565c0;" data-kl="1" data-code="sh603439" data-name="三力制药">📈 K线</button><button class="st-buy" style="background:#2e7d32;" data-stsell="1" data-code="sh603439" data-name="三力制药" data-price="9.52">📤 卖出</button></div></div>  <div class="st-item" data-entry="6.75"><div class="st-top"><b style="color:#1a237e;">智度股份</b><span class="st-badge">✓ 可买</span><span class="st-code">sz000676</span><span class="st-price price" data-code="sz000676" style="color:#2e7d32;">¥6.75</span> <span class="st-chg chg" data-code="sz000676">+0.60%</span></div><div class="st-reason">✅ 可买理由：V3.3评分10分（温和上行(0.5~2%·回测最优区)、量比正常、换手活跃、近10日走强、近20日温和向上、主力资金流入、估值适中、站上5日线(欧奈尔·上升趋势确认)；江恩位置0.496）；现价6.75元、当日+0.60%、量比1.27、换手8.80%；单只凯利上限2054元，本单3手约2025元；60日位置0.496、次日上冲频率67%</div><div class="st-qty">📌 建议买入股数：<b style="color:#c62828;">3手（300股）</b></div><div class="st-math" style="font-size:12px;color:#6d4c41;background:#fff8e1;border-radius:6px;padding:5px 8px;margin:5px 0;">⚖️ 江恩位置 <b>4/8 中位</b> · 波浪 <b>末段</b> · 全凯利上限 <b>¥2054</b></div><div class="st-line">📈 涨值巅峰线：<b style="color:#2e7d32;">7.43元</b> · 🛡 跌停锋线：<b style="color:#c62828;">6.65元</b></div><div class="st-ref">买入区间 <b>6.55~6.75</b> · 止损 <b>6.65</b> · 止盈 <b>7.43</b></div><div class="st-warn" data-stwarn="sz000676" data-tp="7.43" data-sl="6.65" data-tp0="7.43" data-sl0="6.65"></div><div class="st-ops"><button class="st-buy" data-stbuy="1" data-code="sz000676" data-name="智度股份" data-price="6.75">📥 买入</button><button class="st-buy" style="background:#1565c0;" data-kl="1" data-code="sz000676" data-name="智度股份">📈 K线</button><button class="st-buy" style="background:#2e7d32;" data-stsell="1" data-code="sz000676" data-name="智度股份" data-price="6.75">📤 卖出</button></div></div>  <div class="st-item" data-entry="6.45"><div class="st-top"><b style="color:#1a237e;">盛路通信</b><span class="st-badge">✓ 可买</span><span class="st-code">sz002446</span><span class="st-price price" data-code="sz002446" style="color:#2e7d32;">¥6.45</span> <span class="st-chg chg" data-code="sz002446">+0.78%</span></div><div class="st-reason">✅ 可买理由：V3.3评分10分（温和上行(0.5~2%·回测最优区)、温和放量(量价齐升)、换手活跃、近10日走强、近20日温和向上、主力资金流入、站上5日线(欧奈尔·上升趋势确认)；江恩位置0.303）；现价6.45元、当日+0.78%、量比2.54、换手4.04%；单只凯利上限2054元，本单3手约1935元；60日位置0.303、次日上冲频率70%</div><div class="st-qty">📌 建议买入股数：<b style="color:#c62828;">3手（300股）</b></div><div class="st-math" style="font-size:12px;color:#6d4c41;background:#fff8e1;border-radius:6px;padding:5px 8px;margin:5px 0;">⚖️ 江恩位置 <b>2/8 1/4~3/8</b> · 波浪 <b>调整段</b> · 全凯利上限 <b>¥2054</b></div><div class="st-line">📈 涨值巅峰线：<b style="color:#2e7d32;">7.10元</b> · 🛡 跌停锋线：<b style="color:#c62828;">6.35元</b></div><div class="st-ref">买入区间 <b>6.26~6.45</b> · 止损 <b>6.35</b> · 止盈 <b>7.10</b></div><div class="st-warn" data-stwarn="sz002446" data-tp="7.10" data-sl="6.35" data-tp0="7.10" data-sl0="6.35"></div><div class="st-ops"><button class="st-buy" data-stbuy="1" data-code="sz002446" data-name="盛路通信" data-price="6.45">📥 买入</button><button class="st-buy" style="background:#1565c0;" data-kl="1" data-code="sz002446" data-name="盛路通信">📈 K线</button><button class="st-buy" style="background:#2e7d32;" data-stsell="1" data-code="sz002446" data-name="盛路通信" data-price="6.45">📤 卖出</button></div></div>    <div class="st-note">⚠️ 07:30 盘前选股（连续两日自检 ALERT → 防守档门槛 9 分）；行情基准 2026-12-18 收盘；止盈=推荐价×1.10、未盈利止损=推荐价×0.985；入选 5 只，按可用现金 8400.67 元按剩余只数均分、单只不超凯利 2054 元取整手，合计约 7986 元。</div></div></div>
+<div class="card" id="autoCard" style="margin-top:10px;"><div class="card-top"><div class="name">🤖 自动交易</div><div class="st-date" id="autoState">已关闭</div><span id="mktTag" style="display:none;margin-left:6px;padding:1px 6px;border-radius:4px;background:#ef6c00;color:#fff;font-size:11px;vertical-align:middle;"></span></div><div class="st-summary" style="font-size:12px;color:#555;line-height:1.6;">规则：工作日 <b>09:35-14:50</b> 每 5 秒检查一次 &rarr; ① <b>自动买入</b>：现价进入买区（推荐价×0.97~×1.00，不高于推荐价，PATCH-38 起不再留 +0.5% 容差）时按预算买足手数（单只上限 <b>2054 元</b>；现金不足时按剩余待建只数均分，保底 1 手），当天每只只买一次；② <b>市场状态闸（2026-11-24）</b>：10:30 后上证高点较昨收 ≥+1% 且现价距高点回落 ≥1% → 判「冲高回落日」，当日新建仓预算减半、最多建 2 只（卖出不受影响）。<br><b>自动卖出</b>：触及止盈 ×1.10、<b style="color:#c62828;">止损（未盈利 -1.5%＝×0.985，触线即快速卖出；三日强力反弹则放宽 -5%＝×0.95；盈利后先判「后续3日有无上涨空间」：无空间→止损＝成本×1.02 锁 +2% 跌破清仓；有空间→按最大盈利点跟踪＝max(峰值×0.97, 成本×1.02)，让利润跑 ×1.10）</b>、周五 14:30 后清仓、尾盘确认闸撤出，任一命中即全部卖出；<b>日内快进快出已停用</b>（2026-11-23：1.2% 窄止损实测 0 胜 6 负，与云端 guard_config 同口径关闭）。<b style="color:#c62828;">每次买卖都会弹提醒并记入下方日志。</b><br><b style="color:#7b1fa2;">手动长期仓（2026-11-26 起纳入）：京东方Ａ/敦煌种业等手动仓同样按「止盈 / 止损 / 守卫预判下行」自动卖出，按钮可单独关闭。</b> <br><b style="color:#6d4c41;">尾盘确认闸（2026-11-23 上线）</b>：当日新建仓若 14:45 仍停在日内下半区（位置&lt;0.40）且未盈利，或浮亏≥1.5%，当日直接撤出、不等次日（14 天 38 笔回放：下半区 13 笔 1 日 −4.35%、胜率 8%；上半区 25 笔 +1.86%、胜率 68%）。 <br><b style="color:#00695c;">自动加仓（2026-11-23 上线）</b>：持仓票出现「ADD 加仓」信号时自动加仓，硬闸为——上证须在 MA5 上方（读 regime.json，缺失即不加）、单只累计 ≤2054 元、每票每日 1 次且间隔 ≥30 分钟、单次加仓额 ≥1500 元，距止盈 <5% / 贴近止损 / 当日涨超 6% 一律不加；试探级信号只加一半额度。<br><b style="color:#1a237e;">📐 决策口径（2026-11-24 定稿·强制）：</b><b>买入</b>只在「✓可买徽章 + 现价落在推荐价×0.97~×1.005 + 当日涨幅≥−1.5% + 云端账本已同步 + 单只≤¥2054 + 当日未买过」同时成立时发生；<b>满仓时不干等：若名单票进入买区（评分≥7、当日涨幅 −1.5%~+2%），而持仓中有一只当日≤−1% 且跌破MA5，则卖出最弱那只腾位、下一轮自动买入（每日最多 3 次、间隔≥30 分钟，且换入票须过盈利空间闸：近20日振幅≥4%、5日内触及+10%概率≥12%；当日买入的票不换出；仅 09:45~14:00）</b>（2026-12-04 起）；<b>卖出</b>只在「止盈×1.10 / <b>止损（盈利后按 3 日空间分流：无空间＝成本×1.02 锁 +2%；有空间＝峰值跟踪 max(峰值×0.97, 成本×1.02)；未盈利仍按 -1.5%（×0.985，三日强力反弹放宽 ×0.95））</b> / 预判下行（云端守卫计算：①<b>自高点回落≥2.5% 且跌破MA5 → 直接清仓</b>（2026-12-04 起生效）；②<b>盈利回撤锁利（三闸合一）：①持仓最高价曾达成本×1.03 ②价格回落至成本×1.02 ③且数据判弱（跌破MA5或MA10）→ 三闸同时成立只卖三分之一（sell_ratio 0.34，整手向下、至少留 1 手），剩余三分之二止损上移到成本线保本、继续跑 ×1.10 止盈；若价格仍站上MA5/MA10（数据看有上行空间）→ 不处理，继续持有</b>（2026-12-04 起，替代原先只到 −5% 才砍的硬直止损；未盈利过的仓位仍以止损×0.95 兜底）；③同时跌破MA5与MA10、评分≥3、连续2轮确认、3分减半4分清仓；页面只消费守卫结论，不重复计算）/ 尾盘确认闸（位置<0.40且未盈利或浮亏≥1.5%）/ 周五14:30清仓」之一命中时发生。<b style="color:#c62828;">没有上述量化依据，一律不下单；不做凭感觉、听消息、追热点的交易。</b> 模拟盘，不连券商，不构成投资建议。</div><div class="st-ops" style="display:flex;gap:8px;flex-wrap:wrap;"><button id="autoToggle" class="st-buy" style="background:#2e7d32;">▶ 开启自动交易</button><button id="autoManualToggle" class="st-buy" style="background:#7b1fa2;min-height:44px;">🛡 手动仓自动卖出：开</button><button id="autoAddToggle" class="st-buy" style="background:#00695c;min-height:44px;">➕ 自动加仓：开</button><button id="autoNotif" class="st-buy" style="background:#1565c0;min-height:44px;">🔔 开启通知</button><button id="autoClearLog" class="st-buy" style="background:#6d4c41;min-height:44px;">🧹 清日志</button></div><div id="guardDecBox" style="margin-top:8px;padding:6px 8px;background:#f5f7fa;border:1px solid #e3e8ef;border-radius:6px;font-size:12px;color:#555;line-height:1.7;">守卫判定加载中…</div><div id="autoLogList" style="margin-top:8px;"><div style="color:#999;font-size:12px;">暂无自动操作记录</div></div></div>
 <div class="card" id="planCard" style="margin-top:10px;"><div class="card-top"><div class="name">📋 今日交易计划</div><div class="st-date" id="planUpd">等待行情</div></div><div class="st-summary" style="font-size:12px;color:#555;line-height:1.6;">按「推荐价 -3%~+0.5%」为买区，进买区就按凯利上限买入；<b>日内 +2.5% 止盈 / -1.2% 止损</b>（买入满 10 分钟生效，当日可卖），兜底止盈 ×1.10、止损 ×0.95、持有满 1 日清仓。下列每只的实时状态由现价与买区自动比对。</div><div id="planList" style="margin-top:8px;"><div style="color:#999;font-size:12px;">等待推荐名单加载…</div></div></div>
 <div class="card" id="tradeLogCard" style="margin-top:10px;"><div class="card-top"><div class="name">📜 交易记录</div><div class="st-date" id="tradeLogSum">—</div></div><div id="tradeLogList" style="margin-top:8px;padding-bottom:6px;"><div style="color:#999;font-size:12px;">等待账本加载…</div></div><div id="tradeLogDiag" style="margin-top:6px;font-size:11px;color:#888;line-height:1.6;"></div><button id="tradeLogFix" style="margin-top:6px;min-height:44px;width:100%;border:0;border-radius:6px;background:#37474f;color:#fff;font-size:13px;">🔄 记录不更新？点这里强制刷新</button></div>
 <div class="card" id="buyLogCard" style="margin-top:10px;"><div class="card-top"><div class="name">💰 买入台账 · 手动 / 自动</div><div class="st-date" id="buyLogSum">—</div></div><div id="buyProcRow" style="display:flex;gap:6px;flex-wrap:wrap;margin-top:8px;"></div><div id="buyLogList" style="margin-top:6px;"><div style="color:#999;font-size:12px;">等待买入台账…</div></div><button id="buyLogFix" style="margin-top:8px;min-height:44px;width:100%;border:0;border-radius:6px;background:#37474f;color:#fff;font-size:13px;">🔄 刷新买入台账</button></div>
@@ -260,7 +602,7 @@
     <div class="card-top"><div class="name">⭐ 特别关注 · 淘汰股反弹雷达</div><div class="st-date" id="favUpd">加载中</div></div>
     <div style="font-size:12px;color:#555;line-height:1.7;margin-top:6px;">
       这里<b>只放以前被淘汰/换下、现在重新走强</b>的票：当天在涨（≥+1%）、较<b>20日低点反弹≥8%</b>才入选，按反弹幅度+均线+量能打分。<br>
-      <b style="color:#2e7d32;">已托管自动买卖（云端执行，手机不开也生效）：</b>同时满足「站上MA5 + MA5≥MA10 + 量比≥1.5 + 观察分≥6 + 当日+0.5%~+8%」即自动买入，单只≤¥3300（6分档 ¥1500），止盈=买入价×1.10、止损×0.95，跌破双均线由守卫卖出。不满足只观察，不占推荐名单预算。
+      <b style="color:#2e7d32;">已托管自动买卖（云端执行，手机不开也生效）：</b>同时满足「站上MA5 + MA5≥MA10 + 量比≥1.5 + 观察分≥6 + 当日+0.5%~+8%」即自动买入，单只≤¥2054（6分档 ¥1500），止盈=买入价×1.10、止损×0.95，跌破双均线由守卫卖出。不满足只观察，不占推荐名单预算。
     </div>
   </div>
   <div id="favList"><div style="color:#999;font-size:12px;">正在加载特别关注…</div></div>
@@ -280,6 +622,11 @@
 </div>
 </div>
 <style>#tabFav .sw-item button{min-height:34px;}#tabFav .sw-meta{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}</style>
+
+
+
+
+
 <div class="tab-page" id="tabFav">
 <div class="card">
   <div class="card-top"><div class="name">📌 我的自选股</div><div class="st-date" id="swMeta">--</div></div>
@@ -723,7 +1070,7 @@ function showStockDetail(code,name){
       var limitUp=(prevClose*1.1).toFixed(2),limitDown=(prevClose*0.9).toFixed(2);
       var chgColor=chg>=0?'#c62828':'#2e7d32';
       var budget=_cashNow();
-      var maxQty=Math.floor(Math.min(budget,3300)/price/100)*100;
+      var maxQty=Math.floor(Math.min(budget,2054)/price/100)*100;
       var canBuy=maxQty>=100;
       var html=
         '<div style="position:fixed;top:0;left:0;width:100%;height:100%;background:rgba(0,0,0,0.5);z-index:9999;display:flex;align-items:center;justify-content:center;">'+
@@ -853,9 +1200,9 @@ function buyWithBudget(code,name,price){
   price=parseFloat(price)||0;
   if(!price){ uiAlert('暂无现价，请稍后重试'); return; }
   var cash=_cashNow();
-  var qty=Math.floor(Math.min(cash,3300)/price/100)*100;
+  var qty=Math.floor(Math.min(cash,2054)/price/100)*100;
   if(qty<100){ uiAlert('可用资金不足！\n可用资金：¥'+cash.toFixed(2)+'\n当前价：¥'+price.toFixed(2)+'\n买1手(100股)需要：¥'+(price*100).toFixed(2)); return; }
-  uiConfirm('确认买入 '+name+' ？\n\n现价 ¥'+price.toFixed(2)+' · 买 '+qty+'股（约¥'+(price*qty).toFixed(0)+'）\n单只上限 ¥3300 · 云端实时价成交', function(ok){
+  uiConfirm('确认买入 '+name+' ？\n\n现价 ¥'+price.toFixed(2)+' · 买 '+qty+'股（约¥'+(price*qty).toFixed(0)+'）\n单只上限 ¥2054 · 云端实时价成交', function(ok){
     if(!ok) return;
     postOrder('buy',code,name,qty,price);
   });
@@ -1345,7 +1692,7 @@ function _slOf(cost,price,custom,code){
      盈利成立（≥成本×1.02）后仍走原有「3 日空间 / 峰值跟踪 / +2% 锁利」。 */
   var _rb=false; try{ _rb=!!(window.__RB&&window.__RB[code]&&window.__RB[code].strong); }catch(e){}
   var base=cost*(_rb?0.95:0.985), lock=cost*1.02, v=custom?parseFloat(custom):0;
-  if(v>0 && (Math.abs(v/base-1)<=0.03 || Math.abs(v/(cost*0.95)-1)<=0.03)) v=0;   /* 默认线不视作自定义 */
+  if(v>0 && (Math.abs(v/base-1)<=0.03 || Math.abs(v/(cost*0.985)-1)<=0.03)) v=0;   /* 默认线不视作自定义 */
   if(!(cost>0&&price>0)) return v>0?v:base;
   if(price<lock) return v>0?v:base;
   /* 盈利成立之后：先看 3 日还有没有空间 */
@@ -2154,7 +2501,7 @@ function holdAdviceFor(h){
   var p=_lastPrice[h.code]||0; if(!p||isNaN(p)) return null;
   var cost=h.cost/h.qty;
   var s=loadHS()[h.code]||{};
-  var sl=s.sl?parseFloat(s.sl):cost*0.95;
+  var sl=s.sl?parseFloat(s.sl):cost*0.985;
   var tp=s.tp?parseFloat(s.tp):cost*1.10;
   var chg=_lastChg[h.code]||0; if(isNaN(chg)) chg=0;
   var vr=_lastVol[h.code]||0; var tr=_lastTr[h.code]||0; var amp=_lastAmp[h.code]||0;
@@ -2325,12 +2672,12 @@ function closeHoldOps(){ var m=document.getElementById('holdOpsModal'); if(m) m.
 function buyMore(code,name,price){
   if(!price){ uiAlert('暂无现价，请稍后重试'); return; }
   var cash=_cashNow();
-  var maxQty=Math.floor(Math.min(cash,3300)/price/100)*100;
+  var maxQty=Math.floor(Math.min(cash,2054)/price/100)*100;
   if(maxQty<100){ uiAlert('可用资金不足！可用 ¥'+cash.toFixed(2)+'，现价¥'+price.toFixed(2)+'，1手需¥'+(price*100).toFixed(2)); return; }
   uiPrompt('加仓数量（股），可用资金最多可买 '+maxQty+'股：', maxQty, function(qi){
     if(!qi||isNaN(qi)||parseInt(qi)<=0) return;
     var q=Math.floor(parseInt(qi)/100)*100; if(q<100){ uiAlert('A股最少1手=100股'); return; }
-    if(q>maxQty){ uiAlert('超过额度：最多 '+maxQty+'股（可用¥'+cash.toFixed(2)+'，单只上限¥3300）'); return; }
+    if(q>maxQty){ uiAlert('超过额度：最多 '+maxQty+'股（可用¥'+cash.toFixed(2)+'，单只上限¥2054）'); return; }
     closeHoldOps(); postOrder('buy',code,name,q,price);
   });
 }
@@ -2368,7 +2715,7 @@ function sellAll(code,name,price){
 /* ===== 自动升级：发现新版立即切换，手机端无需手动重开 ===== */
 (function(){
   if(!('serviceWorker' in navigator)) return;
-  var BUILD='20261218f';
+  var BUILD='20261221a';
   try{ window.__BUILD=BUILD; }catch(e){}
   var hadCtrl=!!navigator.serviceWorker.controller;
   var switching=false;
@@ -2588,7 +2935,7 @@ document.addEventListener('click', function(e){
 }, false);
 if(document.readyState==='loading') document.addEventListener('DOMContentLoaded', swBoot); else setTimeout(swBoot, 500);
 </script>
-<script src="./update-check.js?b=20261214j" data-page-upd="2026-12-18 14:31"></script>
+<script src="./update-check.js?b=20261214j" data-page-upd="2026-12-21 07:34"></script>
 <script>
 /* ===== 买后跟踪 · 卖出提醒（V3） ===== */
 (function(){
@@ -3445,7 +3792,7 @@ setInterval(_stCheck, 1000);
   var ON_KEY='autoTradeOn', LOG_KEY='myAutoLog', BUY_KEY='autoBuyDay';
   /* 2026-11-26 用户口径：手动长期仓（京东方/敦煌等）也要自主交易，默认开，仅显式置 '0' 才关 */
   var MAN_KEY='autoSellManual';
-  var KELLY_CAP=3300, MAX_LOG=30;
+  var KELLY_CAP=2054, MAX_LOG=30;
   /* 三条尾盘锁利总开关：false=关闭（与 tools/guard_config.json 的 late_lock_2pct/micro_lock_06pct/tail_breakeven 保持一致）*/
   var TAIL_LOCK=false;
   /* 日内快进快出（2026-11-17 用户口径）：允许当日买入当日卖出。
@@ -3607,9 +3954,9 @@ setInterval(_stCheck, 1000);
   setInterval(pullGuardDec, 90000);
 
   /* ===== 资金安全参数（2026-11-16：每秒计算 + 确认成交 + 确保资金安全）===== */
-  var SAFE={ maxHold:3, maxPosRatio:0.95, dayLossStop:0.03, confirmSec:2, staleSec:30, maxFail:3, failCoolMin:5 }; /* n17（2026-11-24 用户"放宽"）：持仓上限 5、仓位上限 75%→95%；单只预算改为"现金按剩余待建只数均分（上限仍 3300、保底1手）"，解决现金 ¥5xxx 建不满 5 只 */
-  /* n17（2026-11-24 用户"放宽"）：单只预算不再死守 3300，把可用现金按"剩余待建仓只数"均分，
-     下限保 1 手、上限仍 3300（不破凯利口径），让 5 只名单在 ¥5xxx 现金下都能落地。 */
+  var SAFE={ maxHold:3, maxPosRatio:0.95, dayLossStop:0.03, confirmSec:2, staleSec:30, maxFail:3, failCoolMin:5 }; /* n17（2026-11-24 用户"放宽"）：持仓上限 5、仓位上限 75%→95%；单只预算改为"现金按剩余待建只数均分（上限仍 2054、保底1手）"，解决现金 ¥5xxx 建不满 5 只 */
+  /* n17（2026-11-24 用户"放宽"）：单只预算不再死守 2054，把可用现金按"剩余待建仓只数"均分，
+     下限保 1 手、上限仍 2054（不破凯利口径），让 5 只名单在 ¥5xxx 现金下都能落地。 */
   function dynCap(){
     try{
       var f=calcFund();
@@ -4191,7 +4538,7 @@ setInterval(_stCheck, 1000);
       var _cap=(window.__dynCap?window.__dynCap():KELLY_CAP);
       if(window.__MKT_WEAK) _cap=Math.floor(_cap*0.5);   /* 冲高回落日：单只预算减半 */
       var qty=Math.floor(_cap/p/100)*100;
-      /* n19：均分后不足 1 手时，只要现金够就保底 1 手（100 股成本仍远低于单只上限 3300），
+      /* n19：均分后不足 1 手时，只要现金够就保底 1 手（100 股成本仍远低于单只上限 2054），
          否则 ¥5xxx 现金均分后，11.7 元的同兴达会连 1 手都建不了，5 只名单照样落不了地 */
       if(qty<100){
         try{ var _cf=calcFund(); if(_cf && _cf.cash>0 && _cf.cash >= p*100*1.002) qty=100; }catch(e){}
@@ -4238,7 +4585,7 @@ setInterval(_stCheck, 1000);
   var AUTO_ADD_KEY='myAutoAddOn', AUTO_ADD_DAY='myAutoAddDay';
   function autoAddOn(){ try{ var v=localStorage.getItem(AUTO_ADD_KEY); return v==null?'1':v; }catch(e){ return '1'; } }
   function renderAddBtn(){ var b=document.getElementById('autoAddToggle'); if(!b) return; var on=autoAddOn()==='1'; b.textContent='➕ 自动加仓：'+(on?'开':'关'); b.style.background=on?'#00695c':'#999'; }
-  function autoAddSet(v){ try{ localStorage.setItem(AUTO_ADD_KEY, v); }catch(e){} renderAddBtn(); notify(v==='1'?'➕ 自动加仓已开启：单只累计≤3300、上证须在MA5上方、每票每日1次':'⏸ 自动加仓已关闭','#00695c'); }
+  function autoAddSet(v){ try{ localStorage.setItem(AUTO_ADD_KEY, v); }catch(e){} renderAddBtn(); notify(v==='1'?'➕ 自动加仓已开启：单只累计≤2054、上证须在MA5上方、每票每日1次':'⏸ 自动加仓已关闭','#00695c'); }
   window.__autoAddCheck=function(o){
     if(!o.open) return {ok:false,why:'自动加仓已关闭'};
     if(o.hm<940||o.hm>=1430) return {ok:false,why:'时段外（09:40-14:30）'};
@@ -4252,7 +4599,7 @@ setInterval(_stCheck, 1000);
     if(o.addedToday) return {ok:false,why:'今日该票已加过'};
     if(o.lastAddTs&&(o.now-o.lastAddTs)<1800000) return {ok:false,why:'30分钟内已加过'};
     if(o.budget<1500) return {ok:false,why:'可用资金<1500'};
-    if(o.remain<1500) return {ok:false,why:'单只已近3300上限'};
+    if(o.remain<1500) return {ok:false,why:'单只已近2054上限'};
     var q=Math.floor(o.qty0/100)*100;
     if(o.level<2) q=Math.floor((q/200))*100;   /* 试探信号只加一半 */
     if(q<100) return {ok:false,why:'剩余额度不足1手'};
@@ -4948,7 +5295,7 @@ setInterval(_stCheck, 1000);
         + badge(r.c8, '新高回踩')
         + '</div>'
         + (r.grade===2
-            ? '<div style="margin-top:5px;font-size:12px;color:#6d4c41;">🛒 尾盘介入参考：<b>¥'+r.px.toFixed(2)+'</b>（均价 ¥'+(r.avgNow?r.avgNow.toFixed(2):'—')+'）· 次日早盘 09:35-10:30 择机离场 · 单只上限 ¥3300</div>'
+            ? '<div style="margin-top:5px;font-size:12px;color:#6d4c41;">🛒 尾盘介入参考：<b>¥'+r.px.toFixed(2)+'</b>（均价 ¥'+(r.avgNow?r.avgNow.toFixed(2):'—')+'）· 次日早盘 09:35-10:30 择机离场 · 单只上限 ¥2054</div>'
             : '')
         + (r.grade===0 && r.miss ? '<div style="margin-top:4px;font-size:11px;color:#999;">未通过：'+esc(r.miss)+'</div>' : '')
         + (r.grade>0 ? '<div class="st-ops" style="margin-top:6px;"><button class="st-buy" data-nightrec="1" data-code="'+r.code+'" data-name="'+esc(r.name)+'" data-px="'+r.px.toFixed(2)+'" style="background:#5d4037;min-height:44px;">📌 记入隔夜跟踪</button></div>' : '')
@@ -5991,4 +6338,427 @@ setInterval(_stCheck, 1000);
 })();
 
 </script>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!-- SP3-FLOAT-START -->
+<div id="sp3Bell" title="信号提醒"><span>🔔</span><i id="sp3BellDot" class="sp3-dot" style="display:none">0</i></div>
+<div id="sp3SheetMask" class="sp3-mask">
+  <div class="sp3-sheet" id="sp3Sheet">
+    <div class="sp3-sheet-head"><b>🔔 信号提醒</b><span class="sp3-sheet-x" id="sp3SheetX">关闭</span></div>
+    <div class="sp3-sheet-sub">这里会实时出现：卖出/买入成交、止损止盈预警、今日推荐更新、收盘数据更新。手机装 ntfy App 订阅本页信号主题，可收系统级推送。<button id="sp3AskNotify" class="sp3-mini-btn">开启浏览器通知</button></div>
+    <div id="sp3SigList" class="sp3-siglist">加载中…</div>
+  </div>
+</div>
+<div id="sp3Toast" class="sp3-toast"></div>
+<!-- SP3-FLOAT-END -->
+
+<script id="sp3DashJs">
+(function(){
+  var D=null,W=null;
+  var SIG='https://ntfy.sh/spv3sig-u81058-x7k2m9q-5c8e1f3a';
+  function $(id){ return document.getElementById(id); }
+  function pct(v){ v=Number(v||0); return (v>0?'+':'')+v.toFixed(2)+'%'; }
+  function dcol(v){ v=Number(v||0); return v>0?'#ff8f85':(v<0?'#62d996':'#9aa8d8'); }
+  function esc(s){ return String(s==null?'':s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;'); }
+
+  // ---------- 资金曲线 SVG ----------
+  function curve(eq){
+    var el=$('sp3Curve'); if(!el) return;
+    if(!eq||!eq.ok||!eq.dates||eq.dates.length<2){ el.style.display='none'; return; }
+    var W=560,H=150,PL=8,PR=8,PT=12,PB=20, n=eq.dates.length, a=eq.acct, h=eq.hs;
+    var mn=Math.min.apply(null,a.concat(h)), mx=Math.max.apply(null,a.concat(h));
+    var pad=(mx-mn)*0.12||50; mn-=pad; mx+=pad;
+    function X(i){ return PL+(W-PL-PR)*i/(n-1); }
+    function Y(v){ return PT+(H-PT-PB)*(1-(v-mn)/(mx-mn)); }
+    function line(arr){ var d=''; for(var i=0;i<n;i++){ d+=(i?' L':'M')+X(i).toFixed(1)+' '+Y(arr[i]).toFixed(1); } return d; }
+    var grid='';
+    for(var g=0;g<3;g++){ var gy=PT+(H-PT-PB)*g/2; grid+='<line x1="0" y1="'+gy+'" x2="'+W+'" y2="'+gy+'" stroke="rgba(255,255,255,.08)" stroke-width="1"/>'; }
+    var da=line(a), dh=line(h);
+    var area=da+' L'+X(n-1)+' '+Y(mn)+' L'+X(0)+' '+Y(mn)+' Z';
+    var lastA=a[n-1], lastH=h[n-1];
+    el.innerHTML='<div class="sp3-panel-h"><span>📈 资金曲线</span><small>'+esc(eq.base_date)+' → '+esc(eq.dates[n-1])+' · 已实现权益</small></div>'+
+      '<svg class="sp3-chart" viewBox="0 0 '+W+' '+H+'" preserveAspectRatio="none">'+
+        '<defs><linearGradient id="sp3Area" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#f2c66d" stop-opacity=".34"/><stop offset="100%" stop-color="#f2c66d" stop-opacity="0"/></linearGradient></defs>'+
+        grid+
+        '<path d="'+area+'" fill="url(#sp3Area)"/>'+
+        '<path d="'+dh+'" fill="none" stroke="#7f9bff" stroke-width="1.6" stroke-dasharray="4 3" stroke-linejoin="round"/>'+
+        '<path d="'+da+'" fill="none" stroke="#f2c66d" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>'+
+        '<circle cx="'+X(n-1)+'" cy="'+Y(lastA)+'" r="3.6" fill="#f2c66d" stroke="#0d1748" stroke-width="2"/>'+
+        '<circle cx="'+X(n-1)+'" cy="'+Y(lastH)+'" r="3.2" fill="#7f9bff" stroke="#0d1748" stroke-width="2"/>'+
+      '</svg>'+
+      '<div class="sp3-legend"><span><i style="background:#f2c66d"></i>我的账户 '+lastA.toFixed(0)+'（'+pct(eq.acct_ret)+'）</span>'+
+      '<span><i style="background:#7f9bff"></i>沪深300 '+lastH.toFixed(0)+'（'+pct(eq.hs_ret)+'）</span></div>'+
+      '<div class="sp3-note">口径：本金 10000，按每笔已实现盈亏累加（空仓时即真实权益），与沪深300 从同一起点归一化。</div>';
+  }
+
+  // ---------- 主渲染 ----------
+  function renderPulse(d){
+    var el=$('sp3Pulse'); if(!el) return;
+    var s=d.sentiment||{};
+    if(s.score==null){ el.style.display='none'; return; }
+    var score=Number(s.score||0);
+    var col=score>=60?'#ff6b7a':(score>=40?'#fbbf24':'#3ddc97');
+    var adv=score>=60?'情绪偏热 · 可积极出手':(score>=40?'情绪中性 · 精选出手，不追高':'情绪偏冷 · 控制仓位，轻仓试错');
+    el.innerHTML='<div class="lab">◈ AI MARKET PULSE · 智能研判</div>'+
+      '<div class="rw"><div class="rg" style="background:conic-gradient('+col+' 0 '+Math.max(2,Math.min(100,score))+'%,rgba(255,255,255,.09) 0)"><i><b style="color:'+col+'">'+score+'</b><span>'+esc(s.mood||'')+'</span></i></div>'+
+      '<div><h2>'+esc(adv)+'</h2><p>涨停 <b style="color:#ff6b7a">'+esc(s.zt)+'</b> · 炸板 <b style="color:#fbbf24">'+esc(s.zb)+'</b> · 跌停 <b style="color:#3ddc97">'+esc(s.dt)+'</b><br>封板率 '+esc(s.seal_rate)+'% · 最高 '+esc(s.max_lb)+' 连板 · 数据 '+esc(d.data_updated||'')+'</p></div></div>'+
+      '<div class="tk"><span>涨停 <b>'+esc(s.zt)+'</b></span><span>炸板 <b>'+esc(s.zb)+'</b></span><span>跌停 <b>'+esc(s.dt)+'</b></span><span>封板率 <b>'+esc(s.seal_rate)+'%</b></span><span>最高 <b>'+esc(s.max_lb)+'</b> 连板</span></div>';
+  }
+  function render(d){
+    D=d;
+    renderPulse(d);
+    var s=d.sentiment||{}, b=d.bench||{}, sc=d.scorecard||{}, rc=d.reco||{}, trad=d.tradable||{};
+    var okN=0, totN=0, badList=[];
+    for(var k in trad){ if(!trad.hasOwnProperty(k)) continue; totN++; if(trad[k].ok) okN++; else badList.push(trad[k].tag); }
+    var up=$('sp3DashUpd'); if(up){ up.textContent='数据 '+(d.data_updated||'--'); up.title='刷新 '+(d.updated||'--'); }
+
+    var tiles=$('sp3Tiles');
+    if(tiles){
+      var scCol=Number(s.score)>=60?'#ff8f85':(Number(s.score)>=40?'#f2c66d':'#62d996');
+      tiles.innerHTML=
+        '<div class="sp3-tile"><div class="k">🌡 市场情绪</div><div class="v" style="color:'+scCol+'">'+(s.score==null?'--':s.score)+'<small>'+esc(s.mood||'')+'</small></div><div class="s">涨 '+esc(s.up)+' · 跌 '+esc(s.down)+'</div></div>'+
+        '<div class="sp3-tile"><div class="k">📈 账户 vs 沪深300</div><div class="v" style="color:'+dcol(b.acct_ret)+'">'+pct(b.acct_ret)+'</div><div class="s">大盘 '+pct(b.hs_ret)+' · 超额 '+pct(b.excess)+'</div></div>'+
+        '<div class="sp3-tile"><div class="k">🏆 实盘胜率</div><div class="v">'+(sc.n?sc.win_rate+'%':'--')+'</div><div class="s">'+esc(sc.wins||0)+' 胜 '+esc(sc.losses||0)+' 负'+(sc.flats?(' · '+sc.flats+' 平'):'')+'</div></div>'+
+        '<div class="sp3-tile"><div class="k">✅ 今日可买</div><div class="v">'+okN+'<small>/ '+totN+' 只</small></div><div class="s">'+(badList.length?('排除：'+esc(badList.join('、'))):'全部正常可买')+'</div></div>';
+    }
+
+    curve(d.equity);
+
+    var se=$('sp3Sent');
+    if(se && s.updated){
+      var score=Number(s.score||0);
+      var tot=(s.up||0)+(s.down||0)+(s.flat||0);
+      var pctUp=tot>0?(s.up/tot*100):0;
+      var bc=score>=60?'linear-gradient(90deg,#ff8a65,#e53935)':(score>=40?'linear-gradient(90deg,#ffe082,#f2c66d)':'linear-gradient(90deg,#81c784,#43a047)');
+      se.innerHTML='<div class="sp3-panel-h"><span>🌡 市场情绪 · '+esc(s.mood||'')+'</span><small>'+esc(s.session||'')+' '+esc(s.updated||'')+'</small></div>'+
+        '<div class="sp3-bar"><i style="width:'+Math.max(4,Math.min(100,score))+'%;background:'+bc+'"></i></div>'+
+        '<div class="sp3-kv">'+
+          '<span>上涨占比 <b>'+pctUp.toFixed(1)+'%</b></span>'+
+          '<span>涨停 <b>'+esc(s.zt)+'</b></span>'+
+          '<span>炸板 <b>'+esc(s.zb)+'</b>（炸板率 '+esc(s.broken_rate)+'%）</span>'+
+          '<span>跌停 <b>'+esc(s.dt)+'</b></span>'+
+          '<span>最高 <b>'+esc(s.max_lb)+'</b> 连板</span>'+
+          '<span>封板率 <b>'+esc(s.seal_rate)+'%</b></span>'+
+        '</div>'+
+        '<div class="sp3-note">'+(score>=60?'情绪偏热，可积极':(score>=40?'情绪中性，精选出手':'情绪偏冷，控制仓位'))+' · 涨停+炸板 才是当日冲板总数</div>';
+    }
+
+    var be=$('sp3Bench');
+    if(be && b.ok){
+      var maxAbs=Math.max(Math.abs(b.acct_ret),Math.abs(b.hs_ret),1)*1.15;
+      function bar(lab,v){
+        var w=Math.abs(v)/maxAbs*50, left=v>=0?50:50-w;
+        return '<div style="display:flex;align-items:center;gap:8px;font-size:12px;margin:5px 0;"><span style="width:62px;color:#93a3d6;flex:0 0 auto;">'+lab+'</span>'+
+          '<div style="flex:1;height:12px;background:rgba(255,255,255,.08);border-radius:999px;position:relative;overflow:hidden;">'+
+          '<span style="position:absolute;left:50%;top:0;bottom:0;width:1px;background:rgba(255,255,255,.25);"></span>'+
+          '<span style="position:absolute;top:0;bottom:0;border-radius:999px;left:'+left+'%;width:'+Math.max(1,w)+'%;background:'+(v>=0?'linear-gradient(90deg,#ff9a8f,#e0392f)':'linear-gradient(90deg,#62d996,#2e9e62)')+'"></span>'+
+          '</div><span style="width:62px;text-align:right;font-weight:800;color:'+dcol(v)+';flex:0 0 auto;">'+pct(v)+'</span></div>';
+      }
+      be.innerHTML='<div class="sp3-panel-h"><span>📊 账户 vs 沪深300</span><small>自 '+esc(b.base_date)+' · 本金 '+esc(b.principal)+' 元</small></div>'+
+        bar('我的账户', b.acct_ret)+bar('沪深300', b.hs_ret)+
+        '<div class="sp3-kv" style="margin-top:4px;"><span>沪深300 '+esc(b.base)+' → '+esc(b.now)+'（'+esc(b.date)+'）</span>'+
+        '<span>超额 <b style="color:'+dcol(b.excess)+'">'+pct(b.excess)+'</b></span></div>';
+    }
+
+    var ee=$('sp3Score');
+    if(ee && sc.n){
+      var pf=(sc.profit_factor==null?'—':sc.profit_factor);
+      var streak=Number(sc.streak||0);
+      var stx=streak>0?('连赢 '+streak+' 笔'):(streak<0?('连亏 '+(-streak)+' 笔'):'—');
+      var chips='';
+      (sc.recent||[]).forEach(function(t){
+        var d8=String(t.date||'').replace('/','-');
+        chips+='<span class="sp3-chip '+(t.pnl>=0?'win':'lose')+'">'+esc(d8+' '+t.code.slice(-4)+' '+pct(t.ret))+'</span>';
+      });
+      ee.innerHTML='<div class="sp3-panel-h"><span>🏆 实盘成绩单</span><small>账本重编后 '+esc(sc.n)+' 笔平仓</small></div>'+
+        '<div class="sp3-kv">'+
+          '<span>胜率 <b style="color:#ff8f85">'+esc(sc.win_rate)+'%</b></span>'+
+          '<span>平均每笔 <b style="color:'+dcol(sc.avg_ret)+'">'+pct(sc.avg_ret)+'</b></span>'+
+          '<span>盈亏比 <b>'+esc(pf)+'</b></span>'+
+          '<span>单笔最大赚 <b style="color:#ff8f85">'+pct(sc.best)+'</b></span>'+
+          '<span>单笔最大亏 <b style="color:#62d996">'+pct(sc.worst)+'</b></span>'+
+          '<span>最大回撤 <b style="color:#62d996">'+esc(sc.max_dd)+' 元（'+esc(sc.max_dd_pct)+'%）</b></span>'+
+          '<span>当前 <b>'+esc(stx)+'</b></span>'+
+          '<span>累计已实现 <b style="color:'+dcol(sc.total_pnl)+'">'+esc(sc.total_pnl)+' 元</b></span>'+
+        '</div>'+
+        '<div class="sp3-chips">'+chips+'</div>';
+    }
+
+    var re=$('sp3Reco');
+    if(re && rc.n){
+      var ch='';
+      (rc.last5||[]).forEach(function(x){
+        ch+='<span class="sp3-chip '+(x.avg>=0?'win':'lose')+'">'+esc(String(x.date||'').slice(5))+' '+x.n+'只 '+pct(x.avg)+'</span>';
+      });
+      re.innerHTML='<div class="sp3-panel-h"><span>📋 推荐名单历史</span><small>近 '+esc(rc.days)+' 个交易日 · '+esc(rc.n)+' 只 · 推荐价→当日收盘</small></div>'+
+        '<div class="sp3-kv">'+
+          '<span>首日胜率 <b>'+esc(rc.win_rate)+'%</b></span>'+
+          '<span>平均 <b style="color:'+dcol(rc.avg)+'">'+pct(rc.avg)+'</b></span>'+
+          '<span>收红天数占比 <b>'+esc(rc.day_win)+'%</b></span>'+
+          '<span>最好 <b style="color:#ff8f85">'+pct(rc.best)+'</b> · 最差 <b style="color:#62d996">'+pct(rc.worst)+'</b></span>'+
+        '</div>'+
+        '<div class="sp3-chips">'+ch+'</div>';
+    }
+
+    renderWeek(W);
+  }
+
+  function renderWeek(w){
+    var el=$('sp3Week'); if(!el) return;
+    if(!w||!w.week_start){ el.style.display='none'; return; }
+    var rc='';
+    (w.rec_days||[]).forEach(function(x){
+      rc+='<span class="sp3-chip '+(x.avg>=0?'win':'lose')+'">'+esc(String(x.date).slice(5))+' '+x.n+'只 '+pct(x.avg)+'</span>';
+    });
+    var best=w.best?('最佳 <b style="color:#ff8f85">'+esc(String(w.best.code).slice(-4))+' '+pct(w.best.ret)+'</b>'):'';
+    var worst=w.worst?('最差 <b style="color:#62d996">'+esc(String(w.worst.code).slice(-4))+' '+pct(w.worst.ret)+'</b>'):'';
+    var watch='';
+    (w.watch||[]).forEach(function(s){
+      watch+='<span class="sp3-chip">'+esc(s.name)+' '+esc(s.entry)+'｜止盈 '+esc(s.take_profit)+'｜止损 '+esc(s.stop_loss)+'</span>';
+    });
+    el.innerHTML='<div class="sp3-panel-h"><span>🗓 本周战报</span><small>'+esc(w.week_start)+' ~ '+esc(w.week_end)+'</small></div>'+
+      '<div class="sp3-week-big"><b style="color:'+dcol(w.pnl)+'">'+esc(w.pnl>=0?'+':'')+esc(w.pnl)+' 元</b><span>本周已实现 · 平仓 '+esc(w.closed_n)+' 笔（'+esc(w.wins)+'胜'+esc(w.losses)+'负）</span></div>'+
+      '<div class="sp3-kv">'+
+        '<span>本周推荐日均 <b style="color:'+dcol(w.rec_avg)+'">'+(w.rec_avg==null?'—':pct(w.rec_avg))+'</b></span>'+
+        '<span>沪深300 周 <b style="color:'+dcol(w.hs_week)+'">'+pct(w.hs_week)+'</b></span>'+
+        '<span>总资产 <b>'+esc(w.cash)+'</b>（累计 '+pct(w.total_ret)+'）</span>'+
+        best+' '+worst+
+      '</div>'+
+      (rc?'<div class="sp3-chips">'+rc+'</div>':'')+
+      (watch?'<div class="sp3-note" style="margin-top:8px;">下周一关注：</div><div class="sp3-chips">'+watch+'</div>':'');
+  }
+
+  function load(){
+    var ts='?ts='+Date.now();
+    if(window.fetch){
+      fetch('./dashboard.json'+ts,{cache:'no-store'}).then(function(r){ return r.ok?r.json():null; }).then(function(d){ if(d) render(d); }).catch(function(){});
+      fetch('./weekly.json'+ts,{cache:'no-store'}).then(function(r){ return r.ok?r.json():null; }).then(function(w){ W=w; renderWeek(w); }).catch(function(){});
+    }
+  }
+
+  // ---------- 买不买得进徽标 ----------
+  function addBadges(){
+    if(!D) return;
+    var trad=D.tradable||{};
+    var nodes=document.querySelectorAll('#tabCand .card, #tabRec .st-item');
+    for(var i=0;i<nodes.length;i++){
+      var card=nodes[i];
+      if(card.querySelector('.sp3-tr')) continue;
+      var code='';
+      var cEl=card.querySelector('.code');
+      if(cEl) code=String(cEl.textContent||'').trim().toLowerCase();
+      if(!code){ var dc=card.querySelector('[data-code]'); if(dc) code=String(dc.getAttribute('data-code')||'').toLowerCase(); }
+      if(!code) continue;
+      var t=trad[code]; if(!t) continue;
+      var b=document.createElement('span');
+      b.className='sp3-tr '+(t.ok?'ok':'no');
+      b.textContent=(t.ok?'✓ 可买 · ':'⚠ 难买 · ')+t.tag+(t.why?' · '+t.why:'');
+      var top=card.querySelector('.card-top');
+      if(top) top.appendChild(b); else card.insertBefore(b, card.firstChild);
+    }
+  }
+
+  // ---------- 信号铃铛（ntfy） ----------
+  var sigSeen={}, sigUnread=0, sigFirst=true;
+  try{ sigSeen=JSON.parse(localStorage.getItem('sp3sigSeen')||'{}'); }catch(e){}
+  try{ sigUnread=parseInt(localStorage.getItem('sp3sigUnread')||'0',10)||0; }catch(e){}
+  function saveSig(){ try{ localStorage.setItem('sp3sigSeen',JSON.stringify(sigSeen)); localStorage.setItem('sp3sigUnread',String(sigUnread)); }catch(e){} }
+  function fmtTime(t){ var d=new Date(t*1000); function p(x){return x<10?'0'+x:''+x;} return p(d.getMonth()+1)+'-'+p(d.getDate())+' '+p(d.getHours())+':'+p(d.getMinutes()); }
+  function dot(){ var e=$('sp3BellDot'); if(!e) return; if(sigUnread>0){ e.style.display='flex'; e.textContent=sigUnread>9?'9+':String(sigUnread); } else e.style.display='none'; }
+  function toastMsg(it){
+    var t=$('sp3Toast'); if(!t) return;
+    t.innerHTML='<b>'+esc(it.title||'SP3 信号')+'</b><span>'+esc((it.message||'').split('\n')[0])+'</span>';
+    t.classList.add('on'); clearTimeout(toastMsg._t); toastMsg._t=setTimeout(function(){ t.classList.remove('on'); },5200);
+  }
+  function sysNotify(it){
+    try{ if(window.Notification && Notification.permission==='granted'){ new Notification(it.title||'SP3 信号',{body:it.message||''}); } }catch(e){}
+  }
+  function renderSigList(items){
+    var el=$('sp3SigList'); if(!el) return;
+    if(!items.length){ el.innerHTML='<div class="sp3-sig"><div class="m">还没有信号。卖出/买入成交、止损预警、推荐更新会自动出现在这里。</div></div>'; return; }
+    var h='';
+    items.slice(0,30).forEach(function(it){
+      h+='<div class="sp3-sig"><div class="t">'+esc(it.title||'信号')+'</div><div class="m">'+esc(it.message||'')+'</div><div class="ts">'+fmtTime(it.time)+'</div></div>';
+    });
+    el.innerHTML=h;
+  }
+  function pollSig(){
+    try{
+      fetch(SIG+'/json?poll=1&since=24h',{cache:'no-store'}).then(function(r){ return r.text(); }).then(function(txt){
+        var items=[];
+        String(txt||'').split('\n').forEach(function(l){ if(!l.trim()) return; try{ var j=JSON.parse(l); if(j.event==='message') items.push(j); }catch(e){} });
+        items.sort(function(a,b){ return b.time-a.time; });
+        renderSigList(items);
+        if(sigFirst){ sigFirst=false; items.forEach(function(it){ sigSeen[it.id]=1; }); saveSig(); dot(); return; }
+        var fresh=0, firstOne=null;
+        items.forEach(function(it){ if(!sigSeen[it.id]){ sigSeen[it.id]=1; fresh++; if(!firstOne) firstOne=it; } });
+        if(fresh){ sigUnread+=fresh; saveSig(); if(firstOne){ toastMsg(firstOne); sysNotify(firstOne); } }
+        dot();
+      }).catch(function(){});
+    }catch(e){}
+  }
+  function openSheet(){ var m=$('sp3SheetMask'); if(m) m.classList.add('on'); sigUnread=0; saveSig(); dot(); pollSig(); }
+  function bindSig(){
+    var bell=$('sp3Bell'); if(bell) bell.onclick=openSheet;
+    var x=$('sp3SheetX'); if(x) x.onclick=function(){ $('sp3SheetMask').classList.remove('on'); };
+    var mask=$('sp3SheetMask'); if(mask) mask.onclick=function(e){ if(e.target===mask) mask.classList.remove('on'); };
+    var t=$('sp3Toast'); if(t) t.onclick=openSheet;
+    var ask=$('sp3AskNotify'); if(ask) ask.onclick=function(){
+      try{ if(window.Notification){ Notification.requestPermission().then(function(p){ ask.textContent=p==='granted'?'通知已开启':'未授权'; }); } else ask.textContent='浏览器不支持'; }catch(e){}
+    };
+    dot(); pollSig();
+    setInterval(pollSig, 15000);
+  }
+
+
+  // ---------- 中长线价值线 ----------
+  function vTag(t,cls){ return '<span class="sp3-v-tag '+(cls||'')+'">'+esc(t)+'</span>'; }
+  function renderVal(v){
+    if(!v) return;
+    var d=$('sp3vDesc'); if(d&&v.desc) d.textContent=v.desc;
+    var u=$('sp3vUpd'); if(u) u.textContent='数据 '+esc(v.date||'')+' · 财报 '+esc(v.report_period||'')+' · 刷新 '+esc(v.updated||'');
+    var a=v.account||{};
+    var ac=$('sp3vAcct');
+    if(ac){ ac.innerHTML=
+      '<div class="it"><div class="k">总资产</div><div class="v">'+Number(a.total||0).toFixed(0)+'</div><div class="s">本金 '+Number(a.principal||10000).toFixed(0)+'</div></div>'+
+      '<div class="it"><div class="k">累计收益</div><div class="v" style="color:'+dcol(a.ret_pct)+'">'+pct(a.ret_pct)+'</div><div class="s">已平仓 '+esc(a.closed_n||0)+' 笔</div></div>'+
+      '<div class="it"><div class="k">现金</div><div class="v">'+Number(a.cash||0).toFixed(0)+'</div><div class="s">每只 2000</div></div>'+
+      '<div class="it"><div class="k">持仓市值</div><div class="v">'+Number(a.market_value||0).toFixed(0)+'</div><div class="s">最多 5 只</div></div>';
+    }
+    var ps=v.picks||[]; var pm=$('sp3vPickMeta'); if(pm) pm.textContent='评分前 '+ps.length+' 只';
+    var pk=$('sp3vPicks');
+    if(pk){
+      if(!ps.length){ pk.innerHTML='<div class="sp3-v-empty">今天没有满足全部条件的中长线价值股，宁缺勿滥。</div>'; }
+      else pk.innerHTML=ps.map(function(p){
+        var r=(p.reasons||[]).slice(0,6).join(' · ');
+        return '<div class="sp3-v-card">'+
+          '<div class="sp3-v-top"><div><div class="nm">'+esc(p.name)+'</div><div class="cd">'+esc(p.code)+' · '+esc(p.ind||'')+'</div></div>'+
+          '<div><div class="px">¥'+Number(p.price).toFixed(2)+'</div><div class="ch" style="color:'+dcol(p.chg)+'">'+(p.chg>0?'+':'')+Number(p.chg||0).toFixed(2)+'%</div></div></div>'+
+          '<div class="sp3-v-tags">'+
+            vTag('评分 '+p.score,'gold')+vTag('PE '+p.pe)+vTag('PB '+p.pb)+vTag('ROE '+p.roe+'%','grn')+vTag('净利 '+((p.np_yoy>0?'+':'')+p.np_yoy)+'%', p.np_yoy>0?'grn':'')+vTag('营收 '+((p.rev_yoy>0?'+':'')+p.rev_yoy)+'%')+
+          '</div>'+
+          '<div class="sp3-v-kv"><span>止盈 <b style="color:#c62828">¥'+p.take_profit+'</b>（+20%）</span><span>止损 <b style="color:#1b7a3d">¥'+p.stop_loss+'</b>（-8%）</span><span>毛利率 <b>'+p.gross+'%</b></span><span>MA20 <b>'+(p.ma20==null?'--':p.ma20)+'</b></span></div>'+
+          '<div class="sp3-v-why">'+esc(r)+'</div>'+
+        '</div>';
+      }).join('');
+    }
+    var hd=$('sp3vHold'); var hs=v.holdings||[];
+    if(hd){ hd.innerHTML=hs.length? hs.map(function(h){
+        return '<div class="sp3-v-card"><div class="sp3-v-top"><div><div class="nm">'+esc(h.name)+' <span style="font-size:11px;color:#95a0c2;font-weight:600">'+esc(h.code)+'</span></div><div class="cd">买入 '+esc(h.buy_date)+' · '+esc(h.shares)+' 股 · 成本 ¥'+Number(h.buy_price).toFixed(2)+'</div></div>'+
+          '<div><div class="px" style="color:#141a33">¥'+Number(h.cur).toFixed(2)+'</div><div class="ch" style="color:'+dcol(h.pnl_pct)+'">'+(h.pnl>=0?'+':'')+Number(h.pnl).toFixed(0)+' 元（'+pct(h.pnl_pct)+'）</div></div></div>'+
+          '<div class="sp3-v-lv"><span>止盈 <b style="color:#c62828">¥'+h.take_profit+'</b></span><span>止损 <b style="color:#1b7a3d">¥'+h.stop_loss+'</b></span></div></div>';
+      }).join('') : '<div class="sp3-v-empty">暂时空仓，等待满足条件的标的。</div>';
+    }
+    var cl=$('sp3vClosed'); var cs=v.closed||[]; var cn=$('sp3vClosedN'); if(cn) cn.textContent=cs.length?('最近 '+cs.length+' 笔'):'';
+    if(cl){ cl.innerHTML=cs.length? cs.map(function(x){
+        return '<div class="sp3-v-card"><div class="sp3-v-top"><div><div class="nm">'+esc(x.name)+' <span style="font-size:11px;color:#95a0c2;font-weight:600">'+esc(x.code)+'</span></div><div class="cd">'+esc(x.buy_date)+' 买 ¥'+x.buy_price+' → '+esc(x.sell_date)+' 卖 ¥'+x.sell_price+' · '+esc(x.reason||'')+'</div></div>'+
+          '<div><div class="ch" style="color:'+dcol(x.pnl)+'">'+(x.pnl>=0?'+':'')+Number(x.pnl).toFixed(0)+' 元</div><div class="cd">'+pct(x.pnl_pct)+'</div></div></div></div>';
+      }).join('') : '<div class="sp3-v-empty">还没有平仓记录。</div>';
+    }
+  }
+  function loadVal(){
+    try{ fetch('./value_line.json?ts='+Date.now(),{cache:'no-store'}).then(function(r){return r.ok?r.json():null;}).then(function(v){ if(v) renderVal(v); }).catch(function(){}); }catch(e){}
+  }
+  // ---------- 短线卡片：龙虎榜/涨停/亏损 标签 ----------
+  function addTags(){
+    var nodes=document.querySelectorAll('#tabCand .card, #tabRec .st-item');
+    for(var i=0;i<nodes.length;i++){
+      var card=nodes[i];
+      if(card.querySelector('.sp3-tagline')) continue;
+      var code='';
+      var cEl=card.querySelector('.code, .st-code');
+      if(cEl) code=String(cEl.textContent||'').trim().toLowerCase();
+      if(!code){ var dc=card.querySelector('[data-code]'); if(dc) code=String(dc.getAttribute('data-code')||'').toLowerCase(); }
+      var c6=code.replace(/[^0-9]/g,'');
+      if(c6.length!==6) continue;
+      var info=(window.__sp3Tags||{})[c6]; if(!info||!info.length) continue;
+      var line=document.createElement('div'); line.className='sp3-tagline';
+      line.innerHTML=info.map(function(t){ var bad=t.indexOf('亏损')>=0||t.indexOf('净卖')>=0||t.indexOf('偏高')>=0; return '<span class="sp3-ctag'+(bad?' bad':'')+'">'+esc(t)+'</span>'; }).join('');
+      card.appendChild(line);
+    }
+  }
+  function loadTags(){
+    try{
+      window.__sp3Tags=window.__sp3Tags||{};
+      fetch('./candidates.json?ts='+Date.now(),{cache:'no-store'}).then(function(r){return r.ok?r.json():null;}).then(function(j){ if(!j) return; (j.candidates||[]).forEach(function(c){ if(c.tags&&c.tags.length) window.__sp3Tags[String(c.code).replace(/[^0-9]/g,'')]=c.tags; }); }).catch(function(){});
+      fetch('./short_term_rec.json?ts='+Date.now(),{cache:'no-store'}).then(function(r){return r.ok?r.json():null;}).then(function(j){ if(!j) return; (j.stocks||[]).forEach(function(c){ if(c.tags&&c.tags.length) window.__sp3Tags[String(c.code).replace(/[^0-9]/g,'')]=c.tags; }); }).catch(function(){});
+      fetch('./watch.json?ts='+Date.now(),{cache:'no-store'}).then(function(r){return r.ok?r.json():null;}).then(function(j){ if(!j) return; (j.items||[]).forEach(function(c){ if(c.tags&&c.tags.length) window.__sp3Tags[String(c.code).replace(/[^0-9]/g,'')]=c.tags; }); setTimeout(addTags,300); }).catch(function(){});
+      setTimeout(addTags,800);
+    }catch(e){}
+  }
+
+
+  // ---------- 暗黑指挥舱：把内联浅色配色统一换成霓虹深色 ----------
+  var DARKCOLS={'#c62828':'#ff6b7a','#d32f2f':'#ff6b7a','rgb(211, 47, 47)':'#ff6b7a','rgb(198, 40, 40)':'#ff6b7a','rgb(229, 57, 53)':'#ff6b7a','#e53935':'#ff6b7a','#b71c1c':'#ff8f99','#f44336':'#ff6b7a',
+    '#2e7d32':'#3ddc97','rgb(46, 125, 50)':'#3ddc97','#1b7a3d':'#3ddc97','#1b5e20':'#3ddc97','rgb(27, 122, 61)':'#3ddc97','#2e9e62':'#3ddc97','#43a047':'#3ddc97',
+    '#ef6c00':'#fbbf24','rgb(239, 108, 0)':'#fbbf24','#e65100':'#fbbf24','#f57c00':'#fbbf24','#c77800':'#fbbf24','#8a5a00':'#fbbf24',
+    '#1565c0':'#38bdf8','rgb(21, 101, 192)':'#38bdf8','#1976d2':'#38bdf8','#0d47a1':'#7dd3fc','#2a3fa6':'#7dd3fc','#1c2a6b':'#7dd3fc',
+    '#00695c':'#2dd4bf','#00897b':'#2dd4bf',
+    '#1a237e':'#e6ecff','rgb(26, 35, 126)':'#e6ecff','#141a33':'#e6ecff','#000':'#e6ecff','#000000':'#e6ecff','#111':'#e6ecff','#111827':'#e6ecff','#222':'#e6ecff','#123':'#e6ecff',
+    '#333':'#c9d4f5','#333333':'#c9d4f5','#444':'#b9c5ea','#555':'#a9b6dc','#555555':'#a9b6dc','#666':'#94a3cc','#666666':'#94a3cc','#777':'#8b9cf0','#888':'#7f8fc4','#888888':'#7f8fc4','#999':'#7f8fc4','#999999':'#7f8fc4',
+    '#90a4ae':'#7f8fc4','#546e7a':'#8b9cf0','#5c6b7a':'#8b9cf0','#6d4c41':'#fbbf24','#455a64':'#8b9cf0','#37474f':'#8b9cf0',
+    '#fff8e1':'rgba(251,191,36,.12)','#fffde7':'rgba(251,191,36,.10)','#fff3e0':'rgba(251,191,36,.12)','#ffebee':'rgba(255,107,122,.12)','#fdecea':'rgba(255,107,122,.12)',
+    '#e8f5e9':'rgba(61,220,151,.12)','rgb(232, 245, 233)':'rgba(61,220,151,.12)','#e3f2fd':'rgba(56,189,248,.12)','#eef2ff':'rgba(56,189,248,.12)',
+    '#fafbfc':'rgba(13,28,68,.6)','rgb(251, 251, 252)':'rgba(13,28,68,.6)','#f5f7fa':'rgba(13,28,68,.6)','#f5f5f5':'rgba(13,28,68,.6)','#f8f9fa':'rgba(13,28,68,.6)','#f1f3f7':'rgba(13,28,68,.6)'};
+  var DARKRE=null;
+  function darkOnce(){
+    try{
+      if(!DARKRE){ var ks=Object.keys(DARKCOLS).sort(function(a,b){return b.length-a.length;}); DARKRE=new RegExp(ks.map(function(k){return k.replace(/[.*+?^${}()|[\]\\]/g,'\\$&');}).join('|'),'g'); }
+      var BGMAP={'#1a237e':'#0e7490','#3949ab':'#0e7490','#1565c0':'#0e7490','#2e7d32':'rgba(61,220,151,.22)','#c62828':'rgba(255,107,122,.2)','#757575':'#334155','#37474f':'#334155','rgb(239, 108, 0)':'rgba(251,191,36,.28)','rgba(249, 168, 37, 0.1)':'rgba(251,191,36,.12)','#fff8e1':'rgba(251,191,36,.12)','#fafbfc':'rgba(13,28,68,.6)','rgb(251, 251, 252)':'rgba(13,28,68,.6)','#f5f7fa':'rgba(13,28,68,.6)','#f5f5f5':'rgba(13,28,68,.6)','#e8f5e9':'rgba(61,220,151,.12)','rgb(232, 245, 233)':'rgba(61,220,151,.12)','#e3f2fd':'rgba(56,189,248,.14)','#f0f0f0':'rgba(13,28,68,.6)','#eee':'rgba(56,189,248,.18)'};
+      var els=document.querySelectorAll('[style]');
+      for(var i=0;i<els.length;i++){
+        var el=els[i];
+        if(el.closest && el.closest('#sp3Dash,#sp3Pulse,#tabVal,.sp3-sheet,#sp3Toast')) continue;
+        var st=el.getAttribute('style');
+        if(!st||st.indexOf('sp3k')>=0) continue;
+        var ns=st.replace(/(background(?:-color)?\s*:\s*)([^;]+)/gi,function(_,p,v){var t=v.trim();var r=BGMAP[t];return p+(r||v);});
+        ns=ns.replace(DARKRE,function(m){return DARKCOLS[m]||m;});
+        if(ns!==st) el.setAttribute('style',ns);
+      }
+      // SVG 里的硬编码红绿也调亮
+      var sv=document.querySelectorAll('svg [stroke],svg [fill]');
+      for(var j=0;j<sv.length;j++){
+        var e2=sv[j];
+        ['stroke','fill'].forEach(function(a){ var v=e2.getAttribute(a); if(v&&DARKCOLS[v]) e2.setAttribute(a,DARKCOLS[v]); });
+      }
+    }catch(e){}
+  }
+
+  if(document.readyState==='loading'){ document.addEventListener('DOMContentLoaded', function(){ load(); bindSig(); loadVal(); loadTags(); darkOnce(); }); } else { load(); bindSig(); loadVal(); loadTags(); darkOnce(); }
+  setInterval(darkOnce, 1200);
+  setInterval(addBadges, 2000);
+  setInterval(addTags, 2000);
+  setInterval(loadVal, 60000);
+})();
+</script>
+
 </body></html>
